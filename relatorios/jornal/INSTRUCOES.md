@@ -36,8 +36,9 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
 | `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
 | `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
-| `esportes` | Notícias dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes) e **uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório. | `foto` obrigatória |
-| `esportes` | **Mercado da bola** (`"esporte": "mercado"`): uma matéria por movimentação (contratação, venda, saída, renovação, troca de técnico) das últimas 24 horas, com a fonte. O que não foi confirmado começa o título com "Rumor:". | `foto` obrigatória |
+| `esportes` | **Futebol** (o site mostra num grupo só os jogos e o mercado da bola): uma notícia de cada um dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes). A notícia do clube **pode ser sobre o mercado da bola** (contratação, venda, saída, renovação, troca de técnico), quando for o assunto mais importante do dia: então use `"esporte": "mercado"`; nos outros casos, `"futebol"`. | `foto` ou `ia` (veja "Fotos de Esportes") |
+| `esportes` | **Mercado da bola** (`"esporte": "mercado"`): as demais movimentações das últimas 24 horas, uma matéria por movimentação, com a fonte, **sem repetir** a que já saiu como notícia de um clube. O que não foi confirmado começa o título com "Rumor:". | `foto` ou `ia` |
+| `esportes` | **Uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório em todas as matérias da seção. | `foto` ou `ia` |
 | `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo `pecas` com 3 ou 4 peças citadas. | `ia`, uma por matéria |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
@@ -127,14 +128,21 @@ Campos por seção:
 
 ### Imagens: sempre realistas, e toda matéria com imagem
 
-- `"tipo": "ia"` (só em Saúde, Pets e Moda): em `cena`, descreva uma **fotografia** possível de acontecer, como a de um fotojornalista: quem aparece (pessoas brasileiras e diversas, ou o animal), fazendo o quê, onde, com que luz. A cena sozinha deve contar o assunto. Nunca peça desenho, ilustração, 3D, montagem, setas, textos, gráficos, logotipos ou pessoas famosas.
-- `"tipo": "foto"` (Esportes, Turismo, Mundo, Governo): fotografia real do **Wikimedia Commons** com licença livre:
+- `"tipo": "ia"` (Saúde, Pets, Moda e, quando não houver foto da pessoa, Esportes): em `cena`, descreva uma **fotografia** possível de acontecer, como a de um fotojornalista: quem aparece (pessoas brasileiras e diversas, ou o animal), fazendo o quê, onde, com que luz. A cena sozinha deve contar o assunto. Nunca peça desenho, ilustração, 3D, montagem, setas, textos, gráficos, logotipos ou pessoas famosas.
+- `"tipo": "foto"` (Turismo, Mundo, Governo e, de preferência, Esportes): fotografia real do **Wikimedia Commons** com licença livre:
   `{ "tipo": "foto", "url": "https://upload.wikimedia.org/...", "legenda": "o que a foto mostra, com o ano se for de arquivo", "credito": "Autor / Wikimedia Commons (licença)" }`.
   Ache pela API: `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=<termo>&gsrlimit=10&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1600` e use o campo `thumburl`.
-  - **Esportes:** a foto do **atleta** (ou do técnico) da notícia, sempre que houver: procure pelo nome completo. Sem foto da pessoa, o estádio ou ginásio do clube ou da competição.
+  - **Esportes:** veja "Fotos de Esportes", abaixo.
   - **Mundo:** o lugar, a cidade, o equipamento ou a organização da notícia.
   - **Governo:** o que **explica o assunto** (o lugar, o prédio em uso, a obra, a atividade). Nunca só o presidente.
   - Tente pelo menos 3 buscas diferentes antes de desistir. A legenda não pode dar a entender que uma foto antiga é de hoje.
+
+#### Fotos de Esportes (variadas; nada de estádio repetido)
+
+1. **Primeiro, a pessoa da notícia** (`foto`): o jogador, o técnico, o dirigente ou o atleta, pelo nome completo no Wikimedia Commons. Vale foto antiga, em outro clube ou na seleção, com o ano na legenda. Em notícia de um clube, escolha o personagem central (quem fez o gol, quem chega ou sai, o técnico).
+2. **Sem foto da pessoa, uma cena criada** (`ia`), que mostre o assunto de perto e de um jeito diferente a cada matéria, por exemplo: contratação ou renovação, mãos assinando um contrato ao lado de uma bola; saída, uma mala esportiva e chuteiras no banco do vestiário; lesão, o fisioterapeuta cuidando de um tornozelo; técnico, uma prancheta tática na beira do campo; goleiro, luvas sujas de grama; torcida, torcedores de costas com as cores do clube; dinheiro e dívidas, a mesa de uma reunião. **Sem rosto reconhecível, sem pessoa real, sem escudo, uniforme oficial, logotipo de clube ou marca, e sem texto na imagem.**
+3. **Estádio ou ginásio só quando a notícia é sobre ele** (obra, venda, interdição, local da final), no **máximo 1 por edição**.
+- Não repita a mesma foto nem o mesmo tipo de cena em duas matérias.
 
 ## Passo 5: validar e publicar
 

@@ -5,6 +5,8 @@ import { readFile } from "node:fs/promises";
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente"];
 const IA = ["longevidade", "pets", "moda"];
+// Em Esportes vale a foto real ou, sem foto da pessoa, a cena criada por IA.
+const FOTO_OU_IA = ["esportes"];
 const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "lutas", "americano", "outros"];
 const SERVICOS = ["Netflix", "Prime Video", "Disney+", "Globoplay"];
 const MAXIMO = { turismo: 4500, guerras: 2600 };
@@ -78,9 +80,9 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (!Array.isArray(m.fontes) || !m.fontes.length || m.fontes.length > 10) e("de 1 a 10 fontes");
   else for (const f of m.fontes) if (!texto(f.nome, 2, 200) || !https(f.url) || (f.data && !/^\d{4}-\d\d-\d\d$/.test(f.data))) e(`fonte inválida: ${JSON.stringify(f).slice(0, 160)}`);
   const i = m.imagem;
-  if (IA.includes(m.secao)) {
+  if (IA.includes(m.secao) || (FOTO_OU_IA.includes(m.secao) && i?.tipo === "ia")) {
     if (i?.tipo !== "ia" || !texto(i.cena, 40, 700)) e("precisa de imagem do tipo ia, com cena de 40 a 700 caracteres");
-  } else if (i?.tipo !== "foto") e("precisa de foto real (Wikimedia Commons)");
+  } else if (i?.tipo !== "foto") e("precisa de foto real (Wikimedia Commons)" + (FOTO_OU_IA.includes(m.secao) ? " ou cena do tipo ia" : ""));
   else {
     if (!wikimedia(i.url)) e("foto só do Wikimedia Commons");
     if (!texto(i.credito, 5, 200) || !/wikimedia commons/i.test(i.credito)) e("crédito: Autor / Wikimedia Commons (licença)");
@@ -101,6 +103,9 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
 }
 const n = s => (ed.materias || []).filter(m => m.secao === s).length;
+// Esportes: nada de edição só com estádios.
+const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.imagem?.tipo === "foto" && /est[aá]dio|arena|gin[aá]sio|stadium/i.test(m.imagem.legenda || ""));
+if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de estádio ou ginásio (máximo 1): ${estadios.map(m => m.id).join(", ")}. Troque pela pessoa da notícia ou por uma cena do tipo ia`);
 const faltam = SECOES.filter(s => !n(s));
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
 if (n("moda") !== 2) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens)`);
