@@ -5,15 +5,51 @@ import { readFile } from "node:fs/promises";
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente"];
 const IA = ["longevidade", "pets", "moda"];
+const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "lutas", "americano", "outros"];
+const SERVICOS = ["Netflix", "Prime Video", "Disney+", "Globoplay"];
+const MAXIMO = { turismo: 4500, guerras: 2600 };
 const arquivo = new URL(`../relatorios/jornal/edicoes/${dia}.json`, import.meta.url);
 const ed = JSON.parse(await readFile(arquivo, "utf8"));
-const erros = [];
+const erros = [], avisos = [];
 const texto = (v, min, max) => typeof v === "string" && v.trim().length >= min && v.trim().length <= max;
-const https = v => typeof v === "string" && v.length <= 600 && /^https:\/\/[^\s"'<>()]+(\([^\s"'<>()]*\)[^\s"'<>()]*)*$/.test(v);
+const https = v => typeof v === "string" && v.length <= 600 && /^https:\/\/[^\s"'<>]+$/.test(v);
+const wikimedia = v => https(v) && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(v);
+
+function grafico(g, e) {
+  if (!g || !["barras", "tabela", "fluxo"].includes(g.tipo)) return e("grafico.tipo deve ser barras, tabela ou fluxo");
+  if (!texto(g.titulo, 3, 160)) e("grafico precisa de titulo (3 a 160 caracteres)");
+  if (g.nota && !texto(g.nota, 1, 240)) e("grafico.nota com até 240 caracteres");
+  if (g.tipo === "tabela") {
+    const n = g.colunas?.length;
+    if (!(n >= 2 && n <= 4) || !g.colunas.every(c => texto(c, 1, 60))) return e("tabela: de 2 a 4 colunas (até 60 caracteres)");
+    if (!Array.isArray(g.linhas) || !g.linhas.length || g.linhas.length > 10 || !g.linhas.every(l => Array.isArray(l) && l.length === n && l.every(c => texto(c, 1, 120)))) e("tabela: de 1 a 10 linhas, cada uma com o mesmo número de colunas (até 120 caracteres)");
+    return;
+  }
+  if (!Array.isArray(g.itens) || g.itens.length < 2 || g.itens.length > 8) return e("grafico precisa de 2 a 8 itens");
+  for (const i of g.itens) {
+    if (!texto(i.rotulo, 1, 160)) e("cada item do grafico precisa de rotulo");
+    if (i.texto && !texto(i.texto, 1, 60)) e("item.texto com até 60 caracteres");
+    if (g.tipo === "barras" && !(typeof i.valor === "number" && i.valor >= 0)) e("barras: cada item precisa de valor numérico (zero ou positivo)");
+  }
+}
+
+function guerras(lista, e) {
+  if (!Array.isArray(lista) || !lista.length || lista.length > 40) return e("a matéria fixada precisa do campo guerras (1 a 40)");
+  for (const [k, g] of lista.entries()) {
+    const x = t => e(`guerra ${k + 1} (${g.nome || "?"}): ${t}`);
+    if (!texto(g.nome, 3, 160) || !texto(g.regiao, 2, 60) || !texto(g.inicio, 4, 60)) x("precisa de nome, regiao e inicio");
+    if (!Array.isArray(g.paises) || !g.paises.length || g.paises.length > 12 || !g.paises.every(p => /^[A-Z]{3}$/.test(p))) x("paises: códigos ISO de 3 letras");
+    if (!(Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180)) x("lat e lon em graus");
+    if (!Array.isArray(g.lados) || !g.lados.length || g.lados.length > 6 || !g.lados.every(l => texto(l.nome, 2, 120) && (l.mortos === null || texto(l.mortos, 2, 120)))) x("lados: nome e mortos (texto ou null)");
+    if (g.lados?.some(l => l.mortos) && !g.fonte) x("com número de mortos, informe a fonte");
+    if (g.fonte && !(texto(g.fonte.nome, 2, 120) && https(g.fonte.url))) x("fonte: nome e url");
+    if (g.nota_mortos && !texto(g.nota_mortos, 2, 400)) x("nota_mortos com até 400 caracteres");
+  }
+}
 
 if (ed.data !== dia) erros.push(`data "${ed.data}" diferente de ${dia}`);
 if (!Array.isArray(ed.materias) || !ed.materias.length) erros.push("materias precisa ser uma lista com matérias");
-if ((ed.materias || []).length > 80) erros.push("no máximo 80 matérias");
+if ((ed.materias || []).length > 90) erros.push("no máximo 90 matérias");
 const ids = new Set(), titulos = new Set();
 for (const [k, m] of (ed.materias || []).entries()) {
   const nome = `matéria ${k + 1} (${m.id || "sem id"})`;
@@ -22,38 +58,53 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (ids.has(m.id)) e("id repetido");
   ids.add(m.id);
   if (!SECOES.includes(m.secao)) { e(`seção "${m.secao}" não existe`); continue; }
-  if (!texto(m.titulo, 8, 200)) e("título precisa ter de 8 a 200 caracteres");
+  // Nome de filme pode ser curto.
+  if (!texto(m.titulo, m.secao === "filmes" ? 1 : 8, 200)) e("título precisa ter de 8 a 200 caracteres (filmes: o nome)");
   const t = String(m.titulo || "").trim().toLowerCase();
   if (titulos.has(t)) e("título repetido");
   titulos.add(t);
-  if (/<[a-z/!]/i.test(`${m.titulo} ${m.resumo || ""} ${m.texto || ""}`)) e("sem HTML");
+  if (/<[a-z/!]/i.test(`${m.titulo} ${m.texto || ""}`)) e("sem HTML");
+  if (/^##/m.test(m.texto || "")) e("sem subtítulos (##) no texto");
   if (m.secao === "filmes") {
     if (!texto(m.texto, 80, 2200)) e("texto de filme precisa ter de 80 a 2.200 caracteres");
-    if (m.resumo || m.imagem || m.fontes?.length) e("filme não tem resumo, imagem nem fontes");
+    if (m.imagem || m.fontes?.length) e("filme não tem imagem nem fontes");
+    const f = m.filme;
+    if (!f || !texto(f.titulo_original, 1, 160) || !["filme", "serie"].includes(f.tipo) || !SERVICOS.includes(f.servico) || !Number.isInteger(f.ano)) e("filme: {titulo_original, titulo, ano, tipo: filme|serie, servico}");
     continue;
   }
-  if (!texto(m.texto, 200, 12000)) e("texto precisa ter de 200 a 12.000 caracteres");
-  if (/!\[/.test(m.texto || "") || /^## *fontes/im.test(m.texto || "")) e("sem imagens e sem seção Fontes no texto");
-  if (!texto(m.resumo, 20, 500)) e("resumo precisa ter de 20 a 500 caracteres");
+  const max = MAXIMO[m.secao] || 2200;
+  if (!texto(m.texto, 400, max)) e(`texto precisa ter de 400 a ${max} caracteres (tem ${String(m.texto || "").trim().length})`);
+  if (m.secao !== "turismo" && /!\[/.test(m.texto || "")) e("fotos no texto só em Turismo");
   if (!Array.isArray(m.fontes) || !m.fontes.length || m.fontes.length > 10) e("de 1 a 10 fontes");
   else for (const f of m.fontes) if (!texto(f.nome, 2, 200) || !https(f.url) || (f.data && !/^\d{4}-\d\d-\d\d$/.test(f.data))) e(`fonte inválida: ${JSON.stringify(f).slice(0, 160)}`);
   const i = m.imagem;
-  if (IA.includes(m.secao) && i?.tipo !== "ia") e("precisa de imagem do tipo ia");
-  if (m.secao === "turismo" && i?.tipo !== "foto") e("turismo precisa de foto real");
-  if (!i) continue;
-  if (i.tipo === "ia") {
-    if (!IA.includes(m.secao)) e("imagem de IA só em Saúde, Pets e Moda");
-    if (!texto(i.cena, 40, 700)) e("cena precisa ter de 40 a 700 caracteres");
-  } else if (i.tipo === "foto") {
-    if (!https(i.url) || !i.url.startsWith("https://upload.wikimedia.org/")) e("foto só do Wikimedia Commons (https://upload.wikimedia.org/...)");
+  if (IA.includes(m.secao)) {
+    if (i?.tipo !== "ia" || !texto(i.cena, 40, 700)) e("precisa de imagem do tipo ia, com cena de 40 a 700 caracteres");
+  } else if (i?.tipo !== "foto") e("precisa de foto real (Wikimedia Commons)");
+  else {
+    if (!wikimedia(i.url)) e("foto só do Wikimedia Commons");
     if (!texto(i.credito, 5, 200) || !/wikimedia commons/i.test(i.credito)) e("crédito: Autor / Wikimedia Commons (licença)");
     if (i.legenda && !texto(i.legenda, 3, 200)) e("legenda com até 200 caracteres");
-  } else e("imagem.tipo deve ser ia ou foto");
+  }
+  if (m.secao === "esportes" && !ESPORTES.includes(m.esporte)) e(`esporte deve ser um destes: ${ESPORTES.join(", ")}`);
+  if (m.secao === "turismo") {
+    if (!texto(m.pais, 2, 60)) e("turismo precisa do campo pais");
+    const fotos = [...String(m.texto || "").matchAll(/^!\[[^\]]*\]\(([^)\s]+(?:\([^)\s]*\)[^)\s]*)*)\)\s*$/gm)].map(x => x[1]);
+    if (fotos.filter(wikimedia).length < 3 || fotos.some(u => !wikimedia(u))) e("turismo: pelo menos 3 fotos de lugares no texto, só do Wikimedia, uma por linha");
+    if (!/R\$/.test(m.texto || "")) e("turismo: roteiro com valores estimados por adulto (R$)");
+  }
+  if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
+  const estudo = (m.secao === "pets" || m.secao === "longevidade") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
+  if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
+  if (m.grafico) grafico(m.grafico, e);
+  if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
+  if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
 }
-if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }
-const n = s => ed.materias.filter(m => m.secao === s).length;
+const n = s => (ed.materias || []).filter(m => m.secao === s).length;
 const faltam = SECOES.filter(s => !n(s));
-if (faltam.length) console.log("Aviso: seções sem matéria:", faltam.join(", "));
-if (n("moda") !== 2) console.log(`Aviso: Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens).`);
-if (!ed.materias.some(m => m.secao === "guerras" && m.fixada)) console.log("Aviso: falta a lista fixada das guerras em Mundo.");
+if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
+if (n("moda") !== 2) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens)`);
+if (!(ed.materias || []).some(m => m.secao === "guerras" && m.fixada)) avisos.push("falta a lista fixada das guerras em Mundo");
+if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }
+for (const a of avisos) console.log("Aviso:", a);
 console.log(`ok: ${ed.materias.length} matérias em ${dia} (${SECOES.map(s => `${s} ${n(s)}`).join(", ")})`);

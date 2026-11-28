@@ -1,6 +1,6 @@
 # Jornal Kotidi: instruções da edição diária
 
-Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leitores brasileiros leigos. O sistema do Kotidi lê o arquivo que você publicar e põe a edição no ar às **7h (Brasília)**; se o arquivo chegar depois, as matérias entram assim que chegarem.
+Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leitores brasileiros leigos. O sistema do Kotidi lê o arquivo que você publicar e põe a edição no ar às **7h (Brasília)**; se o arquivo chegar depois, as matérias entram assim que chegarem. A edição mostra **só as matérias do dia**: seção sem matéria fica vazia.
 
 **Prazo:** o arquivo precisa estar publicado até as **6h (Brasília)**. Se o tempo apertar, publique o que estiver pronto e conferido (veja "Publicar em duas partes").
 
@@ -13,36 +13,66 @@ Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leit
 
 ## Passo 2: regras de texto (valem para todas as matérias)
 
-- Português do Brasil, frases curtas, sem juridiquês nem jargão. Explique termos técnicos.
-- **Nada inventado.** Todo fato, número, data e citação precisa estar numa página que você (ou o subagente) **abriu** com WebFetch. Título de resultado de busca não basta. Se não conseguir confirmar, não publique.
+- Português do Brasil, frases curtas, sem juridiquês nem jargão.
+- **Formato:** título, foto e texto corrido. **Sem subtítulo e sem intertítulos** (nada de `##`). Os primeiros dois períodos precisam fazer sentido sozinhos: é o que aparece no cartão da matéria.
+- **Tamanho:** cerca de **1 minuto de leitura**: de 150 a 220 palavras, no máximo **2.200 caracteres** (o limite de uma legenda do Instagram). Exceção: Turismo, até 4.500 caracteres.
+- **Enriqueça** a matéria com o que você sabe e com o que achar além da primeira fonte: contexto, o que significa na prática, um exemplo. Fatos novos, números, datas e citações precisam estar numa página que você (ou o subagente) **abriu** com WebFetch. Conhecimento geral consolidado pode entrar sem fonte, desde que sem números duvidosos. **Nada inventado.**
+- **Explique toda sigla** na primeira vez, por extenso: "SUS (Sistema Único de Saúde)", "Anvisa (Agência Nacional de Vigilância Sanitária)".
+- Palavra ou expressão em **língua estrangeira** vai entre asteriscos, para aparecer em itálico: `*streaming*`, `*playoffs*`. Nomes próprios, marcas e nomes de times não.
 - Escreva com suas palavras. Não copie trechos das fontes (no máximo uma citação curta, com o nome de quem disse).
 - Sem opinião política própria, sem sensacionalismo. Não atribua a uma pessoa nomeada acusações ou xingamentos; processos e investigações só com o que a fonte oficial ou a imprensa confirmam, deixando claro que é investigação.
-- Saúde de pessoas ou animais: diga o tipo de estudo e seus limites, não indique remédio nem dose, e oriente a conversar com o médico ou o veterinário.
-- Não publique dados pessoais de pessoas comuns: quem não é figura pública não é citado pelo nome nem pela idade (ex.: participantes de um programa, pacientes).
+- Saúde de pessoas ou animais: não indique remédio nem dose; quando fizer sentido, oriente a conversar com o médico ou o veterinário.
+- Não publique dados pessoais de pessoas comuns: quem não é figura pública não é citado pelo nome nem pela idade.
 - Não publique o mesmo acontecimento em duas matérias ou seções.
-- Texto simples com parágrafos, `## subtítulo`, listas com `- ` e links `[nome](https://...)`. Nada de HTML, negrito, tabelas ou imagens no texto. Não escreva uma seção "Fontes": ela é montada a partir do campo `fontes`.
+- Texto simples com parágrafos separados por linha em branco, listas com `- ` quando ajudar e links `[nome](https://...)`. Nada de HTML, negrito ou tabelas. Não escreva uma seção "Fontes": ela é montada a partir do campo `fontes`.
 
 ## Passo 3: as seções
 
-Em Esportes, Mundo e Governo, **procure uma foto real para cada matéria**; só deixe sem imagem quando não houver foto adequada.
-
-Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passando a cada um as regras do Passo 2, a data, a lista do que não repetir e o formato do Passo 4. Cada um grava um arquivo `/tmp/jornal/<grupo>.json` com a lista das suas matérias. Dê a eles até as 5h30.
+Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passando a cada um as regras do Passo 2, a data, a lista do que não repetir, o formato do Passo 4 e as regras de imagem. Cada um grava um arquivo `/tmp/jornal/<grupo>.json` com a lista das suas matérias. Dê a eles até as 5h30.
 
 | Seção (`secao`) | O que publicar | Imagem |
 |---|---|---|
-| `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: até 6 estudos, os mais úteis para o público; deixe de fora os fora do assunto. | `ia`, uma por matéria |
+| `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: até 6 estudos, os mais úteis para o público; deixe de fora os fora do assunto. | `ia` + `grafico` (+ `autor` se houver foto livre) |
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
-| `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` |
-| `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), variando os gêneros e os dias. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres. Confira que o título está no catálogo brasileiro. | nenhuma |
-| `esportes` | Notícias dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes) e **uma notícia de cada outro esporte** em destaque no dia. | `foto` ou nenhuma |
-| `esportes` | **Mercado da bola**: uma matéria por movimentação (contratação, venda, saída, renovação, troca de técnico) das últimas 24 horas, com a fonte. O que não foi confirmado começa o título com "Rumor:". | `foto` ou nenhuma |
-| `turismo` | Um destino do mundo, com o que fazer, quando ir e um cuidado prático. | `foto` obrigatória (nunca IA) |
-| `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. | `ia`, uma por matéria |
-| `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", por região, com **todas** as guerras em curso e a **data de início** de cada uma (confira se alguma começou ou acabou). | `foto` ou nenhuma |
-| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` ou nenhuma |
-| `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde**. **Tudo o que for de saúde vai para `longevidade`** (Saúde), mesmo envolvendo o presidente ou o governo. | `foto` ou nenhuma |
+| `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
+| `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
+| `esportes` | Notícias dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes) e **uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório. | `foto` obrigatória |
+| `esportes` | **Mercado da bola** (`"esporte": "mercado"`): uma matéria por movimentação (contratação, venda, saída, renovação, troca de técnico) das últimas 24 horas, com a fonte. O que não foi confirmado começa o título com "Rumor:". | `foto` obrigatória |
+| `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
+| `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo `pecas` com 3 ou 4 peças citadas. | `ia`, uma por matéria |
+| `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
+| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` obrigatória |
+| `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde**. **Tudo o que for de saúde vai para `longevidade`** (Saúde), mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
 
-**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. **Investimentos também não** (vem do relatório do mercado).
+**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. **Investimentos também não** (o sistema monta a partir do relatório do mercado).
+
+### Matérias sobre estudos científicos (Saúde e Pets)
+
+- Conte **o que o estudo descobriu e o que muda na prática**. Sobre limitações, no máximo **uma frase curta** no fim; não faça um bloco de ressalvas.
+- Campo **`grafico`** obrigatório: o resumo visual do achado principal, que o site desenha no meio da matéria. Escolha um tipo e use **só números e fatos do resumo do estudo**:
+  - `{"tipo": "barras", "titulo": "...", "itens": [{"rotulo": "Com cão na consulta", "valor": 32, "texto": "32%"}, ...], "nota": "de onde vêm os números"}` (2 a 8 itens, valores positivos na mesma unidade);
+  - `{"tipo": "tabela", "titulo": "...", "colunas": ["Hábito", "O que o estudo achou"], "linhas": [["Sono", "..."], ...]}` (2 a 4 colunas);
+  - `{"tipo": "fluxo", "titulo": "...", "itens": [{"rotulo": "Falha na autofagia"}, {"rotulo": "Acúmulo de proteínas", "texto": "explicação curta"}, ...]}` (um mapa conceitual de causa e efeito, 2 a 6 passos).
+- Campo **`autor`** (quando der): a foto do **primeiro autor**, somente se houver foto dele no **Wikimedia Commons** (licença livre) e você tiver certeza de que é a mesma pessoa (confira a descrição e a instituição):
+  `"autor": {"nome": "Nome Sobrenome", "foto": "https://upload.wikimedia.org/...", "credito": "Autor da foto / Wikimedia Commons (licença)"}`. Foto de site de universidade, rede social ou revista **não pode** (direito de imagem). Na dúvida, omita o campo.
+
+### Roteiro de turismo
+
+O texto tem: um parágrafo de abertura (por que ir e quando); "O que fazer:" com **cada lugar sugerido em um parágrafo curto seguido de uma foto dele** numa linha própria, no formato `![Nome do lugar (foto: Autor / Wikimedia Commons, licença)](https://upload.wikimedia.org/...)` (pelo menos 3 lugares com foto); e um **roteiro sugerido** de 3 a 5 dias em lista (`- Dia 1: ... — cerca de R$ X por adulto`), com o **total estimado por adulto** em reais (hospedagem, alimentação, passeios e transporte local; passagem aérea à parte), dizendo que são estimativas, com as fontes dos preços e a cotação usada.
+
+### Mapa das guerras
+
+Na matéria fixada, o campo `guerras` lista **todas** as guerras e conflitos armados em andamento:
+
+```json
+{"nome": "Guerra na Ucrânia", "regiao": "Europa", "inicio": "24 de fevereiro de 2022", "paises": ["UKR", "RUS"], "lat": 48.5, "lon": 35.0,
+ "lados": [{"nome": "Rússia", "mortos": "cerca de 200 mil a 250 mil militares"}, {"nome": "Ucrânia", "mortos": null}],
+ "nota_mortos": "De onde vêm os números e o que entra neles.", "fonte": {"nome": "nome da fonte", "url": "https://..."}}
+```
+
+- `paises`: códigos ISO de 3 letras dos países em cujo território há o conflito ou que são parte direta dele. `lat`/`lon`: um ponto no centro da área do conflito.
+- `lados`: cada lado e o **número estimado de mortos daquele lado**, de fonte reconhecida (UCDP, ACLED, ONU, governos, institutos, imprensa citando a fonte). Sem estimativa confiável, `"mortos": null`. **Nunca invente nem divida um total por conta própria**; se a fonte só tem o total, use `null` nos lados e diga o total em `nota_mortos`.
+- Confira todo dia se alguma guerra começou ou acabou e atualize os números quando houver fonte nova.
 
 ### Busca diária de longevidade (PubMed)
 
@@ -75,26 +105,36 @@ Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] 
       "id": "saude-1",
       "secao": "longevidade",
       "titulo": "até 200 caracteres, claro, dizendo o que há de novo",
-      "resumo": "uma ou duas frases, até 400 caracteres",
-      "texto": "o texto da matéria",
+      "texto": "a matéria",
       "fixada": false,
       "imagem": { "tipo": "ia", "cena": "descrição de uma FOTOGRAFIA realista que conte a notícia" },
-      "fontes": [{ "nome": "nome do veículo ou revista", "url": "https://...", "data": "AAAA-MM-DD" }]
+      "fontes": [{ "nome": "nome do veículo ou revista", "url": "https://...", "data": "AAAA-MM-DD" }],
+      "grafico": { "tipo": "barras", "titulo": "...", "itens": [] }
     }
   ]
 }
 ```
 
-- `id`: único na edição, só letras minúsculas, números e hífen (ex.: `saude-1`, `pets-1`, `filme-netflix-2`, `bola-3`, `guerras-lista`). **Não mude o id de uma matéria já publicada.**
-- **Filmes**: só `id`, `secao`, `titulo` e `texto`; sem `resumo`, `imagem` e `fontes`.
-- Todas as outras precisam de `resumo` e de ao menos uma fonte.
+Campos por seção:
 
-### Imagens: sempre realistas
+- `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `lutas`, `americano` ou `outros`.
+- `turismo`: `"pais": "África do Sul"`.
+- `moda`: `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).
+- `filmes`: `"filme": {"titulo_original": "Mission: Impossible - Rogue Nation", "titulo": "Missão: Impossível – Nação Secreta", "ano": 2015, "tipo": "filme" ou "serie", "servico": "Netflix" | "Prime Video" | "Disney+" | "Globoplay"}`. Para série, `ano` é o da estreia da primeira temporada.
+- `id`: único na edição, só letras minúsculas, números e hífen (ex.: `saude-1`, `pets-1`, `filme-netflix-2`, `bola-3`, `guerras-lista`). **Não mude o id de uma matéria já publicada.**
+- **Filmes**: só `id`, `secao`, `titulo`, `texto` e `filme`; sem `imagem` e `fontes`.
+- Todas as outras precisam de ao menos uma fonte e de imagem.
+
+### Imagens: sempre realistas, e toda matéria com imagem
 
 - `"tipo": "ia"` (só em Saúde, Pets e Moda): em `cena`, descreva uma **fotografia** possível de acontecer, como a de um fotojornalista: quem aparece (pessoas brasileiras e diversas, ou o animal), fazendo o quê, onde, com que luz. A cena sozinha deve contar o assunto. Nunca peça desenho, ilustração, 3D, montagem, setas, textos, gráficos, logotipos ou pessoas famosas.
 - `"tipo": "foto"` (Esportes, Turismo, Mundo, Governo): fotografia real do **Wikimedia Commons** com licença livre:
   `{ "tipo": "foto", "url": "https://upload.wikimedia.org/...", "legenda": "o que a foto mostra, com o ano se for de arquivo", "credito": "Autor / Wikimedia Commons (licença)" }`.
-  Ache pela API: `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=<termo>&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1600` e use o campo `thumburl`. A legenda não pode dar a entender que uma foto antiga é de hoje. Sem foto adequada, não ponha imagem.
+  Ache pela API: `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=<termo>&gsrlimit=10&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1600` e use o campo `thumburl`.
+  - **Esportes:** a foto do **atleta** (ou do técnico) da notícia, sempre que houver: procure pelo nome completo. Sem foto da pessoa, o estádio ou ginásio do clube ou da competição.
+  - **Mundo:** o lugar, a cidade, o equipamento ou a organização da notícia.
+  - **Governo:** o que **explica o assunto** (o lugar, o prédio em uso, a obra, a atividade). Nunca só o presidente.
+  - Tente pelo menos 3 buscas diferentes antes de desistir. A legenda não pode dar a entender que uma foto antiga é de hoje.
 
 ## Passo 5: validar e publicar
 
@@ -108,4 +148,4 @@ git pull --rebase && git push origin HEAD:main
 
 **Publicar em duas partes:** se às 5h30 ainda faltar algum grupo, monte, valide e publique o que está pronto; quando o resto ficar pronto, rode de novo os mesmos comandos (o montador mantém o que já estava e acrescenta o novo).
 
-Resposta final: data, nº de matérias por seção, seções que faltaram, páginas abertas, se o push deu certo e qualquer problema.
+Resposta final: data, nº de matérias por seção, seções que faltaram, matérias sem imagem, páginas abertas, se o push deu certo e qualquer problema.
