@@ -42,6 +42,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `esportes` | **Mercado da bola** (`"esporte": "mercado"`): as demais movimentações das últimas 24 horas, uma matéria por movimentação, com a fonte, **sem repetir** a que já saiu como notícia de um clube. O que não foi confirmado começa o título com "Rumor:". | `foto` ou `ia` |
 | `esportes` | **Uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório em todas as matérias da seção. | `foto` ou `ia` |
 | `esportes` | **Atletismo todos os dias** (`"esporte": "atletismo"`; o site tem o filtro fixo): uma notícia das últimas 24 horas (World Athletics, CBAt, a Confederação Brasileira de Atletismo, corridas de rua, maratonas). Sem notícia nova nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu. Triatlo continua em `outros`. | `foto` ou `ia` |
+| `esportes` | **Surfe todos os dias** (`"esporte": "surfe"`; o site tem o filtro fixo): o resultado ou a notícia mais importante das últimas 24 horas (circuito mundial da WSL, CBSurf, campeonatos no Brasil, ondas gigantes, brasileiros em destaque). Sem notícia nova nesse prazo, a mais recente dos últimos 7 dias que ainda não saiu; sem nenhuma, não publique. | `foto` ou `ia` |
 | `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo `pecas` com 3 ou 4 peças citadas. | `ia`, uma por matéria |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
@@ -165,7 +166,7 @@ Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] 
 
 Campos por seção:
 
-- `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `atletismo`, `lutas`, `americano` ou `outros`.
+- `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `atletismo`, `surfe`, `lutas`, `americano` ou `outros`.
 - `economia` e `investimentos`: `"estudo": {...}` (veja "Estudos de economia e finanças").
 - `turismo`: `"pais": "África do Sul"` e `"custos"` (veja "Quanto custa ir").
 - `moda`: `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).

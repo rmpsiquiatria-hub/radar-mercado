@@ -9,7 +9,7 @@ const IA = ["longevidade", "pets", "moda", "economia", "investimentos"];
 const ESTUDOS = ["economia", "investimentos"];
 // Em Esportes vale a foto real ou, sem foto da pessoa, a cena criada por IA.
 const FOTO_OU_IA = ["esportes"];
-const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "atletismo", "lutas", "americano", "outros"];
+const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "atletismo", "surfe", "lutas", "americano", "outros"];
 const SERVICOS = ["Netflix", "Prime Video", "Disney+", "Globoplay"];
 const MAXIMO = { turismo: 4500, guerras: 2600 };
 const arquivo = new URL(`../relatorios/jornal/edicoes/${dia}.json`, import.meta.url);
@@ -135,6 +135,7 @@ if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
 // Filmes e séries: um de cada em cada serviço.
 for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);
 if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "atletismo")) avisos.push("Esportes: falta a notícia de atletismo");
+if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "surfe")) avisos.push("Esportes: falta a notícia de surfe (se houver alguma dos últimos 7 dias)");
 if (n("moda") !== 2) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens)`);
 if (!(ed.materias || []).some(m => m.secao === "guerras" && m.fixada)) avisos.push("falta a lista fixada das guerras em Mundo");
 if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }
