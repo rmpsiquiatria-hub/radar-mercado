@@ -7,7 +7,7 @@ const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", 
 const IA = ["longevidade", "pets", "moda"];
 // Em Esportes vale a foto real ou, sem foto da pessoa, a cena criada por IA.
 const FOTO_OU_IA = ["esportes"];
-const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "lutas", "americano", "outros"];
+const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "atletismo", "lutas", "americano", "outros"];
 const SERVICOS = ["Netflix", "Prime Video", "Disney+", "Globoplay"];
 const MAXIMO = { turismo: 4500, guerras: 2600 };
 const arquivo = new URL(`../relatorios/jornal/edicoes/${dia}.json`, import.meta.url);
@@ -35,11 +35,24 @@ function grafico(g, e) {
   }
 }
 
+const PARTES = ["passagem", "hospedagem", "alimentacao", "passeios", "transporte", "seguro", "chip"];
+function custos(c, e) {
+  if (!c || !texto(c.saida, 2, 60) || !(Number.isInteger(c.dias) && c.dias >= 1 && c.dias <= 60)) return e("turismo precisa do campo custos {saida, dias, itens}");
+  for (const parte of PARTES) {
+    const i = c.itens?.[parte];
+    if (!i || !(i.valor === null || (typeof i.valor === "number" && i.valor >= 0 && i.valor <= 1000000))) e(`custos.itens.${parte}: {valor em reais ou null, nota}`);
+    else if (i.nota && !texto(i.nota, 2, 200)) e(`custos.itens.${parte}.nota com até 200 caracteres`);
+    else if (i.valor === null && !i.nota) e(`custos.itens.${parte}: sem valor, diga o motivo em nota`);
+  }
+  if (!PARTES.some(p => typeof c.itens?.[p]?.valor === "number")) e("custos: nenhum valor preenchido");
+}
+
 function guerras(lista, e) {
   if (!Array.isArray(lista) || !lista.length || lista.length > 40) return e("a matéria fixada precisa do campo guerras (1 a 40)");
   for (const [k, g] of lista.entries()) {
     const x = t => e(`guerra ${k + 1} (${g.nome || "?"}): ${t}`);
     if (!texto(g.nome, 3, 160) || !texto(g.regiao, 2, 60) || !texto(g.inicio, 4, 60)) x("precisa de nome, regiao e inicio");
+    if (!texto(g.situacao, 10, 400)) x("precisa de situacao (como o conflito está hoje, até 400 caracteres)");
     if (!Array.isArray(g.paises) || !g.paises.length || g.paises.length > 12 || !g.paises.every(p => /^[A-Z]{3}$/.test(p))) x("paises: códigos ISO de 3 letras");
     if (!(Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180)) x("lat e lon em graus");
     if (!Array.isArray(g.lados) || !g.lados.length || g.lados.length > 6 || !g.lados.every(l => texto(l.nome, 2, 120) && (l.mortos === null || texto(l.mortos, 2, 120)))) x("lados: nome e mortos (texto ou null)");
@@ -94,6 +107,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
     const fotos = [...String(m.texto || "").matchAll(/^!\[[^\]]*\]\(([^)\s]+(?:\([^)\s]*\)[^)\s]*)*)\)\s*$/gm)].map(x => x[1]);
     if (fotos.filter(wikimedia).length < 3 || fotos.some(u => !wikimedia(u))) e("turismo: pelo menos 3 fotos de lugares no texto, só do Wikimedia, uma por linha");
     if (!/R\$/.test(m.texto || "")) e("turismo: roteiro com valores estimados por adulto (R$)");
+    custos(m.custos, e);
   }
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
   const estudo = (m.secao === "pets" || m.secao === "longevidade") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
@@ -108,6 +122,9 @@ const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.ima
 if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de estádio ou ginásio (máximo 1): ${estadios.map(m => m.id).join(", ")}. Troque pela pessoa da notícia ou por uma cena do tipo ia`);
 const faltam = SECOES.filter(s => !n(s));
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
+// Filmes e séries: um de cada em cada serviço.
+for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);
+if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "atletismo")) avisos.push("Esportes: falta a notícia de atletismo");
 if (n("moda") !== 2) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens)`);
 if (!(ed.materias || []).some(m => m.secao === "guerras" && m.fixada)) avisos.push("falta a lista fixada das guerras em Mundo");
 if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }

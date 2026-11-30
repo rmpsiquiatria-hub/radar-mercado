@@ -35,10 +35,11 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: até 6 estudos, os mais úteis para o público; deixe de fora os fora do assunto. | `ia` + `grafico` (+ `autor` se houver foto livre) |
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
 | `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
-| `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
+| `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), sendo **1 filme e 1 série em cada serviço** (o site tem os filtros Filmes e Séries), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
 | `esportes` | **Futebol** (o site mostra num grupo só os jogos e o mercado da bola): uma notícia de cada um dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes). A notícia do clube **pode ser sobre o mercado da bola** (contratação, venda, saída, renovação, troca de técnico), quando for o assunto mais importante do dia: então use `"esporte": "mercado"`; nos outros casos, `"futebol"`. | `foto` ou `ia` (veja "Fotos de Esportes") |
 | `esportes` | **Mercado da bola** (`"esporte": "mercado"`): as demais movimentações das últimas 24 horas, uma matéria por movimentação, com a fonte, **sem repetir** a que já saiu como notícia de um clube. O que não foi confirmado começa o título com "Rumor:". | `foto` ou `ia` |
 | `esportes` | **Uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório em todas as matérias da seção. | `foto` ou `ia` |
+| `esportes` | **Atletismo todos os dias** (`"esporte": "atletismo"`; o site tem o filtro fixo): uma notícia das últimas 24 horas (World Athletics, CBAt, a Confederação Brasileira de Atletismo, corridas de rua, maratonas). Sem notícia nova nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu. Triatlo continua em `outros`. | `foto` ou `ia` |
 | `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo `pecas` com 3 ou 4 peças citadas. | `ia`, uma por matéria |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
@@ -59,18 +60,41 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 
 ### Roteiro de turismo
 
-O texto tem: um parágrafo de abertura (por que ir e quando); "O que fazer:" com **cada lugar sugerido em um parágrafo curto seguido de uma foto dele** numa linha própria, no formato `![Nome do lugar (foto: Autor / Wikimedia Commons, licença)](https://upload.wikimedia.org/...)` (pelo menos 3 lugares com foto); e um **roteiro sugerido** de 3 a 5 dias em lista (`- Dia 1: ... — cerca de R$ X por adulto`), com o **total estimado por adulto** em reais (hospedagem, alimentação, passeios e transporte local; passagem aérea à parte), dizendo que são estimativas, com as fontes dos preços e a cotação usada.
+O texto tem: um parágrafo de abertura (por que ir e quando); "O que fazer:" com **cada lugar sugerido em um parágrafo curto seguido de uma foto dele** numa linha própria, no formato `![Nome do lugar (foto: Autor / Wikimedia Commons, licença)](https://upload.wikimedia.org/...)` (pelo menos 3 lugares com foto); e um **roteiro sugerido** de 3 a 5 dias em lista (`- Dia 1: ... — cerca de R$ X por adulto`), com o **total estimado por adulto** em reais (hospedagem, alimentação, passeios e transporte local; passagem aérea à parte), dizendo que são estimativas, com as fontes dos preços e a cotação usada. No texto, o total é só o do roteiro: o quadro completo vai no campo `custos`. Se o **título** falar em preço, diga o que fica de fora (por exemplo, "sem a passagem").
+
+#### Quanto custa ir (campo `custos`, obrigatório)
+
+O site desenha o quadro "Quanto custa ir" e soma o total. Valores em reais, **por adulto, para a viagem inteira** (os mesmos dias do roteiro), saindo de São Paulo, com as sete partes:
+
+```json
+"custos": {"saida": "São Paulo", "dias": 4, "itens": {
+  "passagem": {"valor": 5200, "nota": "ida e volta, classe econômica"},
+  "hospedagem": {"valor": 420, "nota": "3 noites, metade de um quarto duplo simples"},
+  "alimentacao": {"valor": 360, "nota": "4 dias em restaurantes simples"},
+  "passeios": {"valor": 220, "nota": "ingressos dos lugares do roteiro"},
+  "transporte": {"valor": 90, "nota": "ônibus do aeroporto e táxis curtos"},
+  "seguro": {"valor": 120, "nota": "seguro-saúde de viagem, 5 dias"},
+  "chip": {"valor": 60, "nota": "chip virtual (eSIM) com dados para a semana"}
+}}
+```
+
+- Cada preço precisa vir de uma página que você **abriu** (companhia ou buscador de passagens, hotel ou guia, seguradora, operadora de eSIM); ponha essas páginas em `fontes`. Use a mesma cotação do roteiro.
+- Os valores de hospedagem, alimentação, passeios e transporte precisam bater com o roteiro do texto.
+- `nota` curta (até 200 caracteres) dizendo o que o valor inclui.
+- Não achou preço confiável: `{"valor": null, "nota": "por que não há preço"}`. **Nunca invente.** Destino no Brasil: o seguro-saúde e o chip podem ser `null` com a nota "não é necessário em viagem pelo Brasil".
 
 ### Mapa das guerras
 
-Na matéria fixada, o campo `guerras` lista **todas** as guerras e conflitos armados em andamento:
+Na matéria fixada, o campo `guerras` lista **todas** as guerras e conflitos armados em andamento. O **texto** dessa matéria é só uma abertura (400 a 900 caracteres: o que mudou no dia e de onde vem a lista), **sem repetir a lista por região**: o que se sabe de cada guerra vai no quadro dela, no campo `situacao`.
 
 ```json
 {"nome": "Guerra na Ucrânia", "regiao": "Europa", "inicio": "24 de fevereiro de 2022", "paises": ["UKR", "RUS"], "lat": 48.5, "lon": 35.0,
+ "situacao": "Invasão em larga escala da Rússia. Nesta semana, ataques com drones aos dois lados.",
  "lados": [{"nome": "Rússia", "mortos": "cerca de 200 mil a 250 mil militares"}, {"nome": "Ucrânia", "mortos": null}],
  "nota_mortos": "De onde vêm os números e o que entra neles.", "fonte": {"nome": "nome da fonte", "url": "https://..."}}
 ```
 
+- `situacao` (obrigatório): **como o conflito está hoje**, em 1 ou 2 frases curtas (até 300 caracteres): quem luta, se há trégua e a novidade mais recente. Só fatos de páginas abertas.
 - `paises`: códigos ISO de 3 letras dos países em cujo território há o conflito ou que são parte direta dele. `lat`/`lon`: um ponto no centro da área do conflito.
 - `lados`: cada lado e o **número estimado de mortos daquele lado**, de fonte reconhecida (UCDP, ACLED, ONU, governos, institutos, imprensa citando a fonte). Sem estimativa confiável, `"mortos": null`. **Nunca invente nem divida um total por conta própria**; se a fonte só tem o total, use `null` nos lados e diga o total em `nota_mortos`.
 - Confira todo dia se alguma guerra começou ou acabou e atualize os números quando houver fonte nova.
@@ -118,8 +142,8 @@ Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] 
 
 Campos por seção:
 
-- `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `lutas`, `americano` ou `outros`.
-- `turismo`: `"pais": "África do Sul"`.
+- `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `atletismo`, `lutas`, `americano` ou `outros`.
+- `turismo`: `"pais": "África do Sul"` e `"custos"` (veja "Quanto custa ir").
 - `moda`: `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).
 - `filmes`: `"filme": {"titulo_original": "Mission: Impossible - Rogue Nation", "titulo": "Missão: Impossível – Nação Secreta", "ano": 2015, "tipo": "filme" ou "serie", "servico": "Netflix" | "Prime Video" | "Disney+" | "Globoplay"}`. Para série, `ano` é o da estreia da primeira temporada.
 - `id`: único na edição, só letras minúsculas, números e hífen (ex.: `saude-1`, `pets-1`, `filme-netflix-2`, `bola-3`, `guerras-lista`). **Não mude o id de uma matéria já publicada.**
