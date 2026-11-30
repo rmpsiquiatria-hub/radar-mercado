@@ -35,6 +35,8 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: até 6 estudos, os mais úteis para o público; deixe de fora os fora do assunto. | `ia` + `grafico` (+ `autor` se houver foto livre) |
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
 | `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
+| `economia` | **Todos os dias**, 1 matéria sobre um **estudo de economia** (veja "Estudos de economia e finanças"). | `ia` (+ `grafico`) |
+| `investimentos` | **Só aos domingos** (`date +%u` = 7), 1 matéria sobre um **estudo de finanças** publicado na semana. Nos outros dias, nada nesta seção. | `ia` (+ `grafico`) |
 | `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), sendo **1 filme e 1 série em cada serviço** (o site tem os filtros Filmes e Séries), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
 | `esportes` | **Futebol** (o site mostra num grupo só os jogos e o mercado da bola): uma notícia de cada um dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes). A notícia do clube **pode ser sobre o mercado da bola** (contratação, venda, saída, renovação, troca de técnico), quando for o assunto mais importante do dia: então use `"esporte": "mercado"`; nos outros casos, `"futebol"`. | `foto` ou `ia` (veja "Fotos de Esportes") |
 | `esportes` | **Mercado da bola** (`"esporte": "mercado"`): as demais movimentações das últimas 24 horas, uma matéria por movimentação, com a fonte, **sem repetir** a que já saiu como notícia de um clube. O que não foi confirmado começa o título com "Rumor:". | `foto` ou `ia` |
@@ -46,7 +48,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` obrigatória |
 | `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde**. **Tudo o que for de saúde vai para `longevidade`** (Saúde), mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
 
-**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. **Investimentos também não** (o sistema monta a partir do relatório do mercado).
+**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. Em **Investimentos** e **Economia** entram **só as matérias sobre estudos** descritas abaixo: cotações, empresas e leis o sistema monta sozinho.
 
 ### Matérias sobre estudos científicos (Saúde e Pets)
 
@@ -57,6 +59,27 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
   - `{"tipo": "fluxo", "titulo": "...", "itens": [{"rotulo": "Falha na autofagia"}, {"rotulo": "Acúmulo de proteínas", "texto": "explicação curta"}, ...]}` (um mapa conceitual de causa e efeito, 2 a 6 passos).
 - Campo **`autor`** (quando der): a foto do **primeiro autor**, somente se houver foto dele no **Wikimedia Commons** (licença livre) e você tiver certeza de que é a mesma pessoa (confira a descrição e a instituição):
   `"autor": {"nome": "Nome Sobrenome", "foto": "https://upload.wikimedia.org/...", "credito": "Autor da foto / Wikimedia Commons (licença)"}`. Foto de site de universidade, rede social ou revista **não pode** (direito de imagem). Na dúvida, omita o campo.
+
+### Estudos de economia e finanças
+
+**Economia (todo dia):** escolha o estudo **publicado ontem** que mais interessa ao leitor comum (preços, emprego, salário, juros, impostos, dívida das famílias, educação, saúde pública). Sem estudo bom de ontem (fim de semana, feriado), pegue o melhor **dos últimos 7 dias** que ainda não saiu no jornal.
+
+**Finanças (só domingo, seção `investimentos`):** o estudo mais útil para quem investe, publicado **na semana anterior** (segunda a sábado).
+
+Onde procurar (confira a data e abra a página do estudo):
+
+- NBER (National Bureau of Economic Research), novidades: `https://www.nber.org/rss/new.xml` (siga o redirecionamento);
+- arXiv: `https://export.arxiv.org/api/query?search_query=cat:econ*&sortBy=submittedDate&sortOrder=descending&max_results=40` (economia) e `cat:q-fin*` (finanças);
+- revistas revisadas, pela Crossref: `https://api.crossref.org/journals/<ISSN>/works?filter=from-created-date:AAAA-MM-DD,until-created-date:AAAA-MM-DD&rows=40`. Economia: 0002-8282 (American Economic Review), 0033-5533 (Quarterly Journal of Economics), 0022-3808 (Journal of Political Economy), 0012-9682 (Econometrica), 0034-6527 (Review of Economic Studies). Finanças: 0022-1082 (Journal of Finance), 0304-405X (Journal of Financial Economics), 0893-9454 (Review of Financial Studies);
+- Brasil: Texto para Discussão do Ipea e Trabalhos para Discussão do Banco Central; RePEc/IDEAS (`https://ideas.repec.org/`) para localizar.
+
+Regras:
+
+- Escreva a partir de uma página que você abriu (ao menos o resumo do estudo). Sem resumo acessível, escolha outro.
+- Conte **a pergunta, o que o estudo achou e o que isso muda na vida de quem lê**, para leigos. Diga de que país são os dados.
+- Campo **`estudo`** obrigatório: `{"onde": "NBER (documento de trabalho)", "publicado_em": "AAAA-MM-DD", "revisado": false}`. `revisado` é `true` **só** para artigo publicado em revista com revisão por outros pesquisadores; documento de trabalho (NBER, arXiv, Ipea, Banco Central) é `false`.
+- A fonte da matéria é a página do estudo. Não repita um estudo já publicado.
+- **Finanças:** não é recomendação de investimento: não diga o que comprar ou vender, não cite ações específicas como oportunidade e lembre que resultado passado não garante o futuro.
 
 ### Roteiro de turismo
 
@@ -143,6 +166,7 @@ Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] 
 Campos por seção:
 
 - `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `atletismo`, `lutas`, `americano` ou `outros`.
+- `economia` e `investimentos`: `"estudo": {...}` (veja "Estudos de economia e finanças").
 - `turismo`: `"pais": "África do Sul"` e `"custos"` (veja "Quanto custa ir").
 - `moda`: `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).
 - `filmes`: `"filme": {"titulo_original": "Mission: Impossible - Rogue Nation", "titulo": "Missão: Impossível – Nação Secreta", "ano": 2015, "tipo": "filme" ou "serie", "servico": "Netflix" | "Prime Video" | "Disney+" | "Globoplay"}`. Para série, `ano` é o da estreia da primeira temporada.
@@ -152,7 +176,7 @@ Campos por seção:
 
 ### Imagens: sempre realistas, e toda matéria com imagem
 
-- `"tipo": "ia"` (Saúde, Pets, Moda e, quando não houver foto da pessoa, Esportes): em `cena`, descreva uma **fotografia** possível de acontecer, como a de um fotojornalista: quem aparece (pessoas brasileiras e diversas, ou o animal), fazendo o quê, onde, com que luz. A cena sozinha deve contar o assunto. Nunca peça desenho, ilustração, 3D, montagem, setas, textos, gráficos, logotipos ou pessoas famosas.
+- `"tipo": "ia"` (Saúde, Pets, Moda, Economia, Investimentos e, quando não houver foto da pessoa, Esportes): em `cena`, descreva uma **fotografia** possível de acontecer, como a de um fotojornalista: quem aparece (pessoas brasileiras e diversas, ou o animal), fazendo o quê, onde, com que luz. A cena sozinha deve contar o assunto. Nunca peça desenho, ilustração, 3D, montagem, setas, textos, gráficos, logotipos ou pessoas famosas.
 - `"tipo": "foto"` (Turismo, Mundo, Governo e, de preferência, Esportes): fotografia real do **Wikimedia Commons** com licença livre:
   `{ "tipo": "foto", "url": "https://upload.wikimedia.org/...", "legenda": "o que a foto mostra, com o ano se for de arquivo", "credito": "Autor / Wikimedia Commons (licença)" }`.
   Ache pela API: `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=<termo>&gsrlimit=10&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1600` e use o campo `thumburl`.

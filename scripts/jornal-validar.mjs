@@ -3,8 +3,10 @@
 import { readFile } from "node:fs/promises";
 
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
-const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente"];
-const IA = ["longevidade", "pets", "moda"];
+const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente", "economia", "investimentos"];
+const IA = ["longevidade", "pets", "moda", "economia", "investimentos"];
+// Nestas seções, só matéria sobre estudo.
+const ESTUDOS = ["economia", "investimentos"];
 // Em Esportes vale a foto real ou, sem foto da pessoa, a cena criada por IA.
 const FOTO_OU_IA = ["esportes"];
 const ESPORTES = ["futebol", "mercado", "basquete", "automobilismo", "tenis", "volei", "atletismo", "lutas", "americano", "outros"];
@@ -112,6 +114,11 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
   const estudo = (m.secao === "pets" || m.secao === "longevidade") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
+  if (ESTUDOS.includes(m.secao)) {
+    const x = m.estudo;
+    if (!x || !texto(x.onde, 2, 120) || !/^\d{4}-\d\d-\d\d$/.test(x.publicado_em || "") || typeof x.revisado !== "boolean") e("precisa do campo estudo {onde, publicado_em: AAAA-MM-DD, revisado: true|false}");
+    else if (x.publicado_em > dia) e("estudo.publicado_em está no futuro");
+  }
   if (m.grafico) grafico(m.grafico, e);
   if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
@@ -120,7 +127,10 @@ const n = s => (ed.materias || []).filter(m => m.secao === s).length;
 // Esportes: nada de edição só com estádios.
 const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.imagem?.tipo === "foto" && /est[aá]dio|arena|gin[aá]sio|stadium/i.test(m.imagem.legenda || ""));
 if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de estádio ou ginásio (máximo 1): ${estadios.map(m => m.id).join(", ")}. Troque pela pessoa da notícia ou por uma cena do tipo ia`);
-const faltam = SECOES.filter(s => !n(s));
+const domingo = new Date(`${dia}T12:00:00Z`).getUTCDay() === 0;
+const faltam = SECOES.filter(s => !n(s) && (s !== "investimentos" || domingo));
+if (n("investimentos") && !domingo) avisos.push("Investimentos (estudo de finanças) é só aos domingos");
+if (n("investimentos") > 1 || n("economia") > 1) avisos.push("o combinado é um estudo por seção");
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
 // Filmes e séries: um de cada em cada serviço.
 for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);
