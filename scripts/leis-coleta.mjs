@@ -2,7 +2,8 @@
 //   node scripts/leis-coleta.mjs [AAAA-MM-DD]   (default: today in Brasília)
 //   node scripts/leis-coleta.mjs --recuperar     (reads again the federal gazette of recent days that failed)
 // Sources:
-//   federal   Diário Oficial da União, Seção 1 (+ extra edition), in.gov.br "leiturajornal" index
+//   federal   Diário Oficial da União, Seção 1 (+ extra edition): INLABS XML when the account is set,
+//             otherwise the in.gov.br "leiturajornal" index
 //             and each act's page for the full text; Seções 2 (people) and 3 (contracts, tenders,
 //             companies) only as a list (lista: true), for the site's filters;
 //   estadual  Diário Oficial do RS, the site's own REST backend (doe-backend.pro.rs.gov.br); personnel
@@ -53,7 +54,74 @@ async function pool(list, n, fn) {
 /* ---------- federal: DOU ---------- */
 const SECOES_DOU = { do1: "DOU", do1e: "DOU (extra)", do2: "DOU Seção 2", do3: "DOU Seção 3" };
 const TODAS_SECOES = Object.keys(SECOES_DOU);
+// Since 25/11/2026 in.gov.br answers robots with "Request Rejected". When the INLABS account is set
+// (secrets INLABS_EMAIL / INLABS_SENHA), the gazette comes from INLABS, the Imprensa Nacional's free
+// service for programs: one ZIP of XML files per section and day, with each act's full text inside.
+// Without the account (or if INLABS fails) the old in.gov.br page is tried.
+const INLABS = "https://inlabs.in.gov.br/", ORIGEM = { origem: "736372697074" };
+const SECOES_INLABS = { do1: "DO1", do1e: "DO1E", do2: "DO2", do3: "DO3" };
+let inlabsCookie;
+async function inlabsLogin() {
+  if (inlabsCookie !== undefined) return inlabsCookie;
+  inlabsCookie = null;
+  const { INLABS_EMAIL: email, INLABS_SENHA: senha } = process.env;
+  if (!email || !senha) return null;
+  const r = await fetch(INLABS + "logar.php", { method: "POST", redirect: "manual", signal: AbortSignal.timeout(60000),
+    headers: { ...UA, ...ORIGEM, "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ email, password: senha }) });
+  const c = (r.headers.getSetCookie?.() || []).map(x => x.split(";")[0]).find(x => x.startsWith("inlabs_session_cookie="));
+  if (!c) throw new Error("INLABS recusou o login (confira os segredos INLABS_EMAIL e INLABS_SENHA)");
+  return (inlabsCookie = c);
+}
+const attr = (s, n) => (s.match(new RegExp("\\b" + n + '="([^"]*)"')) || [])[1] || "";
+const tag = (s, n) => ((s.match(new RegExp("<" + n + "\\b[^>]*>([\\s\\S]*?)</" + n + ">", "i")) || [])[1] || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
+async function inlabsDou(secao, quando) {
+  const cookie = await inlabsLogin();
+  if (!cookie) return null;
+  const arq = `${quando}-${SECOES_INLABS[secao]}.zip`;
+  let r;
+  for (let i = 1; ; i++) {
+    try {
+      r = await fetch(`${INLABS}index.php?p=${quando}&dl=${arq}`, { redirect: "manual", headers: { ...UA, ...ORIGEM, Cookie: cookie }, signal: AbortSignal.timeout(120000) });
+      if (r.status < 500) break;
+      throw new Error("HTTP " + r.status);
+    } catch (e) { if (i >= 3) throw e; await sleep(3000 * i); }
+  }
+  if (r.status === 404) {
+    if (secao === "do1") throw new Error("edição do DOU ainda não disponível no INLABS");
+    return [];   // no extra edition (or no Seção 2/3) that day
+  }
+  if (r.status !== 200) throw new Error("INLABS HTTP " + r.status);
+  const zip = Buffer.from(await r.arrayBuffer());
+  if (zip.subarray(0, 2).toString() !== "PK") throw new Error("INLABS não devolveu o arquivo (sessão recusada?)");
+  const pasta = join(tmpdir(), "inlabs-" + arq.replace(".zip", ""));
+  await mkdir(pasta, { recursive: true });
+  await writeFile(pasta + ".zip", zip);
+  execFileSync("unzip", ["-o", "-qq", pasta + ".zip", "-d", pasta]);
+  const xmls = execFileSync("find", [pasta, "-iname", "*.xml"], { encoding: "utf8" }).split(/\r?\n/).filter(Boolean);
+  const itens = [];
+  for (const x of xmls) {
+    const xml = await readFile(x, "utf8");
+    for (const [, a, corpo] of xml.matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/g)) {
+      const hier = limpa(attr(a, "artCategory")).split("/").map(s => s.trim()).filter(Boolean);
+      const titulo = limpa(tag(corpo, "Identifica")) || limpa(attr(a, "name"));
+      const texto = limpa(tag(corpo, "Texto"));
+      const ementa = limpa(tag(corpo, "Ementa"));
+      const link = attr(a, "pdfPage").replace(/&amp;/g, "&").replace(/^http:/, "https:");
+      itens.push({
+        id: "dou-" + (attr(a, "idMateria") || attr(a, "id")), esfera: "federal", fonte: SECOES_DOU[secao], ...(/^do[23]/.test(secao) ? { lista: true } : {}),
+        tipo: limpa(attr(a, "artType")), orgao: hier[0] || "", unidade: hier.length > 1 ? hier[0] + " / " + hier.at(-1) : hier[0] || "", titulo,
+        ementa: ementa || texto.replace(titulo, "").trim().slice(0, 300), url: link || "https://www.in.gov.br/leiturajornal",
+        pagina: attr(a, "numberPage"), ...(/^do[23]/.test(secao) ? {} : { texto }),
+      });
+    }
+  }
+  if (secao === "do1" && !itens.length) throw new Error("arquivo do INLABS sem atos");
+  return itens;
+}
 async function indiceDou(secao, quando) {
+  try { const r = await inlabsDou(secao, quando); if (r) return r; }
+  catch (e) { console.error(`INLABS ${quando} ${secao}: ${e.message}; tentando in.gov.br`); }
   const [ano, mes, d] = quando.split("-");
   const h = await (await get(`https://www.in.gov.br/leiturajornal?data=${d}-${mes}-${ano}&secao=${secao}`)).text();
   const m = h.match(/<script id="params" type="application\/json">([\s\S]*?)<\/script>/);
@@ -77,7 +145,7 @@ async function dou(quando = dia, secoes = TODAS_SECOES) {
       falhas.push({ secao, erro });
     }
   }
-  const normas = itens.filter(it => !it.lista);
+  const normas = itens.filter(it => !it.lista && it.texto === undefined);   // INLABS already brings the text
   const textos = await pool(normas, 4, async it => {
     const h = await (await get(it.url)).text();
     const i = h.indexOf('class="texto-dou"'); if (i < 0) return "";

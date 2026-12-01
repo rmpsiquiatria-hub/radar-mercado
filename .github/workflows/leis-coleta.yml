@@ -45,6 +45,9 @@ jobs:
       - name: pdftotext
         run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - name: Coletar
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: |
           dia="${{ github.event.inputs.dia }}"
           [ -n "$dia" ] || dia=$(TZ=America/Sao_Paulo date -d "9 hours ago" +%F)
@@ -67,6 +70,9 @@ jobs:
       - name: Recuperar dias que falharam
         continue-on-error: true
         timeout-minutes: 18
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: node scripts/leis-coleta.mjs --recuperar
       - name: Publicar
         run: |
