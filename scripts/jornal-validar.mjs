@@ -114,7 +114,9 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
   const estudo = (m.secao === "pets" || m.secao === "longevidade") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
-  if (ESTUDOS.includes(m.secao)) {
+  const imposto = m.secao === "economia" && m.tema === "impostos";
+  if (m.tema && !imposto) e('tema só aceita "impostos", em Economia');
+  if (ESTUDOS.includes(m.secao) && !imposto) {
     const x = m.estudo;
     if (!x || !texto(x.onde, 2, 120) || !/^\d{4}-\d\d-\d\d$/.test(x.publicado_em || "") || typeof x.revisado !== "boolean") e("precisa do campo estudo {onde, publicado_em: AAAA-MM-DD, revisado: true|false}");
     else if (x.publicado_em > dia) e("estudo.publicado_em está no futuro");
@@ -122,6 +124,8 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.grafico) grafico(m.grafico, e);
   if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
+  if (m.secao !== "turismo" && /\*\*/.test(m.texto || "")) e("negrito (**) só em Turismo");
+  if (m.secao === "turismo" && !/\*\*[^*\n]+\*\*/.test(m.texto || "")) avisos.push(`${m.id}: ponha em **negrito** o nome de cada lugar sugerido`);
 }
 const n = s => (ed.materias || []).filter(m => m.secao === s).length;
 // Esportes: nada de edição só com estádios.
@@ -130,7 +134,9 @@ if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de e
 const domingo = new Date(`${dia}T12:00:00Z`).getUTCDay() === 0;
 const faltam = SECOES.filter(s => !n(s) && (s !== "investimentos" || domingo));
 if (n("investimentos") && !domingo) avisos.push("Investimentos (estudo de finanças) é só aos domingos");
-if (n("investimentos") > 1 || n("economia") > 1) avisos.push("o combinado é um estudo por seção");
+const estudosDe = s => (ed.materias || []).filter(m => m.secao === s && m.tema !== "impostos").length;
+if (estudosDe("investimentos") > 1 || estudosDe("economia") > 1) avisos.push("o combinado é um estudo por seção");
+if (n("economia") - estudosDe("economia") > 5) avisos.push("no máximo 5 notícias de impostos");
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
 // Filmes e séries: um de cada em cada serviço.
 for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);

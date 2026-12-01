@@ -24,7 +24,7 @@ Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leit
 - Saúde de pessoas ou animais: não indique remédio nem dose; quando fizer sentido, oriente a conversar com o médico ou o veterinário.
 - Não publique dados pessoais de pessoas comuns: quem não é figura pública não é citado pelo nome nem pela idade.
 - Não publique o mesmo acontecimento em duas matérias ou seções.
-- Texto simples com parágrafos separados por linha em branco, listas com `- ` quando ajudar e links `[nome](https://...)`. Nada de HTML, negrito ou tabelas. Não escreva uma seção "Fontes": ela é montada a partir do campo `fontes`.
+- Texto simples com parágrafos separados por linha em branco, listas com `- ` quando ajudar e links `[nome](https://...)`. Nada de HTML ou tabelas. Negrito (`**assim**`) **só em Turismo**, nos nomes dos lugares sugeridos para visitar. Não escreva uma seção "Fontes": ela é montada a partir do campo `fontes`.
 
 ## Passo 3: as seções
 
@@ -36,6 +36,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
 | `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
 | `economia` | **Todos os dias**, 1 matéria sobre um **estudo de economia** (veja "Estudos de economia e finanças"). | `ia` (+ `grafico`) |
+| `economia` | **Toda notícia sobre impostos** de ontem ou hoje (veja "Notícias de impostos"): uma matéria por assunto, até 5, com `"tema": "impostos"`. Sem notícia, não publique. | `ia` |
 | `investimentos` | **Só aos domingos** (`date +%u` = 7), 1 matéria sobre um **estudo de finanças** publicado na semana. Nos outros dias, nada nesta seção. | `ia` (+ `grafico`) |
 | `filmes` | 8 indicações: 2 de cada serviço (Prime Video, Netflix, Disney+, Globoplay), sendo **1 filme e 1 série em cada serviço** (o site tem os filtros Filmes e Séries), variando os gêneros. Cada indicação é uma matéria **só com título e texto** (onde assistir, gênero, filme ou série, ano e por que vale a pena), até 2.200 caracteres, com o campo `filme`. Confira que o título está no catálogo brasileiro. | nenhuma (o sistema põe o pôster) |
 | `esportes` | **Futebol** (o site mostra num grupo só os jogos e o mercado da bola): uma notícia de cada um dos **4 primeiros e dos 4 últimos** colocados do Campeonato Brasileiro (fora da temporada, o que aconteceu com esses clubes). A notícia do clube **pode ser sobre o mercado da bola** (contratação, venda, saída, renovação, troca de técnico), quando for o assunto mais importante do dia: então use `"esporte": "mercado"`; nos outros casos, `"futebol"`. | `foto` ou `ia` (veja "Fotos de Esportes") |
@@ -47,9 +48,13 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo `pecas` com 3 ou 4 peças citadas. | `ia`, uma por matéria |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
 | `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` obrigatória |
-| `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde**. **Tudo o que for de saúde vai para `longevidade`** (Saúde), mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
+| `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde nem imposto**. **Tudo o que for de saúde vai para `longevidade`** (Saúde) e **tudo o que for de imposto vai para `economia`**, mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
 
-**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. Em **Investimentos** e **Economia** entram **só as matérias sobre estudos** descritas abaixo: cotações, empresas e leis o sistema monta sozinho.
+**Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. Em **Investimentos** entram **só as matérias sobre estudos** e, em **Economia**, só os estudos e as **notícias de impostos** descritos abaixo: cotações, empresas e leis o sistema monta sozinho.
+
+### Notícias de impostos
+
+Tudo o que for notícia sobre impostos, taxas cobradas pelo governo e contribuições: Imposto de Renda, IPVA, IPTU, ICMS, IOF, reforma tributária, Receita Federal, prazos, descontos, isenções, votações no Congresso e decisões da Justiça sobre impostos. Fontes: Receita Federal, Ministério da Fazenda, secretarias da Fazenda, Agência Brasil, Agência Senado, Agência Câmara e imprensa conhecida. Cada matéria diz **quem paga, quanto muda e a partir de quando**, só com o que a fonte traz. Não repita como matéria uma lei que já saiu no Diário Oficial (o sistema a traz). Cada uma vai em `economia` com `"tema": "impostos"`, imagem `ia` e **sem** o campo `estudo`.
 
 ### Matérias sobre estudos científicos (Saúde e Pets)
 
@@ -84,7 +89,7 @@ Regras:
 
 ### Roteiro de turismo
 
-O texto tem: um parágrafo de abertura (por que ir e quando); "O que fazer:" com **cada lugar sugerido em um parágrafo curto seguido de uma foto dele** numa linha própria, no formato `![Nome do lugar (foto: Autor / Wikimedia Commons, licença)](https://upload.wikimedia.org/...)` (pelo menos 3 lugares com foto); e um **roteiro sugerido** de 3 a 5 dias em lista (`- Dia 1: ... — cerca de R$ X por adulto`), com o **total estimado por adulto** em reais (hospedagem, alimentação, passeios e transporte local; passagem aérea à parte), dizendo que são estimativas, com as fontes dos preços e a cotação usada. No texto, o total é só o do roteiro: o quadro completo vai no campo `custos`. Se o **título** falar em preço, diga o que fica de fora (por exemplo, "sem a passagem").
+O texto tem: um parágrafo de abertura (por que ir e quando); "O que fazer:" com **cada lugar sugerido em um parágrafo curto seguido de uma foto dele** numa linha própria, no formato `![Nome do lugar (foto: Autor / Wikimedia Commons, licença)](https://upload.wikimedia.org/...)` (pelo menos 3 lugares com foto); e um **roteiro sugerido** de 3 a 5 dias em lista (`- Dia 1: ... — cerca de R$ X por adulto`), com o **total estimado por adulto** em reais (hospedagem, alimentação, passeios e transporte local; passagem aérea à parte), dizendo que são estimativas, com as fontes dos preços e a cotação usada. **O nome de cada lugar sugerido para visitar vai em negrito** (`**Teatro Colón**`), no parágrafo do lugar e toda vez que aparecer no roteiro; nada mais em negrito, e nunca dentro da legenda da foto. No texto, o total é só o do roteiro: o quadro completo vai no campo `custos`. Se o **título** falar em preço, diga o que fica de fora (por exemplo, "sem a passagem").
 
 #### Quanto custa ir (campo `custos`, obrigatório)
 
@@ -167,7 +172,7 @@ Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] 
 Campos por seção:
 
 - `esportes`: `"esporte"`: `futebol`, `mercado`, `basquete`, `automobilismo`, `tenis`, `volei`, `atletismo`, `surfe`, `lutas`, `americano` ou `outros`.
-- `economia` e `investimentos`: `"estudo": {...}` (veja "Estudos de economia e finanças").
+- `economia` e `investimentos`: `"estudo": {...}` (veja "Estudos de economia e finanças"); nas notícias de impostos, em vez dele, `"tema": "impostos"`.
 - `turismo`: `"pais": "África do Sul"` e `"custos"` (veja "Quanto custa ir").
 - `moda`: `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).
 - `filmes`: `"filme": {"titulo_original": "Mission: Impossible - Rogue Nation", "titulo": "Missão: Impossível – Nação Secreta", "ano": 2015, "tipo": "filme" ou "serie", "servico": "Netflix" | "Prime Video" | "Disney+" | "Globoplay"}`. Para série, `ano` é o da estreia da primeira temporada.
