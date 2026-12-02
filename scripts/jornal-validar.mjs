@@ -1,6 +1,6 @@
 // Confere a edição do jornal antes de publicar. Sai com 1 e lista os problemas.
 //   node scripts/jornal-validar.mjs [AAAA-MM-DD]   (padrão: hoje em Brasília)
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente", "economia", "investimentos"];
@@ -104,6 +104,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
     if (i.legenda && !texto(i.legenda, 3, 200)) e("legenda com até 200 caracteres");
   }
   if (m.secao === "esportes" && !ESPORTES.includes(m.esporte)) e(`esporte deve ser um destes: ${ESPORTES.join(", ")}`);
+  if (m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && !texto(m.time, 2, 60)) e("futebol e mercado precisam do campo time (o clube, como está na tabela do Brasileirão)");
   if (m.secao === "turismo") {
     if (!texto(m.pais, 2, 60)) e("turismo precisa do campo pais");
     const fotos = [...String(m.texto || "").matchAll(/^!\[[^\]]*\]\(([^)\s]+(?:\([^)\s]*\)[^)\s]*)*)\)\s*$/gm)].map(x => x[1]);
@@ -128,6 +129,23 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "turismo" && !/\*\*[^*\n]+\*\*/.test(m.texto || "")) avisos.push(`${m.id}: ponha em **negrito** o nome de cada lugar sugerido`);
 }
 const n = s => (ed.materias || []).filter(m => m.secao === s).length;
+// Esportes: uma matéria por time na edição (futebol e mercado da bola juntos) e nada repetido de dias anteriores.
+const chave = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(fc|ec|sc|clube|futebol|de|do|da)\b/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
+const doTime = (ed.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && m.time);
+const porTime = new Map();
+for (const m of doTime) porTime.set(chave(m.time), [...(porTime.get(chave(m.time)) || []), m]);
+for (const [, lista] of porTime) if (lista.length > 1) erros.push(`time "${lista[0].time}" tem ${lista.length} matérias (${lista.map(m => m.id).join(", ")}): é uma por time na edição; junte ou apague as outras`);
+const futebolTimes = new Set((ed.materias || []).filter(m => m.secao === "esportes" && m.esporte === "futebol" && m.time).map(m => chave(m.time)));
+if (n("esportes") && futebolTimes.size < 8) avisos.push(`Futebol tem notícia de ${futebolTimes.size} time(s) dos 8 (4 primeiros e 4 últimos); o combinado é uma de cada`);
+const palavras = t => new Set(chave(t).split(" ").filter(w => w.length > 3));
+const parecido = (a, b) => { const A = palavras(a), B = palavras(b); if (!A.size || !B.size) return 0; let comum = 0; for (const w of A) if (B.has(w)) comum++; return comum / (A.size + B.size - comum); };
+const antes = (await readdir(new URL("../relatorios/jornal/edicoes/", import.meta.url)).catch(() => [])).filter(f => f.endsWith(".json") && f.slice(0, 10) < dia).sort().slice(-3);
+for (const nome of antes) {
+  const velha = JSON.parse(await readFile(new URL(`../relatorios/jornal/edicoes/${nome}`, import.meta.url), "utf8").catch(() => "{}") || "{}");
+  for (const v of (velha.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte)))
+    for (const m of (ed.materias || []).filter(x => x.secao === "esportes" && ["futebol", "mercado"].includes(x.esporte)))
+      if (parecido(m.titulo, v.titulo) >= 0.6) erros.push(`${m.id}: o título parece repetir "${v.titulo}" de ${velha.data}; só publique de novo se houver fato novo e comece por ele`);
+}
 // Esportes: nada de edição só com estádios.
 const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.imagem?.tipo === "foto" && /est[aá]dio|arena|gin[aá]sio|stadium/i.test(m.imagem.legenda || ""));
 if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de estádio ou ginásio (máximo 1): ${estadios.map(m => m.id).join(", ")}. Troque pela pessoa da notícia ou por uma cena do tipo ia`);
