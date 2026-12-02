@@ -112,7 +112,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
     custos(m.custos, e);
   }
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
-  const estudo = (m.secao === "pets" || m.secao === "longevidade") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
+  const estudo = (m.secao === "pets" || m.secao === "longevidade" || m.secao === "moda") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
   const imposto = m.secao === "economia" && m.tema === "impostos";
   if (m.tema && !imposto) e('tema só aceita "impostos", em Economia');
@@ -142,7 +142,9 @@ if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
 for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);
 if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "atletismo")) avisos.push("Esportes: falta a notícia de atletismo");
 if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "surfe")) avisos.push("Esportes: falta a notícia de surfe (se houver alguma dos últimos 7 dias)");
-if (n("moda") !== 2) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 2 (mulheres e homens)`);
+if (n("moda") !== 4) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado são 4 (roupa para mulheres e para homens, mais beleza feminina e masculina)`);
+const estudosSaude = (ed.materias || []).filter(m => m.secao === "longevidade" && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""))).length;
+if (estudosSaude < 2) avisos.push(`Saúde tem ${estudosSaude} estudo(s) de longevidade; o combinado são pelo menos 2 por dia`);
 if (!(ed.materias || []).some(m => m.secao === "guerras" && m.fixada)) avisos.push("falta a lista fixada das guerras em Mundo");
 if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }
 for (const a of avisos) console.log("Aviso:", a);
