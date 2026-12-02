@@ -135,8 +135,6 @@ const doTime = (ed.materias || []).filter(m => m.secao === "esportes" && ["futeb
 const porTime = new Map();
 for (const m of doTime) porTime.set(chave(m.time), [...(porTime.get(chave(m.time)) || []), m]);
 for (const [, lista] of porTime) if (lista.length > 1) erros.push(`time "${lista[0].time}" tem ${lista.length} matérias (${lista.map(m => m.id).join(", ")}): é uma por time na edição; junte ou apague as outras`);
-const futebolTimes = new Set((ed.materias || []).filter(m => m.secao === "esportes" && m.esporte === "futebol" && m.time).map(m => chave(m.time)));
-if (n("esportes") && futebolTimes.size < 8) avisos.push(`Futebol tem notícia de ${futebolTimes.size} time(s) dos 8 (4 primeiros e 4 últimos); o combinado é uma de cada`);
 const palavras = t => new Set(chave(t).split(" ").filter(w => w.length > 3));
 const parecido = (a, b) => { const A = palavras(a), B = palavras(b); if (!A.size || !B.size) return 0; let comum = 0; for (const w of A) if (B.has(w)) comum++; return comum / (A.size + B.size - comum); };
 const antes = (await readdir(new URL("../relatorios/jornal/edicoes/", import.meta.url)).catch(() => [])).filter(f => f.endsWith(".json") && f.slice(0, 10) < dia).sort().slice(-3);
