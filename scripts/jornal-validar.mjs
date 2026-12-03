@@ -114,6 +114,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
     if (!/R\$/.test(m.texto || "")) e("turismo: roteiro com valores estimados por adulto (R$)");
     custos(m.custos, e);
   }
+  if (m.secao === "moda" && !["feminino", "masculino"].includes(m.publico)) e('moda precisa do campo publico: "feminino" ou "masculino"');
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
   const estudo = (m.secao === "pets" || m.secao === "longevidade" || m.secao === "moda") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
@@ -140,7 +141,11 @@ for (const m of doTime) for (const c of clubesDe(m)) porTime.set(chave(c), [...(
 for (const [, lista] of porTime) if (new Set(lista).size > 1) erros.push(`clube "${clubesDe(lista[0]).find(c => chave(c) === chave(clubesDe(lista[0])[0])) ?? clubesDe(lista[0])[0]}" está em ${new Set(lista).size} matérias (${[...new Set(lista)].map(m => m.id).join(", ")}): é no máximo uma por clube na edição; se for o mesmo jogo ou assunto, junte numa matéria só com o campo times`);
 // A tabela do jornal: quem são os 4 primeiros e os 4 últimos e como cada clube se chama lá.
 const tabela = await fetch("https://api.kotidi.com.br/journal/sports/brasileirao", { signal: AbortSignal.timeout(15000) }).then(r => r.json()).then(j => (j?.table?.groups?.[0]?.rows || []).map(r => r.name)).catch(() => []);
-const oito = tabela.length >= 12 ? new Set([...tabela.slice(0, 4), ...tabela.slice(-4)].map(chave)) : null;
+// A fase do campeonato: em andamento ou começando, o jornal diz quem são os 8; na entressafra, futebol é só mercado.
+const fase = await fetch("https://api.kotidi.com.br/journal/sports/temporada", { signal: AbortSignal.timeout(15000) }).then(r => r.json()).then(j => j?.season ?? null).catch(() => null);
+const entressafra = fase?.phase === "entressafra";
+const oito = entressafra ? new Set() : fase?.clubs?.length === 8 ? new Set(fase.clubs.map(chave)) : tabela.length >= 12 ? new Set([...tabela.slice(0, 4), ...tabela.slice(-4)].map(chave)) : null;
+if (entressafra) for (const m of doTime.filter(x => x.esporte === "futebol")) erros.push(`${m.id}: o Brasileirão está na entressafra: nada de matéria futebol; só contratações, demissões e transferências, com esporte mercado`);
 if (!oito && doTime.length) avisos.push("Não deu para ler a tabela do Brasileirão (api.kotidi.com.br): confira à mão os 4 primeiros e os 4 últimos e os nomes dos clubes");
 const nomeDaTabela = c => tabela.find(n => chave(n) !== chave(c) && chave(c).length >= 4 && (chave(n).startsWith(chave(c)) || chave(c).startsWith(chave(n))));
 const mencionado = (titulo, c) => chave(titulo).split(" ").some(w => w.length >= 4 && (chave(c) === w || chave(c).startsWith(w) || w.startsWith(chave(c))));
