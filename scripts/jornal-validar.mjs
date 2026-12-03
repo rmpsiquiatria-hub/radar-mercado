@@ -3,6 +3,7 @@
 import { readFile, readdir } from "node:fs/promises";
 
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
+const clubesDe = m => [...new Set([m.time, ...(Array.isArray(m.times) ? m.times : [])].filter(x => typeof x === "string" && x.trim().length >= 2).map(x => x.trim()))];
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente", "economia", "investimentos"];
 const IA = ["longevidade", "pets", "moda", "economia", "investimentos"];
 // Nestas seções, só matéria sobre estudo.
@@ -104,7 +105,8 @@ for (const [k, m] of (ed.materias || []).entries()) {
     if (i.legenda && !texto(i.legenda, 3, 200)) e("legenda com até 200 caracteres");
   }
   if (m.secao === "esportes" && !ESPORTES.includes(m.esporte)) e(`esporte deve ser um destes: ${ESPORTES.join(", ")}`);
-  if (m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && !texto(m.time, 2, 60)) e("futebol e mercado precisam do campo time (o clube, como está na tabela do Brasileirão)");
+  if (m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && !clubesDe(m).length) e("futebol e mercado precisam do campo time (um clube) ou times (lista de clubes), como está na tabela do Brasileirão");
+  if (m.secao === "esportes" && m.times !== undefined && m.times !== null && !(Array.isArray(m.times) && m.times.length >= 1 && m.times.length <= 4 && m.times.every(x => texto(x, 2, 60)))) e("times deve ser uma lista de 1 a 4 clubes, cada um com 2 a 60 letras");
   if (m.secao === "turismo") {
     if (!texto(m.pais, 2, 60)) e("turismo precisa do campo pais");
     const fotos = [...String(m.texto || "").matchAll(/^!\[[^\]]*\]\(([^)\s]+(?:\([^)\s]*\)[^)\s]*)*)\)\s*$/gm)].map(x => x[1]);
@@ -129,20 +131,42 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "turismo" && !/\*\*[^*\n]+\*\*/.test(m.texto || "")) avisos.push(`${m.id}: ponha em **negrito** o nome de cada lugar sugerido`);
 }
 const n = s => (ed.materias || []).filter(m => m.secao === s).length;
-// Esportes: uma matéria por time na edição (futebol e mercado da bola juntos) e nada repetido de dias anteriores.
+// Esportes: no máximo uma matéria por clube na edição (futebol e mercado da bola juntos), mercado dos 8 dentro da matéria do clube,
+// uma matéria só para o mesmo jogo e nada repetido de dias anteriores.
 const chave = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(fc|ec|sc|clube|futebol|de|do|da)\b/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
-const doTime = (ed.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && m.time);
+const doTime = (ed.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && clubesDe(m).length);
 const porTime = new Map();
-for (const m of doTime) porTime.set(chave(m.time), [...(porTime.get(chave(m.time)) || []), m]);
-for (const [, lista] of porTime) if (lista.length > 1) erros.push(`time "${lista[0].time}" tem ${lista.length} matérias (${lista.map(m => m.id).join(", ")}): é uma por time na edição; junte ou apague as outras`);
+for (const m of doTime) for (const c of clubesDe(m)) porTime.set(chave(c), [...(porTime.get(chave(c)) || []), m]);
+for (const [, lista] of porTime) if (new Set(lista).size > 1) erros.push(`clube "${clubesDe(lista[0]).find(c => chave(c) === chave(clubesDe(lista[0])[0])) ?? clubesDe(lista[0])[0]}" está em ${new Set(lista).size} matérias (${[...new Set(lista)].map(m => m.id).join(", ")}): é no máximo uma por clube na edição; se for o mesmo jogo ou assunto, junte numa matéria só com o campo times`);
+// A tabela do jornal: quem são os 4 primeiros e os 4 últimos e como cada clube se chama lá.
+const tabela = await fetch("https://api.kotidi.com.br/journal/sports/brasileirao", { signal: AbortSignal.timeout(15000) }).then(r => r.json()).then(j => (j?.table?.groups?.[0]?.rows || []).map(r => r.name)).catch(() => []);
+const oito = tabela.length >= 12 ? new Set([...tabela.slice(0, 4), ...tabela.slice(-4)].map(chave)) : null;
+if (!oito && doTime.length) avisos.push("Não deu para ler a tabela do Brasileirão (api.kotidi.com.br): confira à mão os 4 primeiros e os 4 últimos e os nomes dos clubes");
+const nomeDaTabela = c => tabela.find(n => chave(n) !== chave(c) && chave(c).length >= 4 && (chave(n).startsWith(chave(c)) || chave(c).startsWith(chave(n))));
+const mencionado = (titulo, c) => chave(titulo).split(" ").some(w => w.length >= 4 && (chave(c) === w || chave(c).startsWith(w) || w.startsWith(chave(c))));
+if (oito) {
+  for (const m of doTime) {
+    if (m.esporte === "mercado" && clubesDe(m).some(c => oito.has(chave(c)))) erros.push(`${m.id}: o mercado da bola dos 4 primeiros e 4 últimos vai dentro da matéria do clube (esporte futebol), não numa matéria mercado separada`);
+    for (const c of clubesDe(m)) { const certo = nomeDaTabela(c); if (certo) erros.push(`${m.id}: escreva o clube como está na tabela ("${certo}"), não "${c}"`); }
+  }
+}
+// Duas matérias de futebol sobre o mesmo jogo: cada título cita o clube da outra.
+const fut = doTime.filter(m => m.esporte === "futebol");
+for (let i = 0; i < fut.length; i++) for (let j = i + 1; j < fut.length; j++) {
+  const A = fut[i], B = fut[j];
+  const aCitaB = clubesDe(B).some(c => mencionado(A.titulo, c)), bCitaA = clubesDe(A).some(c => mencionado(B.titulo, c));
+  if (aCitaB && bCitaA) erros.push(`${A.id} e ${B.id} parecem contar o mesmo jogo ou assunto: junte numa matéria só, com o campo times (os dois clubes)`);
+}
 const palavras = t => new Set(chave(t).split(" ").filter(w => w.length > 3));
 const parecido = (a, b) => { const A = palavras(a), B = palavras(b); if (!A.size || !B.size) return 0; let comum = 0; for (const w of A) if (B.has(w)) comum++; return comum / (A.size + B.size - comum); };
+// Texto parecido só acha cópia quase igual; o mesmo assunto contado de novo se parece menos. Quando as duas matérias citam o mesmo clube, o limite é mais baixo.
+const repetida = (novo, velho, clubes) => { const s = parecido(novo, velho); return s >= 0.6 || (s >= 0.35 && clubes.some(c => mencionado(novo, c) && mencionado(velho, c))); };
 const antes = (await readdir(new URL("../relatorios/jornal/edicoes/", import.meta.url)).catch(() => [])).filter(f => f.endsWith(".json") && f.slice(0, 10) < dia).sort().slice(-3);
 for (const nome of antes) {
   const velha = JSON.parse(await readFile(new URL(`../relatorios/jornal/edicoes/${nome}`, import.meta.url), "utf8").catch(() => "{}") || "{}");
   for (const v of (velha.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte)))
     for (const m of (ed.materias || []).filter(x => x.secao === "esportes" && ["futebol", "mercado"].includes(x.esporte)))
-      if (parecido(m.titulo, v.titulo) >= 0.6) erros.push(`${m.id}: o título parece repetir "${v.titulo}" de ${velha.data}; só publique de novo se houver fato novo e comece por ele`);
+      if (repetida(m.titulo, v.titulo, clubesDe(m))) erros.push(`${m.id}: parece repetir "${v.titulo}" de ${velha.data}; o assunto de ontem não volta: só escreva se houve fato novo (resultado, anúncio oficial) e conte só o fato novo`);
 }
 // Esportes: nada de edição só com estádios.
 const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.imagem?.tipo === "foto" && /est[aá]dio|arena|gin[aá]sio|stadium/i.test(m.imagem.legenda || ""));
