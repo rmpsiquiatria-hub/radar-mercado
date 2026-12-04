@@ -116,6 +116,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
   }
   if (m.secao === "moda" && !["feminino", "masculino"].includes(m.publico)) e('moda precisa do campo publico: "feminino" ou "masculino"');
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
+  if (m.secao === "moda" && /^\s*beleza/i.test(m.titulo || "") && /espelh|mirror/i.test(m.imagem?.cena || "")) e("beleza: a cena não pode ter espelho; mostre a pessoa de frente, usando o produto, em outro lugar");
   const estudo = (m.secao === "pets" || m.secao === "longevidade" || m.secao === "moda") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
   const imposto = m.secao === "economia" && m.tema === "impostos";
