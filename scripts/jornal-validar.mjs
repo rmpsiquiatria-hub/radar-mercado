@@ -146,6 +146,17 @@ const tabela = await fetch("https://api.kotidi.com.br/journal/sports/brasileirao
 const fase = await fetch("https://api.kotidi.com.br/journal/sports/temporada", { signal: AbortSignal.timeout(15000) }).then(r => r.json()).then(j => j?.season ?? null).catch(() => null);
 const entressafra = fase?.phase === "entressafra";
 const oito = entressafra ? new Set() : fase?.clubs?.length === 8 ? new Set(fase.clubs.map(chave)) : tabela.length >= 12 ? new Set([...tabela.slice(0, 4), ...tabela.slice(-4)].map(chave)) : null;
+// Esportes sem rumor; no mercado da bola, só negócio efetivado e de clube da Série A.
+const RUMOR = /\brumor(es)?\b|\bboatos?\b|especula/i;
+const ABERTO = /(^|\s)(sonda(m|gem)?|sondou|interesse|interessad[oa]|na mira|mira|negocia(m|ndo)?|negocia[çc](ão|ões)|conversas?|pode(m)?|poderá|perto de|próximo de|a caminho|avalia(m)?|cogita(m)?|monitora(m)?|encaminha(m|d[oa])?|aguarda(m)?|deve(m)?|quer(em)?|tenta(m)?|estuda(m)?|prepara(m)? (uma )?proposta|faz(em)? proposta|alvo)(?=$|[\s,.;:!?)])/i;
+const serieA = fase?.serie_a ?? (entressafra ? null : fase?.teams ?? (tabela.length ? tabela : null));
+const mesmoClube = (a, b) => { const x = chave(a), y = chave(b); return !!x && !!y && (x.startsWith(y) || y.startsWith(x) || (x.split(" ")[0].length >= 4 && x.split(" ")[0] === y.split(" ")[0])); };
+for (const m of (ed.materias || []).filter(x => x.secao === "esportes")) {
+  if (RUMOR.test(m.titulo || "")) erros.push(`${m.id}: Esportes não publica rumor`);
+  if (m.esporte !== "mercado") continue;
+  if (ABERTO.test(m.titulo || "")) erros.push(`${m.id}: mercado da bola só com contratação, transferência ou demissão já efetivada (o título fala de negócio em aberto)`);
+  if (serieA && clubesDe(m).length && !clubesDe(m).some(c => serieA.some(s => mesmoClube(c, s)))) erros.push(`${m.id}: mercado da bola é só de clube da Série A`);
+}
 if (entressafra) for (const m of doTime.filter(x => x.esporte === "futebol")) erros.push(`${m.id}: o Brasileirão está na entressafra: nada de matéria futebol; só contratações, demissões e transferências, com esporte mercado`);
 if (!oito && doTime.length) avisos.push("Não deu para ler a tabela do Brasileirão (api.kotidi.com.br): confira à mão os 4 primeiros e os 4 últimos e os nomes dos clubes");
 const nomeDaTabela = c => tabela.find(n => chave(n) !== chave(c) && chave(c).length >= 4 && (chave(n).startsWith(chave(c)) || chave(c).startsWith(chave(n))));
