@@ -66,9 +66,10 @@ Se o endereço não abrir, use a tabela em `https://api.kotidi.com.br/journal/sp
 
 ### Fotos de Moda
 
-- **Matérias de roupa:** em `imagem.cena`, o look de **corpo inteiro, dos pés à cabeça**, num **lugar real e específico** do dia a dia (a calçada de uma rua arborizada, a plataforma de uma estação, a entrada de um café, uma feira livre, um parque), com a hora do dia, a luz e dois ou três detalhes concretos do lugar. Nada de estúdio, fundo liso, fundo desfocado ou cenário idealizado.
+- **O cenário das fotos de Moda é sempre um estúdio fotográfico**, nas matérias de roupa e nas de beleza: fundo liso num tom suave e luz de estúdio. Não descreva rua, café, parque, praia, casa, janela, hora do dia nem clima em `imagem.cena`.
+- **Matérias de roupa:** em `imagem.cena`, o look de **corpo inteiro, dos pés à cabeça**, no estúdio: as peças, as cores, os tecidos, a pose e o tom do fundo.
 - **A primeira peça de `pecas` é a principal do look**: o sistema faz sozinho uma segunda foto, de perto, com ênfase nela. Ela precisa aparecer na cena e no texto.
-- **Matérias de beleza (cosméticos):** a cena **nunca tem espelho** (nem pia de banheiro com espelho, nem reflexo). Mostre a pessoa usando o produto, vista de frente, perto de uma janela, na varanda, numa poltrona, no jardim ou na praia, conforme o produto.
+- **Matérias de beleza (cosméticos):** a cena **nunca tem espelho** (nem pia de banheiro com espelho, nem reflexo). Mostre a pessoa no estúdio, usando o produto, vista de frente.
 
 ### Moda: quem assina
 
@@ -77,7 +78,7 @@ Abra `https://api.kotidi.com.br/journal/moda/colunistas`. Para o `publico` que t
 - escreva as duas matérias daquele público (roupa e beleza) **em primeira pessoa, no tom de colunista** ("eu apostaria...", "meu conselho é..."), seguindo o `jeito_de_falar` e respeitando o `nao_dizer`;
 - **nunca invente vivências**: nada de "testei", "usei", "comprei", "na minha pele", viagens, encontros ou formação; opinião de estilo pode, fato precisa de fonte;
 - não precisa citar o nome do colunista no texto nem falar de inteligência artificial (o sistema cuida da assinatura e do aviso);
-- em `imagem.cena`, descreva **uma pessoa só** vestindo o look (ou usando o produto), o lugar e a luz, sem descrever rosto, cabelo ou corpo (vêm do colunista).
+- em `imagem.cena`, descreva **uma pessoa só** vestindo o look (ou usando o produto) no estúdio, sem descrever rosto, cabelo ou corpo (vêm do colunista).
 
 Sem colunista para o público, escreva a matéria como sempre.
 
