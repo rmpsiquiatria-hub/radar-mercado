@@ -1,121 +1,178 @@
 {
- "data": "2026-12-02",
- "gerado_em": "2026-12-03T05:20:00-03:00",
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-04T05:30:00-03:00",
  "resumo": {
-  "federal": "O Diário Oficial da União não pôde ser lido neste dia (erro HTTP 502 na fonte). A parte federal será analisada quando a coleta for recuperada.",
-  "estadual": "A agência reguladora AGERGS autorizou a Corsan e a BRK Uruguaiana a publicar tarifas de água e esgoto sem PIS/Pasep e Cofins a partir de 1º/01/2027, o que reduz a tarifa em cerca de 7,7% no caso da Corsan. A Secretaria da Saúde fixou em R$ 50 mil por mês o incentivo de manutenção a centros habilitados, e a Agricultura encerrou a exceção que permitia vender produtos com inspeção municipal entre municípios.",
-  "municipal": "Não houve publicação em Lajeado neste dia."
+  "federal": "A fonte federal (Diário Oficial da União) falhou nesta coleta (HTTP 502), então não há análise dos atos federais deste dia. O programa tenta de novo nos próximos dias.",
+  "estadual": "O governo gaúcho criou uma edição extra do programa MEI RS Calamidades, com auxílio de R$ 2.500 a MEIs de Tupanciretã atingidos pelo temporal de novembro. Também instituiu o programa Energia Forte no Campo, para melhorar a rede elétrica rural, e homologou várias situações de emergência. A Secretaria da Saúde prorrogou o prazo de uso dos recursos do Farmácia Cuidar + e definiu repasse a leitos de UTI em Marau.",
+  "municipal": "Lajeado publicou um decreto abrindo crédito suplementar de R$ 20 mil na Secretaria do Desenvolvimento Social."
  },
  "destaques": [
   {
-   "id": "rs-1511865",
+   "id": "rs-1512571",
    "relevancia": "alta",
-   "area": "fazenda",
+   "area": "outros",
    "temas": [
-    "tributos",
-    "saneamento",
-    "reforma tributária",
-    "tarifas"
+    "economia",
+    "calamidade"
    ],
-   "o_que_muda": "A AGERGS autorizou, em caráter provisório, a Corsan a publicar a tabela de tarifas de água e esgoto sem PIS/Pasep e Cofins, que acabam em 1º/01/2027. A tarifa diminui: é descontado 7,7165% sobre os valores atuais. A conta ainda será verificada e ajustada depois.",
-   "quem_afeta": "Clientes da Corsan (água e esgoto), em Lajeado e no resto do RS atendido pela empresa.",
-   "vigencia": "Tabela vale a partir de 1º/01/2027.",
-   "imposto": {
-    "tributo": "Tarifa de água e esgoto da Corsan (sem PIS/Pasep e Cofins)",
-    "antes": "valores vigentes da tabela tarifária da Corsan (100%)",
-    "depois": "valores vigentes menos 7,7165%",
-    "variacao_pct": -7.7,
-    "obs": "O percentual de desconto vem do próprio texto da Resolução AGERGS RED 933/2026. Não foi consultada fonte externa para os valores em reais da tabela. A autorização é provisória e não homologa o percentual; diferenças serão compensadas por ato próprio. Efeitos de CBS e IBS ficam para uma segunda fase."
-   },
+   "o_que_muda": "Cria uma edição extra do programa MEI RS Calamidades. Cada MEI habilitado de Tupanciretã recebe R$ 2.500 em parcela única, no Cartão Cidadão, sem precisar pedir: a habilitação é automática pelo governo.",
+   "quem_afeta": "MEIs com CNPJ anterior a 19/11/2026 e endereço em Tupanciretã, com faturamento comprovado e que não recebam o auxílio Volta por Cima nem sejam servidores públicos.",
+   "vigencia": "Na publicação; pagamentos até 31/12/2026.",
    "esfera": "estadual",
-   "titulo": "RESOLUÇÃO DECISÓRIA",
-   "orgao": "Conselho-Superior",
-   "tipo": "Resoluções",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511865",
+   "titulo": "DECRETO Nº 59.110, DE 3 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512571",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1511850",
-   "relevancia": "media",
-   "area": "fazenda",
-   "temas": [
-    "tributos",
-    "saneamento",
-    "reforma tributária",
-    "tarifas"
-   ],
-   "o_que_muda": "A AGERGS autorizou a BRK Ambiental (Uruguaiana) a publicar a tabela tarifária sem PIS/Pasep e Cofins para 1º/01/2027. A tarifa tende a cair; o percentual exato depende da comprovação da alíquota efetiva e da memória de cálculo.",
-   "quem_afeta": "Clientes de água e esgoto da BRK em Uruguaiana.",
-   "vigencia": "Na publicação; tabela para 1º/01/2027.",
-   "esfera": "estadual",
-   "titulo": "RESOLUÇÃO DECISÓRIA",
-   "orgao": "Conselho-Superior",
-   "tipo": "Resoluções",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511850",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1511816",
-   "relevancia": "media",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "financiamento",
-    "SUS"
-   ],
-   "o_que_muda": "O incentivo financeiro de manutenção pago aos centros habilitados passa a ser de R$ 50 mil por mês, com repasse mensal ou semestral conforme o cronograma do instrumento. Altera a Portaria SES 290/2021.",
-   "quem_afeta": "Centros habilitados pela Secretaria da Saúde do RS e gestores de saúde.",
-   "vigencia": "Na publicação.",
-   "esfera": "estadual",
-   "titulo": "PORTARIA SES Nº 936/2026",
-   "orgao": "Gabinete",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511816",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1511481",
+   "id": "rs-1512432",
    "relevancia": "media",
    "area": "outros",
    "temas": [
-    "agricultura",
-    "alimentos",
-    "vigilância sanitária"
+    "energia",
+    "meio ambiente",
+    "campo"
    ],
-   "o_que_muda": "Acabou em 10/11/2026 o período excepcional em que produtores só com inspeção municipal vendiam em feiras de outros municípios. Agora é preciso cumprir os requisitos do SUSAF/RS ou outro regime legal. Produtos com Selo ARTE ou Selo Queijo Artesanal não são afetados.",
-   "quem_afeta": "Pequenos produtores de alimentos de origem animal com inspeção só municipal.",
-   "vigencia": "Na publicação.",
+   "o_que_muda": "Institui o programa Energia Forte no Campo, coordenado pela Secretaria do Meio Ambiente e Infraestrutura, para qualificar as redes de distribuição de energia elétrica na zona rural com investimentos. O texto coletado veio cortado, então os detalhes (valores e critérios) não puderam ser lidos.",
+   "quem_afeta": "Produtores e moradores da zona rural do RS.",
+   "vigencia": "",
    "esfera": "estadual",
-   "titulo": "PORTARIA SEAPI nº 203/2026",
-   "orgao": "Divisão de Gestão de Pessoas",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511481",
+   "titulo": "DECRETO Nº 59.109, DE 2 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512432",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1511827",
+   "id": "rs-1512380",
    "relevancia": "media",
    "area": "saude",
    "temas": [
     "saúde",
-    "SUS",
-    "leitos"
+    "medicamentos"
    ],
-   "o_que_muda": "Foi aprovada a desabilitação de 5 leitos de UTI adulto tipo II do Hospital de Clínicas de Porto Alegre, com pedido ao Ministério da Saúde para retirá-los do cadastro.",
-   "quem_afeta": "Pacientes e gestores do SUS na região de Porto Alegre.",
+   "o_que_muda": "Prorroga para 30/06/2027 o prazo para os municípios aplicarem o saldo dos recursos do programa Farmácia Cuidar +, que qualifica as farmácias de medicamentos especiais.",
+   "quem_afeta": "Prefeituras e farmácias de medicamentos especiais ligadas ao programa.",
    "vigencia": "Na publicação.",
    "esfera": "estadual",
-   "titulo": "RESOLUÇÃO Nº 669/26 - CIB/RS",
-   "orgao": "Assessoria de Gestão e Planejamento",
-   "tipo": "Resoluções",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511827",
+   "titulo": "PORTARIA SES Nº 921/2026",
+   "orgao": "Gabinete",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512380",
    "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1512371",
+   "relevancia": "media",
+   "area": "saude",
+   "temas": [
+    "saúde",
+    "SUS"
+   ],
+   "o_que_muda": "Define repasse emergencial e temporário do Tesouro estadual de R$ 98.550 por mês ao Hospital Cristo Redentor, de Marau, para custear 6 novos leitos de UTI adulto.",
+   "quem_afeta": "Pacientes e gestores de saúde da região de Marau.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "PORTARIA SES Nº 920/2026",
+   "orgao": "Gabinete",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512371",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1512141",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "idosos",
+    "calamidade"
+   ],
+   "o_que_muda": "O Conselho Estadual da Pessoa Idosa destina até R$ 2 milhões do fundo estadual (FUNEPI) para idosos atingidos pelo temporal em Tupanciretã, sendo até R$ 800 mil para asilos (ILPIs) atingidos.",
+   "quem_afeta": "Pessoas idosas e instituições de longa permanência de Tupanciretã.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO nº 025/2026.",
+   "orgao": "Assessoria Técnica",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512141",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1512428",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "orçamento"
+   ],
+   "o_que_muda": "Abre créditos suplementares de R$ 155,4 milhões no orçamento do Estado, incluindo remuneração de pessoal da Educação. Não muda impostos.",
+   "quem_afeta": "Finanças do Estado; servidores da educação.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.105, DE 2 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512428",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1512245",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "trânsito",
+    "servidores"
+   ],
+   "o_que_muda": "O Detran/RS cria, em caráter permanente, um Comitê Negro interno para propor e acompanhar ações de igualdade racial. Tem papel consultivo, com ao menos 5 membros e mandato de 2 anos.",
+   "quem_afeta": "Servidores do Detran/RS.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "PORTARIA DETRAN/RS N.° 579, DE 1º DE DEZEMBRO DE 2026.",
+   "orgao": "Gabinete da Diretora-Geral",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512245",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1511955",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "agricultura"
+   ],
+   "o_que_muda": "A Secretaria da Agricultura cria o Fórum Gaúcho de Indicações Geográficas e Marcas Coletivas, colegiado consultivo reunindo governo, Embrapa, Sebrae, universidades e produtores. Não cria obrigações.",
+   "quem_afeta": "Produtores e entidades de produtos com indicação geográfica.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "PORTARIA SEAPI nº 202/2026",
+   "orgao": "Divisão de Gestão de Pessoas",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511955",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "laj-2701-1",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "orçamento",
+    "Lajeado"
+   ],
+   "o_que_muda": "Abre crédito suplementar de R$ 20 mil no orçamento de 2026 da Secretaria Municipal do Desenvolvimento Social (diárias e passagens, entre outras despesas administrativas).",
+   "quem_afeta": "Prefeitura de Lajeado.",
+   "vigencia": "Na publicação.",
+   "esfera": "municipal",
+   "titulo": "DECRETO Nº 14.479, DE 02 DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "DECRETO",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2701"
   }
  ],
  "demais": {
-  "federal": "Fonte indisponível neste dia.",
-  "estadual": "Cerca de 120 atos: portarias de pessoal e designações, 32 atos previdenciários (aposentadorias), súmulas de termos de acordo da Receita, avisos e licitações, repasse da CIB a Água Santa para transporte sanitário e resoluções da AGERGS sobre delegação em Salto do Jacuí.",
-  "municipal": "Sem publicações em Lajeado."
+  "federal": "Sem dados: a coleta do Diário Oficial da União falhou neste dia.",
+  "estadual": "Cerca de 110 outros atos: homologações de situação de emergência em vários municípios (decretos 59.106 a 59.108), aposentadorias e revisões de proventos, portarias de pessoal e sindicâncias, súmulas de contratos e convênios, notificações de trânsito do DAER e atos individuais da Receita Estadual (inclusão de empresas em regime especial de fiscalização).",
+  "municipal": ""
  },
  "fontes": {
   "federal": {
@@ -124,21 +181,23 @@
   },
   "estadual": {
    "ok": true,
-   "atos": 125,
-   "lista": 562,
-   "publicados": 728
+   "atos": 118,
+   "lista": 348,
+   "publicados": 496
   },
   "municipal": {
    "ok": true,
-   "atos": 0,
+   "atos": 1,
    "lista": 0,
-   "edicoes": []
+   "edicoes": [
+    "2701 (Normal)"
+   ]
   }
  },
- "coletado_em": "2026-12-02T19:14:44.935Z",
+ "coletado_em": "2026-12-03T22:53:11.535Z",
  "totais": {
   "federal": 0,
-  "estadual": 687,
-  "municipal": 0
+  "estadual": 466,
+  "municipal": 1
  }
 }
