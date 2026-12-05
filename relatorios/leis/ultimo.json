@@ -1,177 +1,244 @@
 {
- "data": "2026-12-03",
- "gerado_em": "2026-12-04T05:30:00-03:00",
+ "data": "2026-12-04",
+ "gerado_em": "2026-12-05T05:30:00-03:00",
  "resumo": {
-  "federal": "A fonte federal (Diário Oficial da União) falhou nesta coleta (HTTP 502), então não há análise dos atos federais deste dia. O programa tenta de novo nos próximos dias.",
-  "estadual": "O governo gaúcho criou uma edição extra do programa MEI RS Calamidades, com auxílio de R$ 2.500 a MEIs de Tupanciretã atingidos pelo temporal de novembro. Também instituiu o programa Energia Forte no Campo, para melhorar a rede elétrica rural, e homologou várias situações de emergência. A Secretaria da Saúde prorrogou o prazo de uso dos recursos do Farmácia Cuidar + e definiu repasse a leitos de UTI em Marau.",
-  "municipal": "Lajeado publicou um decreto abrindo crédito suplementar de R$ 20 mil na Secretaria do Desenvolvimento Social."
+  "federal": "Não foi possível ler o Diário Oficial da União deste dia: a fonte falhou (HTTP 502). A parte federal será recuperada em outra rodada, se o programa conseguir ler o DOU nos próximos dias.",
+  "estadual": "No Rio Grande do Sul, o destaque é a regra do Detran/RS para a fiscalização de empresas e profissionais credenciados. Também saíram o programa de auxílio a MEIs de Tupanciretã, uma norma de acompanhamento dos repasses da assistência social e a homologação de emergência por granizo em três municípios do Vale.",
+  "municipal": "Lajeado publicou 6 atos: horário reduzido nas repartições em 24 e 31/12, duas leis de nomes de escola e avenida, uma lei que cria vaga de servidor e dois créditos suplementares."
  },
  "destaques": [
   {
-   "id": "rs-1512571",
+   "id": "rs-1512648",
    "relevancia": "alta",
    "area": "outros",
    "temas": [
-    "economia",
-    "calamidade"
+    "trânsito",
+    "fiscalização"
    ],
-   "o_que_muda": "Cria uma edição extra do programa MEI RS Calamidades. Cada MEI habilitado de Tupanciretã recebe R$ 2.500 em parcela única, no Cartão Cidadão, sem precisar pedir: a habilitação é automática pelo governo.",
-   "quem_afeta": "MEIs com CNPJ anterior a 19/11/2026 e endereço em Tupanciretã, com faturamento comprovado e que não recebam o auxílio Volta por Cima nem sejam servidores públicos.",
-   "vigencia": "Na publicação; pagamentos até 31/12/2026.",
+   "o_que_muda": "O Detran/RS define como serão as fiscalizações de empresas e profissionais que trabalham com ele, como autoescolas, clínicas e desmontes de veículos. Só fiscais efetivos designados fazem as vistorias, sempre em dupla. Denúncias passam a ter registro obrigatório em processo eletrônico e podem ser arquivadas se não trouxerem prova ou indício.",
+   "quem_afeta": "Empresas e profissionais credenciados pelo Detran/RS e quem trabalha com peças e sucata de veículos, mesmo sem credenciamento.",
+   "vigencia": "",
    "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.110, DE 3 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512571",
+   "titulo": "PORTARIA DETRAN/RS N.º 575, DE 25 DE NOVEMBRO DE 2026.",
+   "orgao": "Diretoria Administrativa e Financeira",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512648",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1512432",
+   "id": "laj-2702-1",
+   "relevancia": "alta",
+   "area": "outros",
+   "temas": [
+    "serviços públicos",
+    "saúde"
+   ],
+   "o_que_muda": "Nos dias 24 e 31/12/2026 as repartições da prefeitura funcionam só até as 12h, com metade da equipe em cada dia. Em 24/12 as unidades de saúde atendem na UPA depois do meio-dia. Em 31/12 elas ficam fechadas o dia todo e o atendimento vai para a UPA. Serviços essenciais seguem normais.",
+   "quem_afeta": "Moradores de Lajeado que usam serviços da prefeitura e postos de saúde, e servidores municipais.",
+   "vigencia": "24 e 31/12/2026",
+   "esfera": "municipal",
+   "titulo": "DECRETO N° 14.478, DE 02 DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "DECRETO",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2702"
+  },
+  {
+   "id": "rs-1512756",
    "relevancia": "media",
    "area": "outros",
    "temas": [
-    "energia",
-    "meio ambiente",
-    "campo"
+    "trabalho",
+    "assistência"
    ],
-   "o_que_muda": "Institui o programa Energia Forte no Campo, coordenado pela Secretaria do Meio Ambiente e Infraestrutura, para qualificar as redes de distribuição de energia elétrica na zona rural com investimentos. O texto coletado veio cortado, então os detalhes (valores e critérios) não puderam ser lidos.",
-   "quem_afeta": "Produtores e moradores da zona rural do RS.",
-   "vigencia": "",
+   "o_que_muda": "Define como o MEI de Tupanciretã consulta se tem direito ao auxílio do programa MEI RS Calamidades, como recorre se for negado e como sai o pagamento. Os recursos podem ser enviados de 4 a 11/12/2026.",
+   "quem_afeta": "Microempreendedores individuais de Tupanciretã.",
+   "vigencia": "Na publicação (4/12/2026)",
    "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.109, DE 2 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512432",
+   "titulo": "Instruções Normativas",
+   "orgao": "Gabinete do Secretário",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512756",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1512380",
+   "id": "rs-1512701",
    "relevancia": "media",
-   "area": "saude",
+   "area": "outros",
    "temas": [
-    "saúde",
-    "medicamentos"
+    "assistência social",
+    "prefeituras"
    ],
-   "o_que_muda": "Prorroga para 30/06/2027 o prazo para os municípios aplicarem o saldo dos recursos do programa Farmácia Cuidar +, que qualifica as farmácias de medicamentos especiais.",
-   "quem_afeta": "Prefeituras e farmácias de medicamentos especiais ligadas ao programa.",
-   "vigencia": "Na publicação.",
+   "o_que_muda": "Os municípios que receberam dinheiro estadual do Piso Gaúcho Especial para obras e equipamentos da assistência social passam a preencher um formulário de acompanhamento todo mês, até o último dia útil. Quem não preencher pode ter novos repasses barrados ou ter de devolver o recurso.",
+   "quem_afeta": "Prefeituras e gestores municipais de assistência social.",
+   "vigencia": "Na publicação (4/12/2026)",
    "esfera": "estadual",
-   "titulo": "PORTARIA SES Nº 921/2026",
-   "orgao": "Gabinete",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512380",
+   "titulo": "INSTRUÇÃO NORMATIVA SEDES Nº 11, DE 04 DEZEMBRO DE 2026.",
+   "orgao": "Assessoria Técnica",
+   "tipo": "Atos Administrativos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512701",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1512371",
+   "id": "rs-1510871",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "segurança",
+    "perícia"
+   ],
+   "o_que_muda": "A coleta de material genético em locais de crime e perícias deve ser feita por perito oficial ou sob responsabilidade dele, para proteger a cadeia de custódia. Substitui a Ordem de Serviço IGP nº 01/2025.",
+   "quem_afeta": "Peritos do Instituto-Geral de Perícias e órgãos que pedem perícias.",
+   "vigencia": "Na publicação",
+   "esfera": "estadual",
+   "titulo": "ORDEM DE SERVIÇO IGP Nº 10 /2026",
+   "orgao": "Gabinete do Diretor-Geral",
+   "tipo": "Ordens de Serviço",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1510871",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1512757",
    "relevancia": "media",
    "area": "saude",
    "temas": [
     "saúde",
     "SUS"
    ],
-   "o_que_muda": "Define repasse emergencial e temporário do Tesouro estadual de R$ 98.550 por mês ao Hospital Cristo Redentor, de Marau, para custear 6 novos leitos de UTI adulto.",
-   "quem_afeta": "Pacientes e gestores de saúde da região de Marau.",
-   "vigencia": "Na publicação.",
+   "o_que_muda": "A Secretaria da Saúde dá até 730 dias, a partir do repasse, para os municípios gastarem o recurso extra da Rede Bem Cuidar/RS (atenção primária). O motivo foram eventos climáticos extremos que atrasaram as ações.",
+   "quem_afeta": "Prefeituras e equipes de atenção primária que aderiram à Rede Bem Cuidar/RS.",
+   "vigencia": "Na publicação",
    "esfera": "estadual",
-   "titulo": "PORTARIA SES Nº 920/2026",
+   "titulo": "PORTARIA SES N° 940/2026",
    "orgao": "Gabinete",
    "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512371",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512757",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1512141",
+   "id": "rs-1512844",
    "relevancia": "media",
    "area": "outros",
    "temas": [
-    "idosos",
-    "calamidade"
+    "defesa civil",
+    "emergência"
    ],
-   "o_que_muda": "O Conselho Estadual da Pessoa Idosa destina até R$ 2 milhões do fundo estadual (FUNEPI) para idosos atingidos pelo temporal em Tupanciretã, sendo até R$ 800 mil para asilos (ILPIs) atingidos.",
-   "quem_afeta": "Pessoas idosas e instituições de longa permanência de Tupanciretã.",
-   "vigencia": "",
+   "o_que_muda": "O Governo homologa a situação de emergência por granizo em São Sebastião do Caí, Relvado e Fagundes Varela. Isso permite apoio do Estado aos municípios, por 180 dias.",
+   "quem_afeta": "Moradores e prefeituras desses três municípios.",
+   "vigencia": "Na publicação, valendo desde os decretos municipais; 180 dias",
    "esfera": "estadual",
-   "titulo": "RESOLUÇÃO nº 025/2026.",
-   "orgao": "Assessoria Técnica",
-   "tipo": "Resoluções",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512141",
+   "titulo": "DECRETO Nº 59.111, DE 3 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512844",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1512428",
+   "id": "rs-1512769",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "servidores"
+   ],
+   "o_que_muda": "Empregados da Fundação de Proteção Especial podem fazer revezamento de escala de 21 a 25/12 e de 28/12 a 1º/01/2027. As horas não trabalhadas devem ser compensadas até 31/05/2027, ou serão descontadas do salário.",
+   "quem_afeta": "Empregados da Fundação de Proteção Especial do RS.",
+   "vigencia": "Na publicação (3/12/2026)",
+   "esfera": "estadual",
+   "titulo": "Ordem de Serviço nº 04/2026",
+   "orgao": "Gabinete da Presidência",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512769",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "laj-2702-5",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "servidores"
+   ],
+   "o_que_muda": "Cria mais uma vaga de Auxiliar de Administração (33 horas semanais) no quadro da prefeitura.",
+   "quem_afeta": "Servidores e futuros candidatos a concurso da prefeitura de Lajeado.",
+   "vigencia": "Na publicação",
+   "esfera": "municipal",
+   "titulo": "LEI Nº 12.277, DE 02 DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "LEI",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2702"
+  },
+  {
+   "id": "laj-2702-2",
    "relevancia": "media",
    "area": "fazenda",
    "temas": [
     "orçamento"
    ],
-   "o_que_muda": "Abre créditos suplementares de R$ 155,4 milhões no orçamento do Estado, incluindo remuneração de pessoal da Educação. Não muda impostos.",
-   "quem_afeta": "Finanças do Estado; servidores da educação.",
-   "vigencia": "Na publicação.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.105, DE 2 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512428",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1512245",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "trânsito",
-    "servidores"
-   ],
-   "o_que_muda": "O Detran/RS cria, em caráter permanente, um Comitê Negro interno para propor e acompanhar ações de igualdade racial. Tem papel consultivo, com ao menos 5 membros e mandato de 2 anos.",
-   "quem_afeta": "Servidores do Detran/RS.",
-   "vigencia": "Na publicação.",
-   "esfera": "estadual",
-   "titulo": "PORTARIA DETRAN/RS N.° 579, DE 1º DE DEZEMBRO DE 2026.",
-   "orgao": "Gabinete da Diretora-Geral",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512245",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1511955",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "agricultura"
-   ],
-   "o_que_muda": "A Secretaria da Agricultura cria o Fórum Gaúcho de Indicações Geográficas e Marcas Coletivas, colegiado consultivo reunindo governo, Embrapa, Sebrae, universidades e produtores. Não cria obrigações.",
-   "quem_afeta": "Produtores e entidades de produtos com indicação geográfica.",
-   "vigencia": "Na publicação.",
-   "esfera": "estadual",
-   "titulo": "PORTARIA SEAPI nº 202/2026",
-   "orgao": "Divisão de Gestão de Pessoas",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1511955",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "laj-2701-1",
-   "relevancia": "media",
-   "area": "fazenda",
-   "temas": [
-    "orçamento",
-    "Lajeado"
-   ],
-   "o_que_muda": "Abre crédito suplementar de R$ 20 mil no orçamento de 2026 da Secretaria Municipal do Desenvolvimento Social (diárias e passagens, entre outras despesas administrativas).",
-   "quem_afeta": "Prefeitura de Lajeado.",
-   "vigencia": "Na publicação.",
+   "o_que_muda": "Abre crédito suplementar de R$ 6.175.927,00 no orçamento de 2026, com recursos de duas fontes (R$ 3,5 milhões e R$ 2,68 milhões).",
+   "quem_afeta": "Finanças públicas do município.",
+   "vigencia": "Na publicação",
    "esfera": "municipal",
-   "titulo": "DECRETO Nº 14.479, DE 02 DE DEZEMBRO DE 2026.",
+   "titulo": "DECRETO Nº 14.481, DE 03 DE DEZEMBRO DE 2026.",
    "orgao": "Prefeitura de Lajeado",
    "tipo": "DECRETO",
    "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
-   "fonte": "DOM Lajeado ed. 2701"
+   "fonte": "DOM Lajeado ed. 2702"
+  },
+  {
+   "id": "laj-2702-3",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "orçamento"
+   ],
+   "o_que_muda": "Abre crédito suplementar de R$ 500.263,57 no orçamento de 2026, para encargos da dívida, equipamentos e contratações por tempo determinado, entre outros.",
+   "quem_afeta": "Finanças públicas do município.",
+   "vigencia": "Na publicação",
+   "esfera": "municipal",
+   "titulo": "DECRETO Nº 14.482, DE 03 DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "DECRETO",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2702"
+  },
+  {
+   "id": "laj-2702-4",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "educação"
+   ],
+   "o_que_muda": "Dá o nome de Escola Municipal de Ensino Fundamental Carmen Regina Pereira Cardoso à escola em implantação no bairro Moinhos D'Água.",
+   "quem_afeta": "Comunidade escolar do bairro Moinhos D'Água.",
+   "vigencia": "Na publicação",
+   "esfera": "municipal",
+   "titulo": "LEI Nº 12.276, DE 1º DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "LEI",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2702"
+  },
+  {
+   "id": "laj-2702-6",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "urbanismo"
+   ],
+   "o_que_muda": "Dá o nome de Avenida Dr. Günter Gauby Fleischhut à Avenida A55, no Loteamento Bosque de Conventos, bairro Conventos.",
+   "quem_afeta": "Moradores e comércios da avenida, no bairro Conventos.",
+   "vigencia": "Na publicação",
+   "esfera": "municipal",
+   "titulo": "LEI Nº 12.278, DE 03 DE DEZEMBRO DE 2026.",
+   "orgao": "Prefeitura de Lajeado",
+   "tipo": "LEI",
+   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
+   "fonte": "DOM Lajeado ed. 2702"
   }
  ],
  "demais": {
-  "federal": "Sem dados: a coleta do Diário Oficial da União falhou neste dia.",
-  "estadual": "Cerca de 110 outros atos: homologações de situação de emergência em vários municípios (decretos 59.106 a 59.108), aposentadorias e revisões de proventos, portarias de pessoal e sindicâncias, súmulas de contratos e convênios, notificações de trânsito do DAER e atos individuais da Receita Estadual (inclusão de empresas em regime especial de fiscalização).",
+  "federal": "Sem dados: o DOU não pôde ser lido neste dia.",
+  "estadual": "Cerca de 80 outros atos do RS não viraram destaque: portarias de designação de fiscais, notificações do Conselho Superior, súmulas de contratos e inexigibilidades, atos individuais da Receita Estadual, penalidades do Detran, aposentadorias e uma resolução da CIB/RS sobre repasse a Restinga Sêca. Outros 259 atos de pessoal e licitações estão só na lista do site.",
   "municipal": ""
  },
  "fontes": {
@@ -181,23 +248,23 @@
   },
   "estadual": {
    "ok": true,
-   "atos": 118,
-   "lista": 348,
-   "publicados": 496
+   "atos": 90,
+   "lista": 259,
+   "publicados": 376
   },
   "municipal": {
    "ok": true,
-   "atos": 1,
+   "atos": 6,
    "lista": 0,
    "edicoes": [
-    "2701 (Normal)"
+    "2702 (Normal)"
    ]
   }
  },
- "coletado_em": "2026-12-03T22:53:11.535Z",
+ "coletado_em": "2026-12-05T05:16:11.806Z",
  "totais": {
   "federal": 0,
-  "estadual": 466,
-  "municipal": 1
+  "estadual": 349,
+  "municipal": 6
  }
 }
