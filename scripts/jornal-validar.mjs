@@ -117,6 +117,18 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "moda" && !["feminino", "masculino"].includes(m.publico)) e('moda precisa do campo publico: "feminino" ou "masculino"');
   if (m.secao === "moda" && !(Array.isArray(m.pecas) && m.pecas.length >= 2 && m.pecas.length <= 6 && m.pecas.every(p => texto(p.nome, 2, 120) && texto(p.busca, 2, 120)))) e("moda: pecas com 2 a 6 itens {nome, busca}");
   if (m.secao === "moda" && /^\s*beleza/i.test(m.titulo || "") && /espelh|mirror/i.test(m.imagem?.cena || "")) e("beleza: a cena não pode ter espelho; mostre a pessoa de frente, usando o produto, em outro lugar");
+  // Moda: linguagem do dia a dia, sem meteorologia; beleza sem remédio de receita e sem termo técnico de pesquisa.
+  if (m.secao === "moda") {
+    const lido = JSON.stringify([m.titulo, m.resumo, m.texto, m.grafico, m.pecas, (m.fontes || []).map(f => f.nome)]);
+    const tempo = lido.match(/INMET|Instituto Nacional de Meteorologia|Climatempo|MetSul|meteorologw*|d+s*(?:°|º)s*C?|d+ graus/i);
+    if (tempo) e(`moda: não cite meteorologia nem temperatura em graus ("${tempo[0]}")`);
+    if (/^s*beleza/i.test(m.titulo || "")) {
+      const remedio = lido.match(/finasterid|dutasterid|minoxidil|espironolacton|isotretino|tretino|adapaleno|tazaroteno|retin[óo]ides?|hidroquinon|doxiciclin|minociclin|clindamicin|antibi[óo]tic|cortic[óo]ide|toxina botul|semaglutid|tirzepatid|5-alfa.redutase|tranex[âa]mico (?:oral|por via oral)/i);
+      if (remedio) e(`beleza: não pode falar de remédio de receita ("${remedio[0]}"); escolha outro estudo`);
+      const tecnico = lido.match(/meta-?an[áa]lise|revis[ãa]o sistem[áa]tica|ensaios? cl[íi]nicos?|randomizadw*|duplo-cego|placebo/i);
+      if (tecnico) e(`beleza: troque o termo técnico "${tecnico[0]}" por estudo ou pesquisa`);
+    }
+  }
   const estudo = (m.secao === "pets" || m.secao === "longevidade" || m.secao === "moda") && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""));
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
   const imposto = m.secao === "economia" && m.tema === "impostos";

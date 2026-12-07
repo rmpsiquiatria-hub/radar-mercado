@@ -46,8 +46,8 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `esportes` | **Atletismo todos os dias** (`"esporte": "atletismo"`; o site tem o filtro fixo): uma notícia das últimas 24 horas (World Athletics, CBAt, a Confederação Brasileira de Atletismo, corridas de rua, maratonas). Sem notícia nova nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu. Triatlo continua em `outros`. | `foto` ou `ia` |
 | `esportes` | **Surfe todos os dias** (`"esporte": "surfe"`; o site tem o filtro fixo): o resultado ou a notícia mais importante das últimas 24 horas (circuito mundial da WSL, CBSurf, campeonatos no Brasil, ondas gigantes, brasileiros em destaque). Sem notícia nova nesse prazo, a mais recente dos últimos 7 dias que ainda não saiu; sem nenhuma, não publique. | `foto` ou `ia` |
 | `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
-| `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil. Campo **`publico`** obrigatório (`"feminino"` ou `"masculino"`) e `pecas` com 3 ou 4 peças citadas, **a principal em primeiro lugar** (o sistema faz uma foto de perto dela). Veja "Moda: quem assina" e "Fotos de Moda". | `ia`, uma por matéria |
-| `moda` (beleza) | **Duas** matérias de **beleza** (com o campo `publico`), todo dia: um produto de beleza **feminino** e um **masculino**, cada uma a partir de um **ensaio clínico** de dermatologia/cosmetologia no PubMed (veja "Beleza: ensaio clínico no PubMed"). Título começa com "Beleza feminina:" ou "Beleza masculina:". Campos `pecas` (3 ou 4 tipos de produto para procurar) e `grafico`. | `ia`, uma por matéria + `grafico` |
+| `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil (**sem citar meteorologia**: veja "Moda: linguagem"). Campo **`publico`** obrigatório (`"feminino"` ou `"masculino"`) e `pecas` com 3 ou 4 peças citadas, **a principal em primeiro lugar** (o sistema faz uma foto de perto dela). Veja "Moda: quem assina" e "Fotos de Moda". | `ia`, uma por matéria |
+| `moda` (beleza) | **Duas** matérias de **beleza** (com o campo `publico`), todo dia: um produto de beleza **feminino** e um **masculino**, cada uma a partir de um estudo de dermatologia/cosmetologia no PubMed, **só sobre cosméticos vendidos sem receita** (veja "Beleza: estudo no PubMed"). Título começa com "Beleza feminina:" ou "Beleza masculina:". Campos `pecas` (3 ou 4 tipos de produto para procurar) e `grafico`. | `ia`, uma por matéria + `grafico` |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
 | `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` obrigatória |
 | `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde nem imposto**. **Tudo o que for de saúde vai para `longevidade`** (Saúde) e **tudo o que for de imposto vai para `economia`**, mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
@@ -71,6 +71,13 @@ Se o endereço não abrir, use a tabela em `https://api.kotidi.com.br/journal/sp
 - **A primeira peça de `pecas` é a principal do look**: o sistema faz sozinho uma segunda foto, de perto, com ênfase nela. Ela precisa aparecer na cena e no texto.
 - **Moda masculina:** guarda-roupa **masculino clássico e atual**: camiseta, polo lisa, camisa de botão, suéter, jaqueta, jeans, chino, alfaiataria de corte reto, bermuda, tênis, bota, mocassim discreto, cinto e relógio; cores sóbrias (azul, cinza, branco, preto, verde-oliva, marrom, bege) e caimento reto ou regular. **Não sugira** lenço no pescoço, sandália, calça fluida, muito justa ou curta, tricô vazado, transparência, colar ou brinco, nem cor viva como destaque. Em `imagem.cena`, o homem de pé, firme, pés afastados na largura dos ombros, expressão tranquila e confiante.
 - **Matérias de beleza (cosméticos):** a cena **nunca tem espelho** (nem pia de banheiro com espelho, nem reflexo). Mostre a pessoa no estúdio, usando o produto, vista de frente.
+
+### Moda: linguagem
+
+Vale para as quatro matérias de Moda (título, resumo, texto, gráfico, peças e fontes):
+
+- **Não cite meteorologia nem órgãos de previsão** (INMET, Climatempo, MetSul e parecidos), nem como fonte, e não escreva temperaturas em graus, umidade ou chance de chuva. Fale do tempo como numa conversa: "o calor de dezembro", "as noites mais frescas", "semana de pancadas de chuva".
+- Texto leve e do dia a dia, sem tom de relatório.
 
 ### Moda: quem assina
 
@@ -159,9 +166,16 @@ Na matéria fixada, o campo `guerras` lista **todas** as guerras e conflitos arm
 - `lados`: cada lado e o **número estimado de mortos daquele lado**, de fonte reconhecida (UCDP, ACLED, ONU, governos, institutos, imprensa citando a fonte). Sem estimativa confiável, `"mortos": null`. **Nunca invente nem divida um total por conta própria**; se a fonte só tem o total, use `null` nos lados e diga o total em `nota_mortos`.
 - Confira todo dia se alguma guerra começou ou acabou e atualize os números quando houver fonte nova.
 
-### Beleza: ensaio clínico no PubMed (Moda)
+### Beleza: estudo no PubMed (Moda)
 
-Todo dia, **duas matérias de beleza**: uma sobre um produto ou cuidado de beleza **feminino** e outra **masculino**, cada uma contando o que um **ensaio clínico** mostrou. Use o PubMed (E-utilities), com a data de entrada de ontem (`reldate=1`); sem resultado útil, `reldate=7`, depois `reldate=14` e `reldate=30`, sempre pulando o que já saiu:
+Todo dia, **duas matérias de beleza**: uma sobre um produto ou cuidado de beleza **feminino** e outra **masculino**, cada uma contando o que um estudo mostrou.
+
+**Duas regras que não têm exceção:**
+
+1. **Nunca fale de remédio que precisa de receita**, nem como comparação, nem no gráfico ou nas peças: finasterida, dutasterida, minoxidil (de qualquer forma), espironolactona, isotretinoína, tretinoína, adapaleno, tazaroteno, "retinoides" (escreva só sobre **retinol**), hidroquinona, antibióticos, corticoides, ácido tranexâmico por via oral, toxina botulínica, preenchimentos, semaglutida, tirzepatida e qualquer outro de prescrição. Se o estudo comparar um cosmético com um deles, **escolha outro estudo**.
+2. **Sem termos técnicos de pesquisa.** Não escreva "meta-análise", "revisão sistemática", "ensaio clínico", "randomizado", "duplo-cego" nem "placebo". Diga **estudo** ou **pesquisa**; para a comparação, diga "um grupo que usou o creme sem o ingrediente".
+
+Para escolher, procure no PubMed (os filtros abaixo são só para a busca; os nomes deles não vão para o texto). Use o PubMed (E-utilities), com a data de entrada de ontem (`reldate=1`); sem resultado útil, `reldate=7`, depois `reldate=14` e `reldate=30`, sempre pulando o que já saiu:
 
 ```
 https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=40&datetype=edat&reldate=<DIAS>&term=<TERMO codificado>
@@ -175,11 +189,11 @@ TERMO (ensaios clínicos sobre pele, cabelo e cosméticos):
 
 Regras:
 
-- Escolha um estudo que fale de **um tipo de produto ou de ingrediente** que o leitor encontra à venda (hidratante, protetor solar, vitamina C, retinol, ácido, minoxidil, shampoo etc.). Para a matéria **feminina**, prefira temas como melasma, manchas, rugas, hidratação e cabelo; para a **masculina**, queda de cabelo, barba e pele oleosa, acne e proteção solar. Se o estudo não separa por sexo, escreva o enfoque para o público da matéria e diga que o resultado vale para as pessoas estudadas.
-- Conte **quem foi estudado, o que foi testado, quanto tempo durou e o que mudou**, só com o resumo do estudo (abra a página com WebFetch). Se o ensaio foi pequeno, patrocinado pela marca ou sem comparação com placebo, diga em uma frase.
+- Escolha um estudo que fale de **um tipo de produto ou de ingrediente** que o leitor encontra à venda (hidratante, protetor solar, vitamina C, retinol, ácido hialurônico, niacinamida, shampoo etc.). Para a matéria **feminina**, prefira temas como manchas, rugas, hidratação e cabelo; para a **masculina**, cuidado do cabelo e do couro cabeludo, barba, pele oleosa e proteção solar. Se o estudo não separa por sexo, escreva o enfoque para o público da matéria e diga que o resultado vale para as pessoas estudadas.
+- Conte **quem foi estudado, o que foi testado, quanto tempo durou e o que mudou**, só com o resumo do estudo (abra a página com WebFetch). Se o estudo foi pequeno, pago pela marca ou sem um grupo de comparação, diga em uma frase, com palavras simples.
 - **Nada de marca como recomendação**: fale do tipo de produto e do ingrediente. Não indique dose nem diga que cura ou trata doença; oriente conversar com um dermatologista.
 - Campos: `secao` = `moda`, título com "Beleza feminina:" ou "Beleza masculina:", `pecas` (3 ou 4 tipos de produto, com a `busca` para o Mercado Livre), `grafico` (veja "Matérias sobre estudos científicos") e `fontes` com a página do PubMed (`https://pubmed.ncbi.nlm.nih.gov/<id>/`). Imagem `ia`: uma fotografia de uma pessoa (adulta, brasileira, sem ser famosa) usando ou aplicando o tipo de produto, **nunca diante de um espelho**, sem marca visível, sem texto e sem nudez.
-- Sem ensaio útil nos últimos 30 dias para um dos dois, publique uma **revisão sistemática** ou meta-análise do mesmo tema; só se não houver nada, deixe de publicar essa e diga na resposta final.
+- Sem estudo útil nos últimos 30 dias para um dos dois, vale um trabalho que reúna vários estudos do mesmo tema (no texto, também chamado só de pesquisa); só se não houver nada, deixe de publicar essa e diga na resposta final.
 
 ### Busca diária de longevidade (PubMed)
 
