@@ -69,6 +69,7 @@ Se o endereço não abrir, use a tabela em `https://api.kotidi.com.br/journal/sp
 - **O cenário das fotos de Moda é sempre um estúdio fotográfico**, nas matérias de roupa e nas de beleza: fundo liso num tom suave e luz de estúdio. Não descreva rua, café, parque, praia, casa, janela, hora do dia nem clima em `imagem.cena`.
 - **Matérias de roupa:** em `imagem.cena`, o look de **corpo inteiro, dos pés à cabeça**, no estúdio: as peças, as cores, os tecidos, a pose e o tom do fundo.
 - **A primeira peça de `pecas` é a principal do look**: o sistema faz sozinho uma segunda foto, de perto, com ênfase nela. Ela precisa aparecer na cena e no texto.
+- **Moda masculina:** guarda-roupa **masculino clássico e atual**: camiseta, polo lisa, camisa de botão, suéter, jaqueta, jeans, chino, alfaiataria de corte reto, bermuda, tênis, bota, mocassim discreto, cinto e relógio; cores sóbrias (azul, cinza, branco, preto, verde-oliva, marrom, bege) e caimento reto ou regular. **Não sugira** lenço no pescoço, sandália, calça fluida, muito justa ou curta, tricô vazado, transparência, colar ou brinco, nem cor viva como destaque. Em `imagem.cena`, o homem de pé, firme, pés afastados na largura dos ombros, expressão tranquila e confiante.
 - **Matérias de beleza (cosméticos):** a cena **nunca tem espelho** (nem pia de banheiro com espelho, nem reflexo). Mostre a pessoa no estúdio, usando o produto, vista de frente.
 
 ### Moda: quem assina
