@@ -1,11 +1,12 @@
+# DESLIGADO a pedido (o e-mail semanal parou de ser enviado). Para voltar, restaure o bloco "schedule" abaixo.
 # Monday e-mail at 07:15 (Brasília): the week's plenary agenda in the Câmara, Senado and STF,
 # medidas provisórias about to expire and vetoes waiting for the Congress
 # (scripts/agenda-semana.mjs). "Run workflow" by hand sends immediately (useful to test).
 name: Agenda da semana
 
 on:
-  schedule:
-    - cron: "15 10 * * 1"
+  # schedule:
+  #   - cron: "15 10 * * 1"
   workflow_dispatch:
 
 permissions:

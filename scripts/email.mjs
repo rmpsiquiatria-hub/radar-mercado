@@ -259,8 +259,6 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
   <h1 style="font-size:22px;margin:4px 0 2px">Análise diária · ${esc(dayLong)}</h1>
   ${hint(`${emps.length} empresas · Ibovespa + sua lista · análise técnica no gráfico ${FRAME_LABEL[TF].toLowerCase()}`)}
   ${staleResearch ? `<p style="background:#fff3dc;color:${AMBER};padding:10px 12px;border-radius:8px;font-size:14px"><b>Atenção:</b> a pesquisa de notícias de hoje não rodou; recomendações e notícias são de ${dateBR(rep.pesquisa_data)}. Preços, indicadores e análise técnica estão atualizados.</p>` : ""}
-  ${h2("🌎 Resumo do mercado")}
-  <p style="font-size:15px;margin:0 0 14px">${esc(rep.resumo_mercado)}</p>
   ${fechamentos()}
 
   <div style="margin:26px 0 0;padding:10px 14px;border-radius:8px;background:#0f766e;color:#ffffff;font-weight:700;font-size:16px">📊 PARTE 1 · ANÁLISE FUNDAMENTALISTA</div>
@@ -352,7 +350,7 @@ const weekText = [`Radar do Mercado — análise SEMANAL da ${techPeriod} (gráf
   `Painel completo: ${cfg.site}`].join("\n");
 
 const text = [
-  `Radar do Mercado — análise DIÁRIA de ${dayLong}`, "", rep.resumo_mercado, "",
+  `Radar do Mercado — análise DIÁRIA de ${dayLong}`, "",
   `${prevRep ? "Novos sinais de compra" : "Sinais de compra"} (${buysNew.length}): ${buysNew.map(([e]) => e.ticker).join(", ") || "nenhum"}`,
   `${prevRep ? "Novos pontos de atenção" : "Pontos de atenção"} (${warnsNew.length}): ${warnsNew.map(([e]) => e.ticker).join(", ") || "nenhum"}`,
   ...(sairam.length ? [`Deixaram de ter sinal: ${sairam.map(p => p.ticker).join(", ")}`] : []),

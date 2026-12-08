@@ -207,6 +207,11 @@ for (const nome of antes) {
 // Esportes: nada de edição só com estádios.
 const estadios = (ed.materias || []).filter(m => m.secao === "esportes" && m.imagem?.tipo === "foto" && /est[aá]dio|arena|gin[aá]sio|stadium/i.test(m.imagem.legenda || ""));
 if (estadios.length > 1) avisos.push(`Esportes tem ${estadios.length} fotos de estádio ou ginásio (máximo 1): ${estadios.map(m => m.id).join(", ")}. Troque pela pessoa da notícia ou por uma cena do tipo ia`);
+if (n("presidente")) {
+  const gov = (ed.materias || []).filter(m => m.secao === "presidente");
+  if (!gov.some(m => /^s*Brasil e China/i.test(m.titulo || ""))) avisos.push('Governo: falta a matéria "Brasil e China: ..." (relação do Brasil com a China, todo dia)');
+  if (!gov.some(m => /^s*Brasil e (EUA|Estados Unidos)/i.test(m.titulo || ""))) avisos.push('Governo: falta a matéria "Brasil e EUA: ..." (relação do Brasil com os Estados Unidos, todo dia)');
+}
 const domingo = new Date(`${dia}T12:00:00Z`).getUTCDay() === 0;
 const faltam = SECOES.filter(s => !n(s) && (s !== "investimentos" || domingo));
 if (n("investimentos") && !domingo) avisos.push("Investimentos (estudo de finanças) é só aos domingos");
