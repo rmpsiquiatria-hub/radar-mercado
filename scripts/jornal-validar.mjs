@@ -5,6 +5,8 @@ import { readFile, readdir } from "node:fs/promises";
 const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
 const clubesDe = m => [...new Set([m.time, ...(Array.isArray(m.times) ? m.times : [])].filter(x => typeof x === "string" && x.trim().length >= 2).map(x => x.trim()))];
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente", "economia", "investimentos"];
+// Seções que a edição aceita mas não exige todos os dias (obituário de músico só quando houver).
+const OPCIONAIS = ["musica"];
 const IA = ["longevidade", "pets", "moda", "economia", "investimentos"];
 // Nestas seções, só matéria sobre estudo.
 const ESTUDOS = ["economia", "investimentos"];
@@ -75,7 +77,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(m.id || "")) e("id inválido (minúsculas, números e hífen)");
   if (ids.has(m.id)) e("id repetido");
   ids.add(m.id);
-  if (!SECOES.includes(m.secao)) { e(`seção "${m.secao}" não existe`); continue; }
+  if (![...SECOES, ...OPCIONAIS].includes(m.secao)) { e(`seção "${m.secao}" não existe`); continue; }
   // Nome de filme pode ser curto.
   if (!texto(m.titulo, m.secao === "filmes" ? 1 : 8, 200)) e("título precisa ter de 8 a 200 caracteres (filmes: o nome)");
   const t = String(m.titulo || "").trim().toLowerCase();
@@ -139,6 +141,11 @@ for (const [k, m] of (ed.materias || []).entries()) {
     else if (x.publicado_em > dia) e("estudo.publicado_em está no futuro");
   }
   if (m.grafico) grafico(m.grafico, e);
+  if (m.secao === "esportes" && ["surfe", "automobilismo"].includes(m.esporte)) {
+    if (!(m.grafico?.tipo === "tabela" && m.grafico.linhas?.length >= 3)) avisos.push(`${m.id}: ${m.esporte} precisa do grafico tipo tabela com o ranking/classificação atualizado (top 10, de página oficial aberta por você)`);
+    else if (!m.grafico.nota) avisos.push(`${m.id}: o ranking precisa da nota com a fonte e a data`);
+  }
+  if (m.secao === "musica" && !/morre|morte|morreu|luto|faleceu|fale[cç]/i.test(`${m.titulo} ${m.resumo || ""}`)) avisos.push(`${m.id}: Música só leva matéria de obituário (morte de músico); outra notícia não entra`);
   if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
   if (m.secao !== "turismo" && /\*\*/.test(m.texto || "")) e("negrito (**) só em Turismo");
