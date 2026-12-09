@@ -28,7 +28,7 @@ function grafico(g, e) {
   if (g.nota && !texto(g.nota, 1, 240)) e("grafico.nota com até 240 caracteres");
   if (g.tipo === "tabela") {
     const n = g.colunas?.length;
-    if (!(n >= 2 && n <= 4) || !g.colunas.every(c => texto(c, 1, 60))) return e("tabela: de 2 a 4 colunas (até 60 caracteres)");
+    if (!(n >= 2 && n <= 5) || !g.colunas.every(c => texto(c, 1, 60))) return e("tabela: de 2 a 5 colunas (até 60 caracteres)");
     if (!Array.isArray(g.linhas) || !g.linhas.length || g.linhas.length > 10 || !g.linhas.every(l => Array.isArray(l) && l.length === n && l.every(c => texto(c, 1, 120)))) e("tabela: de 1 a 10 linhas, cada uma com o mesmo número de colunas (até 120 caracteres)");
     return;
   }
