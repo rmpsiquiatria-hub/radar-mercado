@@ -214,9 +214,8 @@ if (n("presidente")) {
   if (!gov.some(m => /^s*Brasil e China/i.test(m.titulo || ""))) avisos.push('Governo: falta a matéria "Brasil e China: ..." (relação do Brasil com a China, todo dia)');
   if (!gov.some(m => /^s*Brasil e (EUA|Estados Unidos)/i.test(m.titulo || ""))) avisos.push('Governo: falta a matéria "Brasil e EUA: ..." (relação do Brasil com os Estados Unidos, todo dia)');
 }
-const domingo = new Date(`${dia}T12:00:00Z`).getUTCDay() === 0;
-const faltam = SECOES.filter(s => !n(s) && (s !== "investimentos" || domingo));
-if (n("investimentos") && !domingo) avisos.push("Investimentos (estudo de finanças) é só aos domingos");
+// Investimentos: um estudo de finanças por dia (até a versão 1.0.204 do site, era só aos domingos).
+const faltam = SECOES.filter(s => !n(s));
 const estudosDe = s => (ed.materias || []).filter(m => m.secao === s && m.tema !== "impostos").length;
 if (estudosDe("investimentos") > 1 || estudosDe("economia") > 1) avisos.push("o combinado é um estudo por seção");
 if (n("economia") - estudosDe("economia") > 5) avisos.push("no máximo 5 notícias de impostos");
