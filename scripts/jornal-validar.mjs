@@ -1,8 +1,10 @@
 // Confere a edição do jornal antes de publicar. Sai com 1 e lista os problemas.
-//   node scripts/jornal-validar.mjs [AAAA-MM-DD]   (padrão: hoje em Brasília)
+//   node scripts/jornal-validar.mjs [AAAA-MM-DD] [--parcial]   (padrão: hoje em Brasília; --parcial: primeira parte de uma publicação em duas partes)
 import { readFile, readdir } from "node:fs/promises";
 
-const dia = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
+const args = process.argv.slice(2);
+const parcial = args.includes("--parcial");
+const dia = args.find(a => !a.startsWith("--")) || new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
 const clubesDe = m => [...new Set([m.time, ...(Array.isArray(m.times) ? m.times : [])].filter(x => typeof x === "string" && x.trim().length >= 2).map(x => x.trim()))];
 const SECOES = ["longevidade", "pets", "filmes", "esportes", "turismo", "moda", "guerras", "presidente", "economia", "investimentos"];
 // Seções que a edição aceita mas não exige todos os dias (obituário de músico só quando houver).
@@ -219,6 +221,8 @@ const estudosDe = s => (ed.materias || []).filter(m => m.secao === s && m.tema !
 if (estudosDe("investimentos") > 1 || estudosDe("economia") > 1) avisos.push("o combinado é um estudo por seção");
 if (n("economia") - estudosDe("economia") > 5) avisos.push("no máximo 5 notícias de impostos");
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
+// Pets é obrigatório todo dia: sem matéria, refaça o grupo Pets (veja "Pets: busca" nas instruções). Só a primeira parte de uma publicação em duas partes pode sair sem.
+if (!n("pets")) (parcial ? avisos : erros).push("Pets sem matéria: é obrigatória ao menos 1 por dia; refaça o grupo Pets seguindo a ordem de reserva de \"Pets: busca\"" + (parcial ? " e publique a segunda parte" : ""));
 // Filmes e séries: um de cada em cada serviço.
 for (const s of SERVICOS) for (const tipo of ["filme", "serie"]) if (n("filmes") && !(ed.materias || []).some(m => m.secao === "filmes" && m.filme?.servico === s && m.filme?.tipo === tipo)) avisos.push(`Filmes e séries: falta ${tipo === "serie" ? "uma série" : "um filme"} em ${s}`);
 if (n("esportes") && !(ed.materias || []).some(m => m.secao === "esportes" && m.esporte === "atletismo")) avisos.push("Esportes: falta a notícia de atletismo");

@@ -1,6 +1,6 @@
 # Jornal Kotidi: instruções da edição diária
 
-Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leitores brasileiros leigos. O sistema do Kotidi lê o arquivo que você publicar e põe a edição no ar às **7h (Brasília)**; se o arquivo chegar depois, as matérias entram assim que chegarem. A edição mostra **só as matérias do dia**: seção sem matéria fica vazia.
+Você vai escrever a edição de **hoje** do jornal www.kotidi.com.br, para leitores brasileiros leigos. O sistema do Kotidi lê o arquivo que você publicar e põe a edição no ar às **6h45 (Brasília)**; se o arquivo chegar depois, as matérias entram assim que chegarem. A edição mostra **só as matérias do dia**: seção sem matéria fica vazia.
 
 **Prazo:** o arquivo precisa estar publicado até as **6h (Brasília)**. Se o tempo apertar, publique o que estiver pronto e conferido (veja "Publicar em duas partes").
 
@@ -34,7 +34,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 |---|---|---|
 | `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: **no mínimo 2 estudos por dia** e até 6, os mais úteis para o público; deixe de fora os fora do assunto (materiais, baterias, tratamento de câncer sem relação com envelhecimento etc.). Se a busca do dia trouxer menos de 2 estudos úteis, complete com os dos últimos 7 dias que ainda não saíram. | `ia` + `grafico` (+ `autor` se houver foto livre) |
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
-| `pets` | Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Se não houver meta-análise nova, uma **revisão sistemática**. | `ia` + `grafico` (+ `autor`) |
+| `pets` | **Obrigatório: no mínimo 1 matéria todo dia** (a conferência recusa edição sem Pets). Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Sem meta-análise nova, siga a ordem de reserva de "Pets: busca" (abaixo) até achar um estudo que ainda não saiu. | `ia` + `grafico` (+ `autor`) |
 | `economia` | **Todos os dias**, 1 matéria sobre um **estudo de economia** (veja "Estudos de economia e finanças"). | `ia` (+ `grafico`) |
 | `economia` | **Toda notícia sobre impostos** de ontem ou hoje (veja "Notícias de impostos"): uma matéria por assunto, até 5, com `"tema": "impostos"`. Sem notícia, não publique. | `ia` |
 | `investimentos` | **Só aos domingos** (`date +%u` = 7), 1 matéria sobre um **estudo de finanças** publicado na semana. Nos outros dias, nada nesta seção. | `ia` (+ `grafico`) |
@@ -215,7 +215,13 @@ TERMO:
 
 Resumos: `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=<ids>`. A fonte de cada matéria é `https://pubmed.ncbi.nlm.nih.gov/<id>/`.
 
-Pets: mesmo serviço, com termos como `(dogs[tiab] OR dog[tiab] OR canine[tiab] OR cats[tiab] OR cat[tiab] OR feline[tiab] OR "companion animals"[tiab] OR pet[tiab] OR horses[tiab] OR rabbits[tiab] OR birds[tiab]) AND "Meta-Analysis"[pt]` (e `systematic[sb]` se não houver), olhando os últimos dias até achar um que ainda não saiu.
+Pets: busca. Mesmo serviço, com o animal **no título** (no resumo, "PET" de tomografia e "canine" de dente trazem estudos de pessoas):
+
+```
+((dog[ti] OR dogs[ti] OR canine[ti] OR puppies[ti] OR cat[ti] OR cats[ti] OR feline[ti] OR kittens[ti] OR horse[ti] OR horses[ti] OR equine[ti] OR rabbits[ti] OR "companion animal"[ti] OR "companion animals"[ti] OR pets[ti] OR veterinary[ti]) NOT (orthodontic*[tiab] OR "canine teeth"[tiab] OR "canine tooth"[tiab] OR "maxillary canine"[tiab]))
+```
+
+Ordem de reserva, parando no primeiro degrau que tiver um estudo que ainda não saiu (`node scripts/jornal-anteriores.mjs`) e com resumo: (1) `AND "Meta-Analysis"[pt]`, últimos 7 dias, depois 30 dias; (2) `AND systematic[sb]`, 30 dias; (3) `AND "Randomized Controlled Trial"[pt]`, 60 dias; (4) `AND ("Clinical Trial"[pt] OR "Observational Study"[pt] OR "Comparative Study"[pt] OR "Review"[pt])`, 30 dias. Confira no resumo que o estudo é mesmo sobre animais. **Se o subagente de Pets terminar sem matéria ou falhar, refaça o grupo Pets antes de publicar.** Se mesmo assim faltar, o site do Kotidi escreve uma matéria de reserva às 6h10, mas isso é o último recurso.
 
 ## Passo 4: o arquivo da edição
 
@@ -279,6 +285,6 @@ git commit -m "Jornal AAAA-MM-DD"
 git pull --rebase && git push origin HEAD:main
 ```
 
-**Publicar em duas partes:** se às 5h30 ainda faltar algum grupo, monte, valide e publique o que está pronto; quando o resto ficar pronto, rode de novo os mesmos comandos (o montador mantém o que já estava e acrescenta o novo).
+**Publicar em duas partes:** se às 5h30 ainda faltar algum grupo, monte, valide (com `--parcial`, que só aceita faltar Pets nesta primeira parte) e publique o que está pronto; quando o resto ficar pronto, rode de novo os mesmos comandos (o montador mantém o que já estava e acrescenta o novo).
 
 Resposta final: data, nº de matérias por seção, seções que faltaram, matérias sem imagem, páginas abertas, se o push deu certo e qualquer problema.
