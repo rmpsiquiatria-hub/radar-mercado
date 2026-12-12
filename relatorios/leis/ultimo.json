@@ -1,72 +1,163 @@
 {
- "data": "2026-12-10",
- "gerado_em": "2026-12-11T05:20:00-03:00",
+ "data": "2026-12-11",
+ "gerado_em": "2026-12-12T05:20:00-03:00",
  "resumo": {
-  "federal": "A leitura do Diário Oficial da União falhou neste dia (índice do DOU sem dados), então não há análise federal. Se o programa conseguir recuperar o dia, ele será analisado depois.",
-  "estadual": "Dia sem normas de grande alcance no Rio Grande do Sul. O destaque é o novo regulamento do programa Mais Água RS, de poços para municípios. A Receita Estadual também mudou regras de preenchimento da GIA para o crédito presumido de ICMS, e a Secretaria da Saúde prorrogou o prazo de repasses aos CERESTs.",
+  "federal": "A coleta do Diário Oficial da União falhou neste dia (índice do DOU sem dados). Não foi possível analisar os atos federais; o programa tenta de novo nos próximos dias.",
+  "estadual": "O Governo do RS publicou regras de fim de ano para as contas do Estado (encerramento do exercício de 2026) e dois decretos que mexem no ICMS: um sobre embalagens para frigoríficos e outro sobre contribuintes do regime especial REF. A Fazenda também publicou os índices que definem quanto cada município receberá do ICMS em 2027. Na saúde, saiu o programa Qualifica Vigilância RS para 2027, com R$ 30,5 milhões para os municípios.",
   "municipal": "Não houve publicação em Lajeado neste dia."
  },
  "destaques": [
   {
-   "id": "rs-1514985",
+   "id": "rs-1512255",
    "relevancia": "media",
-   "area": "outros",
+   "area": "fazenda",
    "temas": [
-    "habitação",
-    "água",
+    "tributos",
     "municípios"
    ],
-   "o_que_muda": "Passa a valer um novo regulamento do programa Mais Água RS, que repassa dinheiro do Estado aos municípios, por convênio, para perfurar poços profundos em áreas urbanas e pequenas comunidades. A portaria revoga a regra anterior, de 2024. Os pedidos agora são feitos pelo site e pelo e-mail oficiais do programa.",
-   "quem_afeta": "Prefeituras que queiram poços pelo programa e comunidades sem acesso a água potável.",
-   "vigencia": "Na publicação (10/12/2026).",
+   "o_que_muda": "A Secretaria da Fazenda publicou os índices que dividem entre os municípios gaúchos a parte do ICMS que lhes cabe em 2027. Os novos índices substituem os de setembro de 2026.",
+   "quem_afeta": "Prefeituras do RS, inclusive Lajeado, cujo repasse de ICMS em 2027 depende desse índice.",
+   "vigencia": "Na publicação; vale de 1º/01/2027 a 31/12/2027.",
    "esfera": "estadual",
-   "titulo": "Portaria SEHAB Nº 154/2026",
-   "orgao": "GABINETE",
-   "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1514985",
+   "titulo": "PORTARIA Nº 087/2026",
+   "orgao": "Gabinete da Secretária",
+   "tipo": "Diversos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1512255",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1514214",
+   "id": "rs-1515491",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "finanças públicas",
+    "orçamento"
+   ],
+   "o_que_muda": "Define como o Estado fecha as contas de 2026: despesas sem caixa suficiente têm o empenho cancelado e podem ser refeitas no orçamento de 2027. Pedidos de exceção vão até 18/12/2026.",
+   "quem_afeta": "Órgãos estaduais e fornecedores que têm pagamentos a receber do Estado.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.115, DE 10 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515491",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1515501",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "ICMS",
+    "agroindústria"
+   ],
+   "o_que_muda": "Passa a valer diferimento parcial do ICMS (o imposto acima de 4% do valor da operação fica para depois) nas vendas internas de embalagens para frigoríficos do programa AGREGAR-RS CARNES. Exige Termo de Acordo com a Receita Estadual. O decreto não muda a alíquota em si.",
+   "quem_afeta": "Fabricantes de embalagens e frigoríficos de carne bovina, ovina e bufalina do programa.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.118, DE 10 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515501",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1515499",
    "relevancia": "media",
    "area": "fazenda",
    "temas": [
     "tributos",
     "ICMS"
    ],
-   "o_que_muda": "A Receita Estadual criou uma regra de preenchimento da GIA (declaração do ICMS). Se a empresa usou crédito fiscal presumido acima do limite previsto no regulamento do ICMS e não conseguiu compensar no último mês do semestre, ela deve estornar o excesso como 'Outros Débitos'. O valor do imposto não muda.",
-   "quem_afeta": "Contadores e empresas gaúchas que usam crédito presumido de ICMS com limite aplicado por semestre.",
-   "vigencia": "Na publicação, segundo o ato assinado em 08/12/2026.",
+   "o_que_muda": "Quando o vendedor está no regime especial REF e paga o ICMS na hora do fato gerador, a nota fiscal deve trazer um aviso e o comprador precisa exigir o comprovante de pagamento para poder usar o crédito do imposto.",
+   "quem_afeta": "Empresas que compram de contribuintes do REF e contadores.",
+   "vigencia": "Na publicação.",
    "esfera": "estadual",
-   "titulo": "INSTRUÇÃO NORMATIVA RE Nº 096/26",
-   "orgao": "Receita Estadual",
-   "tipo": "Instruções Normativas",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1514214",
+   "titulo": "DECRETO Nº 59.117, DE 10 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515499",
    "fonte": "DOE-RS"
   },
   {
-   "id": "rs-1515027",
+   "id": "rs-1515117",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "obrigações acessórias"
+   ],
+   "o_que_muda": "A Receita Estadual muda como o contribuinte opta pela Escrituração Fiscal Digital (EFD): a opção é irretratável e feita pelo e-CAC. Também indica o canal 'Fale conosco' para quem não consegue transmitir o arquivo.",
+   "quem_afeta": "Empresas e contadores que fazem escrituração fiscal de ICMS/IPI no RS.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA RE Nº 097/26",
+   "orgao": "Receita Estadual",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515117",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1515294",
    "relevancia": "media",
    "area": "saude",
    "temas": [
     "saúde",
-    "saúde do trabalhador"
+    "vigilância em saúde",
+    "municípios"
    ],
-   "o_que_muda": "A Secretaria da Saúde ampliou para 24 meses o prazo para os municípios usarem o repasse extraordinário destinado aos CERESTs (Centros de Referência em Saúde do Trabalhador) e à Unidade Sentinela do Caminhoneiro.",
-   "quem_afeta": "Municípios que recebem o repasse e equipes dos CERESTs.",
+   "o_que_muda": "Cria o ciclo 2027 do Qualifica Vigilância RS: o Estado repassa até R$ 30,5 milhões aos municípios (primeira parcela em dez/2026, segunda em dez/2027, conforme metas de vacinação, dengue, água, vigilância sanitária e outras).",
+   "quem_afeta": "Secretarias municipais de saúde e equipes de vigilância em saúde, inclusive as de Lajeado.",
    "vigencia": "Na publicação.",
    "esfera": "estadual",
-   "titulo": "PORTARIA SES Nº 960/2026",
+   "titulo": "PORTARIA SES Nº 967/2026",
    "orgao": "Gabinete",
    "tipo": "Portarias",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515027",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515294",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1515505",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "integridade",
+    "compras públicas"
+   ],
+   "o_que_muda": "A avaliação de Programas de Integridade de empresas que contratam com o Estado passará a seguir as regras da CGU a partir de 22/03/2027.",
+   "quem_afeta": "Empresas que querem certificado de integridade ou contratam com o governo estadual.",
+   "vigencia": "Na publicação; nova metodologia a partir de 22/03/2027.",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA CAGE Nº 3, DE 10 DE DEZEMBRO DE 2026.",
+   "orgao": "Contadoria e Auditoria-Geral do Estado",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515505",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1515280",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "pedágio",
+    "concessões"
+   ],
+   "o_que_muda": "A agência reguladora (AGERGS) negou o pedido da concessionária Caminhos da Serra Gaúcha por compensação financeira pelo suposto atraso no início da cobrança do pedágio. Não houve mudança na tarifa.",
+   "quem_afeta": "Usuários e a concessionária das rodovias da Serra Gaúcha.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO DECISÓRIA",
+   "orgao": "Conselho-Superior",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1515280",
    "fonte": "DOE-RS"
   }
  ],
  "demais": {
-  "federal": "Sem dados: a fonte do DOU falhou neste dia.",
-  "estadual": "Cerca de 460 atos só aparecem na lista do site. Entre os demais normativos, a Receita Estadual publicou outra instrução (095/26) que só atualiza uma tabela de certificados de registro cadastral. Houve também a Portaria SES 959 (corrige o CNES de um prestador do Saúde 60+ em Cruz Alta), portarias de designação de grupos de trabalho no IPE, a Portaria 057/SPDC (repasses da Defesa Civil a três municípios), decisões individuais da agência reguladora, termo de acordo de ICMS com uma empresa, notificações, súmulas de contratos e atos de pessoal.",
-  "municipal": "Sem publicações em Lajeado."
+  "federal": "Sem dados: a coleta do DOU falhou.",
+  "estadual": "Entre os 138 atos normativos do RS, há 3 decretos de homologação de situação de emergência (granizo, chuvas e vendaval em vários municípios), um decreto que prorroga prazos de convênios em Tupanciretã, um de desapropriação para a ERS-130, extinção de uma escola indígena em Engenho Velho, cerca de 30 resoluções da CIB/RS (saúde), delegações de competência e portarias de pessoal e individuais.",
+  "municipal": "Não houve publicação em Lajeado."
  },
  "fontes": {
   "federal": {
@@ -75,9 +166,9 @@
   },
   "estadual": {
    "ok": true,
-   "atos": 90,
-   "lista": 459,
-   "publicados": 577
+   "atos": 138,
+   "lista": 251,
+   "publicados": 423
   },
   "municipal": {
    "ok": true,
@@ -86,10 +177,10 @@
    "edicoes": []
   }
  },
- "coletado_em": "2026-12-10T12:05:45.207Z",
+ "coletado_em": "2026-12-11T12:50:59.183Z",
  "totais": {
   "federal": 0,
-  "estadual": 549,
+  "estadual": 389,
   "municipal": 0
  }
 }
