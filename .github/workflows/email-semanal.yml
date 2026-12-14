@@ -1,6 +1,6 @@
-# Sends the Saturday e-mail at 07:15 (Brasília): technical analysis of the week that closed on
-# Friday, on the weekly chart. Prices and technicals are refreshed first, keeping the research
-# of the last weekday report. "Run workflow" by hand sends immediately (useful to test).
+# Sends the Saturday e-mail at 07:15 (Brasília): every company with a fundamental buy or sell signal,
+# the technical signals of the week that closed on Friday (weekly chart) and where both agree.
+# Prices and technicals are refreshed first, keeping the research of the last weekday report. "Run workflow" by hand sends immediately (useful to test).
 name: E-mail semanal
 
 on:

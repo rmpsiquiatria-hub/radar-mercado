@@ -1,5 +1,5 @@
 // Last closes of the main indices and the dollar, from Yahoo (the same source as the technical
-// analysis), into relatorios/mercado.json. The daily e-mail shows them as a table and the Claude
+// analysis), into relatorios/mercado.json. The Claude
 // routine uses them for the market summary, so the numbers no longer depend on a web search.
 // Never fails the job: a symbol that does not answer is left out.
 import { writeFile } from "node:fs/promises";

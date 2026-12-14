@@ -1,7 +1,8 @@
 // Turns relatorios/ultimo.json into the daily e-mail and sends it through Gmail.
 //   node scripts/email.mjs --preview saida.html   → only writes the HTML (nothing is sent)
 //   node scripts/email.mjs                        → sends; needs GMAIL_USER, GMAIL_APP_PASSWORD, EMAIL_TO
-//   --semanal (with or without --preview)         → the Saturday e-mail: technical analysis of the week only
+//   --semanal (with or without --preview)         → the Saturday e-mail: every fundamental buy/sell signal, the
+//                                                   technical signals on the weekly chart and where both agree
 // Settings (timeframes, criteria) come from relatorios/config.json.
 // The buy/attention rules mirror signal() in index.html — keep both in step.
 
@@ -12,8 +13,6 @@ const rel = new URL("../relatorios/", import.meta.url);
 const rep = JSON.parse(await readFile(new URL("ultimo.json", rel), "utf8"));
 const cfg = JSON.parse(await readFile(new URL("config.json", rel), "utf8"));
 // One line on what each company does (relatorios/descricoes.json, kept by hand).
-// Last closes of the indices and the dollar (scripts/mercado.mjs, run by the 05:30 data job)
-const MERC = await readFile(new URL("mercado.json", rel), "utf8").then(JSON.parse).catch(() => null);
 const DESC = await readFile(new URL("descricoes.json", rel), "utf8").then(JSON.parse).catch(() => ({}));
 // The previous report (the latest file in historico/ dated before this one), to show only what changed.
 const prevRep = await (async () => {
@@ -236,18 +235,6 @@ function overviewTable() {
   </table></div>${hint(`★ sua lista · <b>Fundamentalista</b>: C·N·V = quantas casas recomendam compra, neutro e venda; Pot. = potencial até o preço-alvo médio; P/L e dividendos. <b>Técnica</b>: tendência no gráfico ${FRAME_LABEL[TF].toLowerCase()} (▲ alta, ▼ baixa, ■ neutro).`)}`;
 }
 
-function fechamentos() {
-  // only closes from the last 5 days, so a stale file never shows old numbers as today's
-  const l = (MERC?.itens || []).filter(i => (Date.now() - new Date(i.data + "T12:00:00Z")) / 864e5 < 5);
-  if (!l.length) return "";
-  const n = (x, d) => x.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
-  const td = (t, extra = "") => `<td style="padding:5px 6px;border-bottom:1px solid ${LINE};white-space:nowrap;${extra}">${t}</td>`;
-  return `<table cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;width:100%;margin:0 0 6px">
-    <tr><th style="text-align:left;padding:5px 6px;font-size:11px;color:${MUTED};border-bottom:2px solid ${LINE}">Fechamento</th><th style="text-align:left;padding:5px 6px;font-size:11px;color:${MUTED};border-bottom:2px solid ${LINE}">Dia</th><th style="text-align:right;padding:5px 6px;font-size:11px;color:${MUTED};border-bottom:2px solid ${LINE}">Valor</th><th style="text-align:right;padding:5px 6px;font-size:11px;color:${MUTED};border-bottom:2px solid ${LINE}">Variação</th></tr>
-    ${l.map(i => `<tr>${td(`${i.nome} <span style="color:${MUTED}">· ${i.regiao}</span>`)}${td(i.data.slice(8, 10) + "/" + i.data.slice(5, 7))}${td(i.unidade === "R$" ? "R$ " + n(i.fechamento, 2) : n(i.fechamento, 0) + " pts", "text-align:right")}${td((i.variacao > 0 ? "▲ +" : i.variacao < 0 ? "▼ " : "") + n(i.variacao, 2) + "%", `text-align:right;color:${i.variacao > 0 ? GREEN : i.variacao < 0 ? RED : MUTED}`)}</tr>`).join("")}
-  </table>${hint("Números baixados direto da fonte de cotações (Yahoo Finance), sem IA. Cada mercado aparece com o dia do seu último pregão encerrado.")}`;
-}
-
 const dayLong = dateBR(rep.data, { weekday: "long", day: "2-digit", month: "long" });
 const nMud = buysNew.length + warnsNew.length + sairam.length;
 const subject = `📅 Análise DIÁRIA · ${dateBR(rep.data, { day: "2-digit", month: "2-digit" })} · ${prevRep ? `${nMud} ${nMud === 1 ? "mudança" : "mudanças"} nos sinais` : `${buys.length} sinais de compra, ${warns.length} de atenção`} · ${convBuy.length + convSell.length} onde as análises concordam`;
@@ -259,7 +246,6 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
   <h1 style="font-size:22px;margin:4px 0 2px">Análise diária · ${esc(dayLong)}</h1>
   ${hint(`${emps.length} empresas · Ibovespa + sua lista · análise técnica no gráfico ${FRAME_LABEL[TF].toLowerCase()}`)}
   ${staleResearch ? `<p style="background:#fff3dc;color:${AMBER};padding:10px 12px;border-radius:8px;font-size:14px"><b>Atenção:</b> a pesquisa de notícias de hoje não rodou; recomendações e notícias são de ${dateBR(rep.pesquisa_data)}. Preços, indicadores e análise técnica estão atualizados.</p>` : ""}
-  ${fechamentos()}
 
   <div style="margin:26px 0 0;padding:10px 14px;border-radius:8px;background:#0f766e;color:#ffffff;font-weight:700;font-size:16px">📊 PARTE 1 · ANÁLISE FUNDAMENTALISTA</div>
 
@@ -290,7 +276,7 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
   ${overviewTable()}
 
   ${h2("ℹ️ Como ler este e-mail")}
-  <p style="background:#e0f2ef;border-left:4px solid #0f766e;border-radius:8px;padding:10px 12px;font-size:14px;margin:10px 0">Este é o e-mail <b>diário</b> (segunda a sexta): mostra como o mercado <b>fechou no último pregão</b>, com as recomendações das casas de análise (fundamentalista) e o <b>gráfico diário</b> (técnica, um candle por dia). Reage rápido e muda de um dia para o outro. Aos sábados chega o e-mail <b>semanal</b>, só com o gráfico semanal, que mostra o que a semana inteira deixou no preço.</p>
+  <p style="background:#e0f2ef;border-left:4px solid #0f766e;border-radius:8px;padding:10px 12px;font-size:14px;margin:10px 0">Este é o e-mail <b>diário</b> (segunda a sexta): mostra como o mercado <b>fechou no último pregão</b>, com as recomendações das casas de análise (fundamentalista) e o <b>gráfico diário</b> (técnica, um candle por dia). Reage rápido e muda de um dia para o outro. Aos sábados chega o e-mail <b>semanal</b>, com todos os sinais fundamentalistas de compra e de venda e a análise técnica no gráfico semanal, que mostra o que a semana inteira deixou no preço.</p>
   <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;border-spacing:0 8px;font-size:14px;margin-top:6px">
     <tr><td style="padding:0 4px"><b style="font-size:15px">Duas formas diferentes de analisar uma ação</b></td></tr>
     <tr><td style="background:#e0f2ef;border-left:4px solid #0f766e;border-radius:8px;padding:12px 14px">
@@ -312,7 +298,7 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
     <p style="margin:0 0 10px"><b>📊 Parte 1 · Análise fundamentalista</b><br>${"Baseada nas recomendações publicadas pelas casas de análise (resumidas por IA, com links no site) e nos indicadores das empresas (Fundamentus)."}</p>
     <p style="margin:0 0 10px"><b>🟢 Sinais de compra</b><br>${`A maioria das casas consultadas (mínimo ${C.min_casas}) recomenda compra <b>e</b> o papel passa nos critérios: P/L ≤ ${C.pl_max}, dividendos ≥ ${C.dy_min}%, ROE ≥ ${C.roe_min}%, dívida líq./patrimônio ≤ ${C.div_max}.`}</p>
     <p style="margin:0 0 10px"><b>🟠 Pontos de atenção</b><br>${"Recomendações de venda, rebaixamentos recentes ou notícias negativas com indicadores fracos."}</p>
-    <p style="margin:0 0 10px"><b>📈 Parte 2 · Análise técnica</b><br>${`Calculada por programa a partir dos preços, sem IA. Sinais considerados: cruzamento das médias curtas (MME 9 × MMS 21), golden/death cross (MMS 50 × MMS 200) e candles de reversão. Cada candle deste gráfico representa um dia de negociação. Aos sábados chega outro e-mail, com a análise técnica da semana no gráfico semanal.`}</p>
+    <p style="margin:0 0 10px"><b>📈 Parte 2 · Análise técnica</b><br>${`Calculada por programa a partir dos preços, sem IA. Sinais considerados: cruzamento das médias curtas (MME 9 × MMS 21), golden/death cross (MMS 50 × MMS 200) e candles de reversão. Cada candle deste gráfico representa um dia de negociação. Aos sábados chega outro e-mail, com a análise da semana no gráfico semanal.`}</p>
     <p style="margin:0 0 10px"><b>🎯 Parte 3 · Onde as duas análises concordam</b><br>${`Só os ativos em que a análise fundamentalista e a técnica (gráfico ${FRAME_LABEL[TF].toLowerCase()}) apontam para o <b>mesmo lado</b>. Entram <b>todos</b> os sinais fundamentalistas em vigor (${buys.length} de compra, ${warns.length} de atenção), mesmo os que não mudaram desde ontem. Do lado técnico, vale um alerta recente de compra ou de venda; sem alerta, vale a tendência. Cruza a fundamentalista (pesquisa das 6h de <b>${researchDay}</b>${closeDay ? `, preços de ${closeDay}` : ""}) com o gráfico ${FRAME_LABEL[TF].toLowerCase()} <b>${techDa}</b>.`}</p>
   </div>
 
@@ -321,32 +307,59 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
 </div></body></html>`;
 
 /* ---------- Saturday e-mail: the week on the weekly chart ---------- */
-const weekRows = lado => emps.filter(e => e.tecnica?.semanal?.vies === lado).sort((a, b) => Math.abs(b.tecnica.semanal.pontuacao) - Math.abs(a.tecnica.semanal.pontuacao));
-const weekList = lado => { const l = weekRows(lado); return l.length ? porMercado(l, e => e, l => `<p style="margin:0 0 8px;font-size:14px">${l.map(e => `${link(e)}${e.origem?.includes("lista pessoal") ? " ★" : ""}`).join(" · ")}</p>`) : hint("Nenhuma."); };
-const weekSubject = `🗓️ Análise SEMANAL · ${techPeriod} · gráfico semanal`;
+// Part 1 lists every company with a fundamental signal (not only what changed): buy signals are
+// "compra", points of attention are the sell side ("venda"), as in Part 3 of both e-mails.
+function weekSignalTable(list, kind) {
+  const [rotulo, cor] = kind === "compra" ? ["COMPRA", GREEN] : ["VENDA", RED];
+  return `<table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:14px">${list.map(([e, s]) => { const k = e.consenso || {}, alvo = k.preco_alvo_medio; return `
+    <tr><td style="padding:8px 0;border-bottom:1px solid ${LINE};vertical-align:top;width:70px">${link(e)}<br><span style="font-size:10px;font-weight:700;color:#ffffff;background:${cor};border-radius:4px;padding:1px 6px">${rotulo}</span></td>
+      <td style="padding:8px 0 8px 8px;border-bottom:1px solid ${LINE}"><b>${esc(e.nome)}</b> · ${money(price(e), cur(e))}${descLine(e)}
+        <div style="font-size:13px">Casas: ${k.compra || 0} compra · ${k.neutro || 0} neutro · ${k.venda || 0} venda${alvo ? ` · preço-alvo médio <b>${money(alvo, k.moeda || cur(e))}</b> (<span style="color:${upside(e) >= 0 ? GREEN : RED}">${pct(upside(e))}</span>)` : ""}</div>
+        <div style="color:${cor};font-size:13px;font-weight:700;margin-top:3px">${esc(s.why.join(" · "))}</div></td></tr>`; }).join("")}</table>`;
+}
+const weekSignalRows = (list, kind) => list.length ? porMercado(list, ([e]) => e, l => weekSignalTable(l, kind)) : hint("Nenhuma empresa hoje.");
+const tickers = list => list.map(([e]) => e.ticker).join(", ") || "nenhuma";
+const weekSubject = `🗓️ Análise SEMANAL · ${techPeriod} · ${buys.length} de compra, ${warns.length} de venda · ${convBuy.length + convSell.length} onde as análises concordam`;
+const weekBand = (cor, t) => `<div style="margin:30px 0 0;padding:10px 14px;border-radius:8px;background:${cor};color:#ffffff;font-weight:700;font-size:16px">${t}</div>`;
 const weekHtml = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(weekSubject)}</title></head>
 <body style="margin:0;background:#f4f6f8"><div style="max-width:680px;margin:0 auto;padding:20px 16px;font-family:Arial,Helvetica,sans-serif;color:#0f1b24;line-height:1.5;background:#ffffff">
   <div style="font-size:12px;color:${MUTED};text-transform:uppercase;letter-spacing:.06em;font-weight:700">Radar do Mercado · 🗓️ análise semanal</div>
   <h1 style="font-size:22px;margin:4px 0 2px">Análise semanal · ${techPeriod}</h1>
   ${hint(`${emps.length} empresas · Ibovespa + sua lista · gráfico semanal: cada candle é uma semana de negociação, de segunda a sexta`)}
+  ${staleResearch ? `<p style="background:#fff3dc;color:${AMBER};padding:10px 12px;border-radius:8px;font-size:14px"><b>Atenção:</b> recomendações e notícias são da pesquisa de ${dateBR(rep.pesquisa_data)}. Preços, indicadores e análise técnica estão atualizados.</p>` : ""}
   <p style="background:#ede9fe;border-left:4px solid #6d28d9;border-radius:8px;padding:12px 14px;font-size:14px;margin:14px 0">
-    Os e-mails de segunda a sexta olham o <b>gráfico diário</b>, que reage rápido e muda de um dia para o outro.
-    Este olha o <b>gráfico semanal</b>: o que a semana inteira deixou no preço. Sinais aqui demoram mais para aparecer, mas costumam ser mais firmes.
-    A tendência compara o preço com as médias de 50 e 200 semanas; cruzamentos contam se aconteceram nas últimas 3 semanas.
+    <b>Parte 1:</b> todas as empresas com indicação de compra ou de venda pela análise fundamentalista.
+    <b>Parte 2:</b> sinais do <b>gráfico semanal</b>, o que a semana inteira deixou no preço (demoram mais para aparecer, mas costumam ser mais firmes).
+    <b>Parte 3:</b> onde as duas análises concordam.
   </p>
-  ${h2("📈 Sinais técnicos da semana")}
-  ${hint("Calculada por programa a partir dos preços, sem IA. Sinais considerados: cruzamento das médias curtas (MME 9 × MMS 21), golden/death cross (MMS 50 × MMS 200) e candles de reversão.")}
+
+  ${weekBand("#0f766e", "📊 PARTE 1 · ANÁLISE FUNDAMENTALISTA")}
+  ${hint(`Pesquisa de ${researchDay}. <b>Compra</b>: a maioria das casas consultadas (mínimo ${C.min_casas}) recomenda compra e o papel passa nos critérios (P/L ≤ ${C.pl_max}, dividendos ≥ ${C.dy_min}%, ROE ≥ ${C.roe_min}%, dívida líq./patrimônio ≤ ${C.div_max}). <b>Venda</b>: os pontos de atenção do e-mail diário, ou seja, 40% ou mais das casas recomendando venda, rebaixamento recente ou notícias negativas com indicadores fracos; o motivo aparece em cada empresa.`)}
+  ${h2(`🟢 Indicação de compra (${buys.length})`)}
+  ${weekSignalRows(buys, "compra")}
+  ${h2(`🔴 Indicação de venda (${warns.length})`)}
+  ${weekSignalRows(warns, "atencao")}
+  ${botao(siteSinais, "📋 Ver os detalhes no site")}
+
+  ${weekBand("#6d28d9", `📈 PARTE 2 · ANÁLISE TÉCNICA · gráfico semanal · ${techPeriod}`)}
+  ${hint("Calculada por programa a partir dos preços, sem IA. Sinais considerados: cruzamento das médias curtas (MME 9 × MMS 21), golden/death cross (MMS 50 × MMS 200) e candles de reversão. A tendência compara o preço com as médias de 50 e 200 semanas; cruzamentos contam se aconteceram nas últimas 3 semanas.")}
   ${techSection("semanal")}
-  ${h2("🧭 Tendência de cada empresa no gráfico semanal")}
-  ${hint("Ordenadas da mais forte para a mais fraca, somando todos os sinais (tendência, cruzamentos, IFR e candles). ★ sua lista.")}
-  <div style="font-size:14px;font-weight:700;color:${GREEN};margin:10px 0 2px">▲ Viés de alta (${weekRows("alta").length})</div>${weekList("alta")}
-  <div style="font-size:14px;font-weight:700;color:${RED};margin:10px 0 2px">▼ Viés de baixa (${weekRows("baixa").length})</div>${weekList("baixa")}
-  ${hint(`As outras ${emps.length - weekRows("alta").length - weekRows("baixa").length} estão neutras.`)}
+
+  ${weekBand("#b45309", "🎯 PARTE 3 · ONDE AS DUAS ANÁLISES CONCORDAM")}
+  ${hint("Sinal fundamentalista (Parte 1) e gráfico semanal apontando para o mesmo lado. Do lado técnico, vale um alerta recente de compra ou de venda; sem alerta, vale a tendência.")}
+  ${h2(`▲ Sinais de compra (${convBuy.length})`)}
+  ${convRows(convBuy)}
+  ${h2(`▼ Sinais de venda (${convSell.length})`)}
+  ${convRows(convSell)}
+  ${hint("Concordância não é garantia: as duas análises podem errar juntas.")}
+
   <p style="margin:28px 0 8px"><a href="${esc(cfg.site)}" style="display:inline-block;background:#0f766e;color:#ffffff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700">Abrir o painel completo</a></p>
-  <p style="font-size:12px;color:#8c99a3;margin-top:24px">Cotações e candles: Yahoo Finance. Análise técnica calculada por programa, sem IA. Não é recomendação de investimento.</p>
+  <p style="font-size:12px;color:#8c99a3;margin-top:24px">Resumo automático do que fontes publicadas dizem, feito por IA (pode conter erros — confira os links no site). Indicadores: Fundamentus. Cotações e candles: Yahoo Finance. Análise técnica calculada por programa, sem IA. Não é recomendação de investimento.</p>
 </div></body></html>`;
 const weekText = [`Radar do Mercado — análise SEMANAL da ${techPeriod} (gráfico semanal)`, "",
-  `Viés de alta: ${weekRows("alta").map(e => e.ticker).join(", ") || "nenhuma"}`, `Viés de baixa: ${weekRows("baixa").map(e => e.ticker).join(", ") || "nenhuma"}`, "",
+  `Análise fundamentalista — indicação de compra (${buys.length}): ${tickers(buys)}`,
+  `Análise fundamentalista — indicação de venda (${warns.length}): ${tickers(warns)}`, "",
+  `As duas análises concordam — compra: ${tickers(convBuy)}; venda: ${tickers(convSell)}`, "",
   `Painel completo: ${cfg.site}`].join("\n");
 
 const text = [

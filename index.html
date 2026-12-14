@@ -4181,13 +4181,13 @@ function renderConfig() {
     <section class="card">
       <h3>Relatório diário</h3>
       <p class="hint">Gráfico usado nos sinais técnicos e na coluna "Técnico" da tabela.</p>
-      <p class="hint">📧 O e-mail das 7h15 (segunda a sexta) usa sempre o gráfico <b>diário</b>. No sábado chega um e-mail só com a análise técnica da semana anterior, no gráfico <b>semanal</b>.</p>
+      <p class="hint">📧 O e-mail das 7h15 (segunda a sexta) usa sempre o gráfico <b>diário</b>. No sábado chega o e-mail <b>semanal</b>, com as indicações de compra e venda da análise fundamentalista, os sinais técnicos no gráfico semanal e onde os dois concordam.</p>
       <div class="row2"><span class="seg">${FRAMES.map(([k, l]) => `<button data-tf="${k}" aria-pressed="${frame() === k}">${l}</button>`).join("")}</span></div>
     </section>`,
     leis: `
     <section class="card">
       <h3>Radar de leis</h3>
-      <p class="hint">Escolha o que entra no <b>e-mail diário do Radar de leis</b>. O site (Educação → Direito) continua mostrando tudo, com os mesmos filtros.</p>
+      <p class="hint">O <b>e-mail diário do Radar de leis está desligado</b>: nada é enviado. O site (Educação → Direito) continua mostrando tudo, e o que você marcar aqui fica guardado caso o e-mail volte.</p>
       <h4 class="cfg-sub">⭐ Destaques analisados pela IA</h4>
       <div class="checks">${Object.entries(LEIS_AREAS).map(([k, l]) => `<label><input type="checkbox" data-leis-d="${k}" ${lp.destaques.includes(k) ? "checked" : ""}> ${l}</label>`).join("")}</div>
       <p class="hint"><b>Fazenda</b>: impostos, taxas, orçamento e finanças públicas. <b>Saúde</b>: SUS, medicamentos, vigilância sanitária e profissões da saúde. <b>Outros</b>: o resto (trânsito, educação, meio ambiente, trabalho…).</p>

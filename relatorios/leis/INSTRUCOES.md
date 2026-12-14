@@ -103,7 +103,7 @@ git commit -m "Radar de leis <data>"
 git pull --rebase && git push
 ```
 
-O push dispara o envio do e-mail.
+O site e o jornal leem a análise publicada. (O e-mail do Radar de leis está desligado.)
 
 ## Passo 6: dias recuperados
 
