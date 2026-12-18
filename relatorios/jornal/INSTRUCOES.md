@@ -33,6 +33,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | Seção (`secao`) | O que publicar | Imagem |
 |---|---|---|
 | `longevidade` (Saúde) | A busca diária de longevidade no PubMed (abaixo), transformada em texto para leigos: **no mínimo 2 estudos por dia** e até 6, os mais úteis para o público; deixe de fora os fora do assunto (materiais, baterias, tratamento de câncer sem relação com envelhecimento etc.). Se a busca do dia trouxer menos de 2 estudos úteis, complete com os dos últimos 7 dias que ainda não saíram. | `ia` + `grafico` (+ `autor` se houver foto livre) |
+| `longevidade` (Saúde) | **Estudo do dia sobre Jejum** (jejum intermitente, jejum prolongado, restrição do horário de comer, perda de peso com jejum): **1 estudo por dia, se houver**, publicado ontem em diante, em linguagem simples (o que fizeram, em quem, o que acharam e o que muda na prática). Veja "Busca diária sobre Jejum (PubMed)" abaixo. Sem estudo útil de ontem, **não publique** (não procure dias anteriores nem complete com estudos antigos). Não conta para o mínimo de 2 estudos da busca de longevidade. | `ia` + `grafico` (+ `autor` se houver foto livre) |
 | `longevidade` (Saúde) | Notícia de **governo ligada à saúde** (SUS, Anvisa, vacinas, remédios, planos de saúde, Ministério da Saúde) publicada ontem ou hoje: até 3. | `ia` |
 | `pets` | **Obrigatório: no mínimo 1 matéria todo dia** (a conferência recusa edição sem Pets). Meta-análises novas sobre animais de estimação (qualquer um) no PubMed, uma matéria por estudo, até 3. Sem meta-análise nova, siga a ordem de reserva de "Pets: busca" (abaixo) até achar um estudo que ainda não saiu. | `ia` + `grafico` (+ `autor`) |
 | `economia` | **Todos os dias**, 1 matéria sobre um **estudo de economia** (veja "Estudos de economia e finanças"). | `ia` (+ `grafico`) |
@@ -222,6 +223,18 @@ Pets: busca. Mesmo serviço, com o animal **no título** (no resumo, "PET" de to
 ```
 
 Ordem de reserva, parando no primeiro degrau que tiver um estudo que ainda não saiu (`node scripts/jornal-anteriores.mjs`) e com resumo: (1) `AND "Meta-Analysis"[pt]`, últimos 7 dias, depois 30 dias; (2) `AND systematic[sb]`, 30 dias; (3) `AND "Randomized Controlled Trial"[pt]`, 60 dias; (4) `AND ("Clinical Trial"[pt] OR "Observational Study"[pt] OR "Comparative Study"[pt] OR "Review"[pt])`, 30 dias. Confira no resumo que o estudo é mesmo sobre animais. **Se o subagente de Pets terminar sem matéria ou falhar, refaça o grupo Pets antes de publicar.** Se mesmo assim faltar, o site do Kotidi escreve uma matéria de reserva às 6h10, mas isso é o último recurso.
+
+### Busca diária sobre Jejum (PubMed)
+
+Mesmo tema do grupo "Jejum" cadastrado em Educação (palavras-chave "Jejum" e "Perda de peso"). Use a API do PubMed (E-utilities) com a data de entrada de ontem (`reldate=1`), no mesmo formato da busca de longevidade. **Só daqui para a frente: não procure dias anteriores.**
+
+TERMO:
+
+```
+(("Fasting"[mh] OR "intermittent fasting"[tiab] OR "time-restricted eating"[tiab] OR "time-restricted feeding"[tiab] OR "alternate-day fasting"[tiab] OR "prolonged fasting"[tiab] OR "fasting"[ti]) AND ("Weight Loss"[mh] OR "weight loss"[tiab] OR "obesity"[tiab] OR "body weight"[tiab]) AND ("Randomized Controlled Trial"[pt] OR "Meta-Analysis"[pt] OR "Systematic Review"[pt]) AND humans[mh])
+```
+
+Escolha **no máximo 1** estudo, o mais útil para o público, que ainda não saiu (`node scripts/jornal-anteriores.mjs`) e que tenha resumo. Siga as regras de "Matérias sobre estudos científicos (Saúde e Pets)" (campo `grafico`, `autor` quando der) e use `"secao": "longevidade"`, `ia` e a fonte `https://pubmed.ncbi.nlm.nih.gov/<id>/`. Título que deixe claro que é sobre jejum.
 
 ## Passo 4: o arquivo da edição
 
