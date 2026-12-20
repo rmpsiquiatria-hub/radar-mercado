@@ -1,0 +1,1889 @@
+{
+ "data": "2026-12-20",
+ "gerado_em": "2026-12-20T06:42:24.675Z",
+ "materias": [
+  {
+   "id": "econ-1",
+   "secao": "economia",
+   "titulo": "Centros de dados usam menos de um quarto da energia que reservam na rede, mostra estudo com dados da Inglaterra",
+   "texto": "Os centros de dados, grandes salas de computadores que sustentam a internet e a inteligência artificial, pressionam as redes de energia: todo mundo quer se conectar, e a fila cresce. Um estudo de C. Fusar Bassini, da University College London, sugere que o problema pode ser menor.\n\nEle analisou o consumo hora a hora, de 2023 a 2025, de 76 centros de dados da Inglaterra ligados à rede de distribuição. Cada um contrata uma capacidade máxima de conexão, mas usa bem menos: no pico, chega a 41% do contratado e, em média, fica abaixo de um quarto.\n\nO consumo é estável, segue o horário comercial e sobe nos dias quentes, o que combina com o gasto para refrigerar as máquinas. Os picos são raros, cerca de 2% das horas, e se concentram em poucos locais. Um modelo proposto pelo autor reduziu em 28% o erro da previsão do consumo do dia seguinte.\n\nO que isso muda? Quem planeja a rede pode aproveitar a capacidade parada e aceitar contratos *non-firm*, em que o centro de dados aceita ter o uso limitado nos raros momentos de aperto, em vez de reservar uma folga enorme. Isso pode destravar a fila sem obras novas. É um documento de trabalho, sem revisão de outros pesquisadores, com dados ingleses: pode não valer igual no Brasil.",
+   "fixada": false,
+   "estudo": {
+    "onde": "arXiv (documento de trabalho)",
+    "publicado_em": "2026-12-17",
+    "revisado": false
+   },
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de um corredor de um centro de dados com fileiras de servidores iluminados por luz azulada fria, e um técnico brasileiro de colete e capacete conferindo um painel de energia com uma prancheta, ar-condicionado industrial ao fundo, luz realista de fotojornalismo."
+   },
+   "fontes": [
+    {
+     "nome": "arXiv: Data centres on the distribution grid underuse their connection capacity",
+     "url": "https://arxiv.org/abs/2612.28439",
+     "data": "2026-12-17"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Quanto da capacidade contratada os centros de dados usam",
+    "itens": [
+     {
+      "rotulo": "Capacidade contratada",
+      "valor": 100,
+      "texto": "100%"
+     },
+     {
+      "rotulo": "Uso no pico",
+      "valor": 41,
+      "texto": "41%"
+     },
+     {
+      "rotulo": "Uso médio (menos de um quarto)",
+      "valor": 25,
+      "texto": "menos de 25%"
+     }
+    ],
+    "nota": "Fonte: Fusar Bassini (UCL), 76 centros de dados na Inglaterra, 2023-2025."
+   }
+  },
+  {
+   "id": "imposto-1",
+   "secao": "economia",
+   "tema": "impostos",
+   "titulo": "Reforma tributária: governo propõe ao STF adiar em 60 dias a cobrança de CBS e IBS, de 1º de janeiro para 1º de março de 2027",
+   "texto": "O governo propôs ao Supremo Tribunal Federal (STF) adiar em 60 dias o início da cobrança da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços), os novos tributos da reforma tributária. Se o STF aprovar o acordo, a cobrança passa de 1º de janeiro para 1º de março de 2027. Até lá, vale a data antiga.\n\nA proposta partiu do Ministério da Fazenda, com a Advocacia-Geral da União e o Comitê Gestor do IBS, que representa os estados. O pedido veio das confederações nacionais da agricultura, do comércio, dos transportes e dos serviços, que queriam seis meses. Na sexta-feira (18), o plenário virtual do STF tinha decidido, por 7 votos a 3, manter o início em janeiro, seguindo o relator, ministro Dias Toffoli.\n\nNa prática, os dois novos tributos são cobrados das empresas sobre a venda de produtos e serviços. Pelo acordo, janeiro e fevereiro seguem como período de testes. PIS, Cofins, IPI e IOF sobre seguros continuam valendo até 28 de fevereiro de 2027. O Comitê Gestor diz que o acordo não suspende a arrecadação. A transição completa vai até 2033.\n\nAs confederações chamaram o gesto de responsável. Enquanto o STF não decidir, o comitê orienta as empresas a seguirem se preparando para 1º de janeiro.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de uma contadora brasileira e um empresário em um pequeno escritório, olhando juntos a tela de um computador com planilhas e notas fiscais impressas sobre a mesa, luz natural da janela, expressão concentrada."
+   },
+   "fontes": [
+    {
+     "nome": "Agência Brasil: Governo aceita aumentar período de testes da reforma tributária",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "Agência Brasil: Setor produtivo elogia adiamento da reforma tributária pelo governo",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "invest-1",
+   "secao": "investimentos",
+   "titulo": "Perguntas de analistas em teleconferências revelam em que cada um é especialista, e isso melhora as previsões, mostra estudo",
+   "texto": "Quando uma empresa divulga o resultado do trimestre, os analistas, profissionais que fazem previsões e recomendações sobre ações, perguntam à diretoria nas teleconferências de resultados, as *conference calls*. Um estudo na revista Review of Financial Studies mostra que essas perguntas revelam em que cada analista é especialista.\n\nOs pesquisadores Ling Cen, Yanru Han e Jarrad Harford criaram um método para identificar a especialidade de cada analista por tema, a partir das perguntas que ele fez em chamadas anteriores. Quando uma informação nova combina com essa especialidade, o analista erra menos nas previsões, suas recomendações têm mais influência e a carreira tende a ser melhor.\n\nO estudo também olhou o mercado como um todo. Quando há mais diversidade de especialidades entre os analistas, os preços das ações refletem melhor os lucros futuros. Mas há um custo: essa diversidade desestimula investidores profissionais, como gestoras de fundos, a produzir informação própria, e atrapalha os gestores das empresas a aprender com os preços da bolsa.\n\nPara quem investe, nem toda previsão tem o mesmo peso: a experiência no assunto conta. O resumo não informa amostra, período nem países. Este texto não é recomendação de investimento, e resultado passado não garante o futuro.",
+   "fixada": false,
+   "estudo": {
+    "onde": "Review of Financial Studies (artigo revisado)",
+    "publicado_em": "2026-12-16",
+    "revisado": true
+   },
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de uma analista financeira brasileira em uma mesa de corretora, de fone de ouvido, anotando em um caderno enquanto acompanha uma teleconferência no notebook, com um colega ao fundo, luz de escritório natural."
+   },
+   "fontes": [
+    {
+     "nome": "Review of Financial Studies: What Do Questions Reveal?",
+     "url": "https://doi.org/10.1093/rfs/hhag105",
+     "data": "2026-12-16"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "O que o estudo encontrou",
+    "itens": [
+     {
+      "rotulo": "Perguntas em teleconferências passadas",
+      "texto": "mostram o tema de cada analista"
+     },
+     {
+      "rotulo": "Assunto novo combina com a especialidade"
+     },
+     {
+      "rotulo": "Previsões mais precisas",
+      "texto": "recomendações mais influentes e carreira melhor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "surfe-1",
+   "secao": "esportes",
+   "esporte": "surfe",
+   "titulo": "Medina é tetracampeão mundial de surfe ao vencer Ewing nas quartas em Pipeline; Fioravanti leva o Pipe Masters",
+   "texto": "Gabriel Medina é tetracampeão mundial de surfe. Neste sábado (19), em Pipeline, no Havaí, ele venceu o australiano Ethan Ewing por 12,50 a 10,27 nas quartas de final da etapa que fecha o circuito da WSL (World Surf League, a liga mundial de surfe). Com o resultado, nenhum rival conseguia mais alcançar a liderança do ranking, e o título de 2026 ficou garantido.\n\nMedina caiu na semifinal para o italiano Leonardo Fioravanti, por 14,84 a 10,87. Fioravanti derrotou o americano Griffin Colapinto na final e conquistou o Pipe Masters pela primeira vez, na terceira final que disputava. O brasileiro terminou o ano com 61.335 pontos, contra 57.515 do italiano, segundo colocado.\n\nMedina ficou parado em 2025, por causa de uma cirurgia no ombro esquerdo. Voltou com três vice-campeonatos (Margaret River, Fiji e Portugal) e venceu em Cloud 9, nas Filipinas, quando assumiu a liderança. Depois do título, disse: \"Nós conseguimos, eu não acredito\", e contou que chorou a semana toda.\n\nCom os títulos de 2014, 2018, 2021 e 2026, ele iguala o australiano Mark Richards como segundo maior campeão da história, atrás do americano Kelly Slater, que tem 11. No feminino, a australiana Molly Picklum venceu o Pipe Masters, conquistou o segundo título mundial seguido e virou a primeira mulher campeã mundial em Pipeline.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/GabrielMedina-001.jpg",
+    "legenda": "Gabriel Medina em foto de arquivo, de 2015",
+    "credito": "Leo za1 / Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "World Surf League (Pipe Masters)",
+     "url": "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters/main",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/surfe/gabriel-medina-tetracampeao-mundial-surfe-2026/",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "World Surf League (ranking)",
+     "url": "https://www.worldsurfleague.com/athletes/tour/mct?year=2026",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Ranking da WSL (masculino) após a etapa de Pipeline",
+    "colunas": [
+     "Pos.",
+     "Surfista",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Gabriel Medina",
+      "Brasil",
+      "61.335"
+     ],
+     [
+      "2",
+      "Leonardo Fioravanti",
+      "Itália",
+      "57.515"
+     ],
+     [
+      "3",
+      "Griffin Colapinto",
+      "Estados Unidos",
+      "56.895"
+     ],
+     [
+      "4",
+      "Yago Dora",
+      "Brasil",
+      "56.610"
+     ],
+     [
+      "5",
+      "Italo Ferreira",
+      "Brasil",
+      "53.130"
+     ],
+     [
+      "6",
+      "Miguel Pupo",
+      "Brasil",
+      "49.885"
+     ],
+     [
+      "7",
+      "Ethan Ewing",
+      "Austrália",
+      "47.840"
+     ],
+     [
+      "8",
+      "Kanoa Igarashi",
+      "Japão",
+      "41.635"
+     ],
+     [
+      "9",
+      "Jack Robinson",
+      "Austrália",
+      "39.580"
+     ],
+     [
+      "10",
+      "George Pittar",
+      "Austrália",
+      "34.690"
+     ]
+    ],
+    "nota": "Fonte: World Surf League (worldsurfleague.com), ranking após a etapa 12, de 19 de dezembro de 2026."
+   }
+  },
+  {
+   "id": "atletismo-1",
+   "secao": "esportes",
+   "esporte": "atletismo",
+   "titulo": "Myers e Nuguse, os dois primeiros do ranking mundial dos 1.500 m, vão se enfrentar em Melbourne em fevereiro",
+   "texto": "A World Athletics, a federação mundial de atletismo, anunciou uma prova que promete: o australiano Cameron Myers e o americano Yared Nuguse vão se encontrar na John Landy 1500m, em 27 de fevereiro de 2027, no Lakeside Stadium, em Melbourne, na Austrália. A corrida faz parte do Maurie Plant Meet, a primeira etapa de nível ouro do calendário de 2027 do Continental Tour, o circuito de torneios que a federação organiza ao redor do mundo.\n\nOs dois são, hoje, os primeiros colocados do ranking mundial da distância. Myers lidera a lista. Nesta temporada, venceu o título da Diamond League, a série de elite do atletismo, e ficou com a prata no Ultimate Championship da World Athletics. Em casa, ele também venceu a prova de Melbourne pelo segundo ano seguido em 2026 e fez o recorde do evento: 3min30s42.\n\nNuguse é medalhista de bronze olímpico e tem a melhor marca de 3min27s80, a 11ª da história dos 1.500 m, uma posição à frente dos 3min28s00 de Myers.\n\nOs dois já falaram do duelo. \"Correr contra o Cam na casa dele é, sem dúvida, um desafio empolgante tão cedo no ano\", disse Nuguse. Myers afirmou que a boa corrida do ano passado o deixou motivado para voltar e fazer melhor.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de fotojornalista de dois corredores de meio-fundo lado a lado na reta final de uma prova de 1.500 metros numa pista de atletismo azul, ao entardecer, com arquibancada quase vazia ao fundo, uniformes lisos sem logotipo e sem texto visível, luz dourada e baixa, foco nos rostos concentrados e nas passadas"
+   },
+   "fontes": [
+    {
+     "nome": "World Athletics",
+     "url": "https://www.worldathletics.org/en/competitions/world-athletics-continental-tour/news/myers-and-nuguse-to-race-in-melbourne",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "esporte-judo-1",
+   "secao": "esportes",
+   "esporte": "lutas",
+   "titulo": "Nauana Silva é ouro no World Masters de judô e quebra jejum de quatro anos do Brasil",
+   "texto": "A judoca Nauana Silva conquistou neste sábado (19) a medalha de ouro na categoria até 70 kg do World Masters de judô, disputado em Dushanbe, no Tajiquistão. Foi o primeiro título do Brasil nesta edição e acabou com um jejum de quatro anos sem ouro brasileiro no torneio, que reúne os melhores atletas do ranking.\n\nEstreante no World Masters, Nauana derrotou a russa Madina Taimazova na final. A adversária foi punida logo no início, e a brasileira tomou o controle da luta, anulando as tentativas de ataque, principalmente no solo. Antes, Taimazova tinha eliminado a atual campeã mundial da categoria. No caminho para a decisão, Nauana venceu atletas da Polônia, da Suécia, de Portugal e da Alemanha, entre elas a alemã Miriam Butkereit, vice-campeã olímpica na categoria.\n\nA brasileira, que antes lutava até 63 kg, subiu de categoria. Ela é a primeira brasileira a ganhar o ouro no torneio desde Daniel Cargnin, campeão em 2022. Antes dele, o Brasil tinha vencido com Mayra Aguiar (2012 e 2013), Rafael Silva (2012) e Maria Portela (2017).\n\nO resto da equipe teve dia mais difícil. David Lima (até 81 kg) chegou à luta pelo bronze, mas perdeu para o belga Matthias Casse. Daniel Cargnin e Rafaela Silva caíram na repescagem, e três brasileiros perderam logo na estreia.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de fotojornalista de uma luta de judô num tatame, duas judocas de quimono branco e azul sem logotipos disputando uma pegada no solo, árbitro ao lado, ginásio com iluminação branca e arquibancada desfocada ao fundo, sem texto visível e sem rostos reconhecíveis"
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/nauana-silva-ouro-world-masters-judo-2026/",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "esporte-volei-1",
+   "secao": "esportes",
+   "esporte": "volei",
+   "titulo": "Perugia e Aluron Warta decidem neste domingo o Mundial de Clubes de vôlei masculino",
+   "texto": "Os italianos do Perugia e os poloneses do Aluron Warta decidem neste domingo (20), às 14h (horário de Brasília), o título do Mundial de Clubes de vôlei masculino. O Perugia é o atual campeão e chega como favorito: não perdeu nenhum set antes da final.\n\nNas semifinais, no sábado, o Aluron Warta bateu o Al Ahly, do Egito, por 3 sets a 0, com parciais de 25/12, 25/14 e 25/13. Depois, o Perugia venceu o Foolad Sirjan, do Irã, também por 3 a 0, com 25/19, 25/19 e 25/18. O Al Ahly e o Foolad Sirjan disputam o bronze às 10h30 do mesmo domingo.\n\nNenhum clube brasileiro está na disputa por medalhas. O Vôlei Renata Campinas, já eliminado, perdeu para o Aluron Warta num jogo de cinco sets na fase de grupos, em que o quarto set terminou em 36/34, placar de partida bem equilibrada. O Sada Cruzeiro, que também ficou pelo caminho, foi derrotado pelo Perugia por 3 sets a 0 na estreia da fase de grupos.\n\nOs dois finalistas, portanto, já passaram por clubes brasileiros no torneio: o Aluron Warta levou a melhor sobre o Campinas, e o Perugia, sobre o Sada Cruzeiro.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de fotojornalista de uma partida de vôlei masculino em ginásio coberto, jogadores de uniformes lisos e sem logotipo saltando junto à rede para bloquear uma cortada, bola no ar, arquibancada cheia desfocada ao fundo, luz forte de ginásio, sem texto visível e sem rostos reconhecíveis"
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/volei/algoz-de-campinas-encara-time-italiano-na-final-do-mundial-de-volei-masculino/",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "esporte-tenis-1",
+   "secao": "esportes",
+   "esporte": "tenis",
+   "titulo": "Berrettini desiste do Aberto da Austrália por lesão no cotovelo direito",
+   "texto": "O italiano Matteo Berrettini, de 30 anos, não vai jogar o Aberto da Austrália de 2027. Ele desistiu por causa de uma lesão no cotovelo direito, problema que o acompanha desde o fim da temporada passada. O torneio, primeiro *Grand Slam* (os quatro maiores campeonatos do tênis) do ano, será disputado de 17 a 31 de janeiro, em Melbourne.\n\nBerrettini é o 42º colocado do ranking da ATP (Associação dos Tenistas Profissionais). A mesma lesão já o tinha tirado das oitavas de final do Masters 1000 de Paris, em novembro. Em Melbourne, ele chegou às semifinais em 2022, quando perdeu para o espanhol Rafael Nadal, e na última edição caiu na segunda rodada, diante do dinamarquês Holger Rune. A informação, da agência AFP, não traz declaração do tenista nem da equipe dele e não diz quem ocupa a vaga.\n\nO ranking da ATP segue com o alemão Alexander Zverev na liderança, com 10.350 pontos, seguido pelo italiano Jannik Sinner e pelo espanhol Carlos Alcaraz. A lista abaixo mostra os dez primeiros na atualização de 14 de dezembro.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Matteo_Berrettini_at_2025_Miami_Open_01_%28cropped%29.jpg",
+    "legenda": "Matteo Berrettini no Miami Open de 2025 (foto de arquivo)",
+    "credito": "Vbrunophotog / Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva (AFP)",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/tenis/matteo-berrettini-esta-fora-do-aberto-da-australia-por-lesao/",
+     "data": "2026-12-18"
+    },
+    {
+     "nome": "ATP Tour (ranking)",
+     "url": "https://www.atptour.com/en/rankings/singles",
+     "data": "2026-12-14"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Ranking da ATP (masculino) em 14 de dezembro de 2026",
+    "colunas": [
+     "Pos.",
+     "Tenista",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Alexander Zverev",
+      "Alemanha",
+      "10.350"
+     ],
+     [
+      "2",
+      "Jannik Sinner",
+      "Itália",
+      "7.950"
+     ],
+     [
+      "3",
+      "Carlos Alcaraz",
+      "Espanha",
+      "7.600"
+     ],
+     [
+      "4",
+      "Ben Shelton",
+      "Estados Unidos",
+      "5.570"
+     ],
+     [
+      "5",
+      "Daniil Medvedev",
+      "Rússia",
+      "4.220"
+     ],
+     [
+      "6",
+      "Arthur Fils",
+      "França",
+      "3.825"
+     ],
+     [
+      "7",
+      "Flavio Cobolli",
+      "Itália",
+      "3.680"
+     ],
+     [
+      "8",
+      "Frances Tiafoe",
+      "Estados Unidos",
+      "3.590"
+     ],
+     [
+      "9",
+      "Taylor Fritz",
+      "Estados Unidos",
+      "3.300"
+     ],
+     [
+      "10",
+      "Rafael Jódar",
+      "Espanha",
+      "3.234"
+     ]
+    ],
+    "nota": "Fonte: ATP Tour (atptour.com), ranking de simples de 14 de dezembro de 2026, o mais recente da página. Países de acordo com o cadastro dos atletas."
+   }
+  },
+  {
+   "id": "esporte-automobilismo-1",
+   "secao": "esportes",
+   "esporte": "automobilismo",
+   "titulo": "Ferrari quer \"liderança, não grandes nomes\" para substituir Vasseur, diz o presidente-executivo Vigna",
+   "texto": "O presidente-executivo da Ferrari, Benedetto Vigna, disse que a equipe de Fórmula 1 precisa de \"liderança, e não de grandes nomes\" para ocupar o lugar de Frédéric Vasseur, que deixou o comando por motivos pessoais. A fala foi num almoço de Natal em Maranello, dois dias depois do anúncio da saída, segundo a agência Reuters. Vigna descreveu liderança como \"vontade de melhorar e humildade confiante\" e afirmou que o país de nascimento do candidato não importa.\n\nA imprensa cita como possíveis sucessores o britânico Christian Horner, ex-chefe da Red Bull, Massimo Rivola, hoje na equipe de MotoGP da Aprilia, e Antonello Coletta, responsável pelo programa de *endurance* (provas de longa duração) da Ferrari. Vigna não confirmou nenhum deles. Segundo a Reuters, a saída de Vasseur não afeta o desenvolvimento do SF-27, o carro de 2027, que será apresentado em 17 de fevereiro.\n\nO dirigente contou que já conversou com Lewis Hamilton e Charles Leclerc, que se desentenderam várias vezes na pista neste ano, e que vai falar com os funcionários. Para ele, os 1.600 empregados da equipe pesam mais que os dois pilotos.\n\nHamilton e Leclerc terminaram 2026 em 5º e 6º no campeonato; a tabela abaixo traz a classificação final dos pilotos.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de fotojornalista do interior de uma garagem de equipe de Fórmula 1 vazia, com um carro de corrida vermelho sem patrocinadores nem logotipos sob luz branca de estúdio, mecânicos de costas arrumando ferramentas numa bancada, sem texto visível e sem rostos reconhecíveis"
+   },
+   "fontes": [
+    {
+     "nome": "Gulf Today (Reuters)",
+     "url": "https://www.gulftoday.ae/sport/2026/12/17/ferrari-f1-team-needs-leadership-not-big-names-says-ceo-vigna",
+     "data": "2026-12-17"
+    },
+    {
+     "nome": "Fórmula 1 (classificação)",
+     "url": "https://www.formula1.com/en/results/2026/drivers",
+     "data": "2026-12-20"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Classificação da Fórmula 1 após o GP de Abu Dhabi (fim de 2026)",
+    "colunas": [
+     "Pos.",
+     "Piloto",
+     "Equipe",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Kimi Antonelli",
+      "Mercedes",
+      "Itália",
+      "442"
+     ],
+     [
+      "2",
+      "Max Verstappen",
+      "Red Bull",
+      "Países Baixos",
+      "341"
+     ],
+     [
+      "3",
+      "George Russell",
+      "Mercedes",
+      "Reino Unido",
+      "294"
+     ],
+     [
+      "4",
+      "Lando Norris",
+      "McLaren",
+      "Reino Unido",
+      "284"
+     ],
+     [
+      "5",
+      "Lewis Hamilton",
+      "Ferrari",
+      "Reino Unido",
+      "283"
+     ],
+     [
+      "6",
+      "Charles Leclerc",
+      "Ferrari",
+      "Mônaco",
+      "262"
+     ],
+     [
+      "7",
+      "Oscar Piastri",
+      "McLaren",
+      "Austrália",
+      "200"
+     ],
+     [
+      "8",
+      "Isack Hadjar",
+      "Red Bull",
+      "França",
+      "130"
+     ],
+     [
+      "9",
+      "Liam Lawson",
+      "Racing Bulls",
+      "Nova Zelândia",
+      "91"
+     ],
+     [
+      "10",
+      "Pierre Gasly",
+      "Alpine",
+      "França",
+      "54"
+     ]
+    ],
+    "nota": "Fonte: Fórmula 1 (formula1.com), classificação de pilotos de 2026 consultada em 20 de dezembro de 2026."
+   }
+  },
+  {
+   "id": "filme-prime-1",
+   "secao": "filmes",
+   "titulo": "O Homem do Norte: um príncipe viking jura vingar o pai, no Prime Video",
+   "texto": "Quer um filme de ação com cara de lenda antiga? *O Homem do Norte*, de 2022, está no catálogo do Prime Video. É um épico histórico de ação, dirigido por Robert Eggers, com Alexander Skarsgård, Nicole Kidman, Claes Bang e Anya Taylor-Joy.\n\nA história se passa no ano 914, na era viking. O príncipe Amleth vê o tio matar o pai, o rei Horvendill, e sequestrar a mãe. Ainda menino, ele jura vingança. Vinte anos depois, já um guerreiro, uma vidente o lembra da promessa, e ele parte numa longa jornada para resgatar a mãe e acertar as contas com o tio.\n\nO enredo é baseado na lenda de Amleth, que também inspirou a peça *Hamlet*, de Shakespeare. Por isso, quem conhece o clássico vai reconhecer o fio da história, mas aqui ele vem coberto de lama, sangue e mitologia nórdica.\n\nVale a pena por três motivos: a ambientação, que tenta mostrar o mundo viking com cara de coisa real e rústica; as cenas de combate, intensas e bem filmadas; e o elenco forte. São 2 horas e 17 minutos de duração.\n\nAtenção: a classificação indicativa é de 18 anos, por causa da violência. Não é programa para ver com crianças.",
+   "filme": {
+    "titulo_original": "The Northman",
+    "titulo": "O Homem do Norte",
+    "ano": 2022,
+    "tipo": "filme",
+    "servico": "Prime Video"
+   }
+  },
+  {
+   "id": "filme-prime-2",
+   "secao": "filmes",
+   "titulo": "Donas de Casa Desesperadas: segredos e humor negro num subúrbio americano, no Prime Video",
+   "texto": "Se você gosta de série com mistério, fofoca e humor ácido, *Donas de Casa Desesperadas* está no Prime Video. Criada por Marc Cherry, estreou em 2004 e foi ao ar até 2012, com 9 temporadas e 185 episódios. O gênero é comédia e drama.\n\nA trama acontece em Wisteria, um subúrbio americano de casas bonitas e gramados perfeitos. A vida de um grupo de vizinhas muda por completo quando uma delas, Mary Alice Young, morre por suicídio. É ela mesma quem narra a série, acompanhando as amigas, as famílias e os vizinhos que ficaram para trás.\n\nO elenco tem Teri Hatcher, Felicity Huffman, Marcia Cross, Eva Longoria e Brenda Strong. Cada episódio mistura drama, comédia e um quê de suspense para mostrar que as aparências enganam: atrás de cada porta bem pintada há um segredo.\n\nPor que vale a pena: dá para maratonar sem pressa, porque os episódios fecham pequenas histórias e deixam sempre um gancho para o próximo. É uma boa pedida para o fim de ano, quando sobra tempo e vontade de rir e se espantar ao mesmo tempo.\n\nObservação: a série trata de temas sensíveis, como a morte da narradora logo na abertura.",
+   "filme": {
+    "titulo_original": "Desperate Housewives",
+    "titulo": "Donas de Casa Desesperadas",
+    "ano": 2004,
+    "tipo": "serie",
+    "servico": "Prime Video"
+   }
+  },
+  {
+   "id": "filme-netflix-1",
+   "secao": "filmes",
+   "titulo": "De Olhos Bem Fechados: o último filme de Kubrick põe um casamento à prova, na Netflix",
+   "texto": "Está procurando um filme para discutir depois da sessão? *De Olhos Bem Fechados* (*Eyes Wide Shut*), de 1999, está na Netflix. É um drama de suspense com toques eróticos e o último filme do diretor Stanley Kubrick. A duração é de 2 horas e 39 minutos.\n\nTom Cruise e Nicole Kidman vivem Bill e Alice Harford, um casal de Nova York que parece ter um casamento ideal. Ele é médico; ela, curadora de arte. Depois de uma festa, Alice conta que, no passado, sentiu atração por outro homem e que chegaria a deixar Bill e a filha por ele.\n\nAbalado, Bill vaga pelas ruas da cidade, assombrado pela imagem da esposa com outro homem, e acaba numa reunião secreta numa mansão isolada. Dali em diante, a noite vira uma espiral de curiosidade e medo. O elenco ainda traz Sydney Pollack.\n\nPor que vale a pena: é um clássico para quem gosta de cinema de autor, com clima tenso, ritmo lento e muitas leituras possíveis sobre confiança, desejo e ciúme. Não é filme de ação nem de respostas fáceis.\n\nAtenção: a classificação indicativa é de 18 anos por causa das cenas adultas.",
+   "filme": {
+    "titulo_original": "Eyes Wide Shut",
+    "titulo": "De Olhos Bem Fechados",
+    "ano": 1999,
+    "tipo": "filme",
+    "servico": "Netflix"
+   }
+  },
+  {
+   "id": "filme-netflix-2",
+   "secao": "filmes",
+   "titulo": "Power: o dono de boate que comanda o tráfico e tenta largar a vida dupla, na Netflix",
+   "texto": "Para quem gosta de série de crime com muita tensão, *Power* está na Netflix. Criada por Courtney A. Kemp, estreou em 2014 e foi ao ar até 2020, em 6 temporadas. O gênero é crime e drama, e o elenco é liderado por Omari Hardwick, com Joseph Sikora, Lela Loren e Naturi Naughton.\n\nJames \"Ghost\" St. Patrick é o dono de uma boate de sucesso em Nova York. Por trás da fachada de empresário, ele leva uma vida dupla e comanda uma das redes de tráfico de drogas mais lucrativas da cidade. Quando tenta deixar o tráfico, o casamento, o trabalho e a família passam a correr risco.\n\nA graça da série está nesse dilema: como largar um negócio perigoso sem perder tudo o que se construiu? A cada episódio, as escolhas de Ghost deixam o cerco mais apertado, e os personagens ao redor também são postos à prova.\n\nPor que vale a pena: o ritmo é rápido, os personagens são bem desenvolvidos e a série rendeu outras produções na mesma história. Serve para maratonar no fim de semana.\n\nAtenção: há cenas de violência e uso de drogas, então a série é indicada para o público adulto.",
+   "filme": {
+    "titulo_original": "Power",
+    "titulo": "Power",
+    "ano": 2014,
+    "tipo": "serie",
+    "servico": "Netflix"
+   }
+  },
+  {
+   "id": "filme-disney-1",
+   "secao": "filmes",
+   "titulo": "O Senhor dos Anéis: A Sociedade do Anel: a aventura que abriu a trilogia, no Disney+",
+   "texto": "Quer uma aventura épica para ver com a família? *O Senhor dos Anéis: A Sociedade do Anel* (*The Lord of the Rings: The Fellowship of the Ring*) está no Disney+. O filme é de 2001, dirigido por Peter Jackson, e mistura aventura e fantasia em 2 horas e 58 minutos.\n\nNa Terra-Média, um hobbit recebe do tio o Um Anel, um artefato mágico e maligno que precisa ser destruído antes de cair nas mãos do mal. Frodo, vivido por Elijah Wood, parte numa jornada difícil, enfrentando perigos, medos e criaturas estranhas. No caminho, ele é acompanhado por outros hobbits, um elfo, um anão, dois humanos e um mago: nove companheiros que formam a Sociedade do Anel. Ian McKellen vive o mago Gandalf, e Sean Astin é Sam, o amigo fiel de Frodo.\n\nO filme é o primeiro da trilogia baseada nos livros de J. R. R. Tolkien. Dá para ver sem conhecer a obra, porque ele apresenta o mundo e os personagens com calma.\n\nPor que vale a pena: as paisagens, a trilha sonora e a amizade entre os personagens fazem dele um clássico da fantasia, que continua envolvente mais de vinte anos depois.\n\nClassificação indicativa: 14 anos.",
+   "filme": {
+    "titulo_original": "The Lord of the Rings: The Fellowship of the Ring",
+    "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+    "ano": 2001,
+    "tipo": "filme",
+    "servico": "Disney+"
+   }
+  },
+  {
+   "id": "filme-disney-2",
+   "secao": "filmes",
+   "titulo": "Nunca Chove em Filadélfia: quatro amigos, um bar e muita confusão, no Disney+",
+   "texto": "Se você procura comédia para rir sem compromisso, *Nunca Chove em Filadélfia* (*It's Always Sunny in Philadelphia*) está no Disney+. A série estreou em 2005 e é uma comédia de humor ácido, com episódios curtos e fáceis de ver em sequência.\n\nA história gira em torno de um grupo de amigos que administra um bar na Filadélfia, nos Estados Unidos. Charlie, Mac e Dennis se conhecem desde a infância e são os donos originais do Paddy's Pub. Dee, irmã gêmea de Dennis, trabalha como garçonete. O elenco reúne Charlie Day, Glenn Howerton, Rob McElhenney, Kaitlin Olson e Danny DeVito, que vive Frank, o pai de Dennis e Dee.\n\nSer dono do próprio negócio dá ao grupo liberdade para seguir suas vontades, por mais estranhas e complicadas que sejam. Os esquemas deles costumam acabar mal, e eles nunca parecem aprender com os erros.\n\nPor que vale a pena: é uma comédia que não tem medo de ser ousada, e o elenco funciona muito bem junto. Quem gosta de séries sobre grupos de amigos desajustados vai se divertir.\n\nAtenção: o humor é politicamente incorreto e voltado ao público adulto.",
+   "filme": {
+    "titulo_original": "It's Always Sunny in Philadelphia",
+    "titulo": "Nunca Chove em Filadélfia",
+    "ano": 2005,
+    "tipo": "serie",
+    "servico": "Disney+"
+   }
+  },
+  {
+   "id": "filme-globoplay-1",
+   "secao": "filmes",
+   "titulo": "Drácula: Uma História de Amor Eterno: um vampiro espera 400 anos pela amada, no Globoplay",
+   "texto": "Que tal um vampiro romântico para o fim de semana? *Drácula: Uma História de Amor Eterno* (*Dracula: A Love Tale*), de 2025, está no Globoplay. O filme é dirigido e escrito por Luc Besson e mistura drama, fantasia e terror, em 2 horas e 9 minutos.\n\nDepois que a esposa, Elisabeta, morre no século 15, um príncipe desiludido se afasta de Deus e se torna vampiro. Séculos depois, no fim do século 19, na Paris da Belle Époque, ele, agora conhecido como Drácula, conhece uma mulher que lembra muito a esposa perdida. Acreditando que ela possa ser Elisabeta reencarnada, ele a persegue, e isso selará o próprio destino.\n\nO elenco tem Caleb Landry Jones como Drácula, Christoph Waltz como um padre, Zoë Bleu como Elisabeta e Mina e Matilda De Angelis.\n\nPor que vale a pena: em vez de focar só no susto, o filme conta uma história de amor e paciência, a de um homem que espera cerca de 400 anos pela possível volta da amada. Quem gosta de visual caprichoso e de releituras de clássicos deve gostar.\n\nClassificação indicativa: 16 anos.",
+   "filme": {
+    "titulo_original": "Dracula: A Love Tale",
+    "titulo": "Drácula: Uma História de Amor Eterno",
+    "ano": 2025,
+    "tipo": "filme",
+    "servico": "Globoplay"
+   }
+  },
+  {
+   "id": "filme-globoplay-2",
+   "secao": "filmes",
+   "titulo": "The Chosen: a vida de Jesus contada pelo olhar de quem o seguiu, no Globoplay",
+   "texto": "Procurando uma série de época com tom inspirador? *The Chosen* (*Os Escolhidos*) está no Globoplay. Criada por Dallas Jenkins, estreou em 2017 e é um drama histórico. São 6 temporadas e 32 episódios, segundo o AdoroCinema.\n\nA série retrata momentos centrais de uma narrativa religiosa, numa nova adaptação dos acontecimentos bíblicos na Galileia do século 1. Ela acompanha Jesus de Nazaré, filho de uma família humilde de carpinteiros, que ajuda as pessoas ao redor sem distinguir crenças, origens ou aparência. Ao lado de 12 homens escolhidos como discípulos, ele espalha palavras e atos de bondade por onde passa.\n\nJonathan Roumie interpreta Jesus. O elenco inclui ainda Shahar Isaac como Simão, Paras Patel como Mateus e Elizabeth Tabish como Maria Madalena.\n\nPor que vale a pena: a série dá atenção ao dia a dia e às dúvidas dos discípulos, e não só a Jesus, o que torna a história mais próxima de quem assiste. Serve tanto para quem tem fé quanto para quem tem curiosidade sobre o contexto histórico.\n\nDica: como é uma série com várias temporadas, comece pela primeira para acompanhar os personagens desde a origem.",
+   "filme": {
+    "titulo_original": "The Chosen",
+    "titulo": "The Chosen: Os Escolhidos",
+    "ano": 2017,
+    "tipo": "serie",
+    "servico": "Globoplay"
+   }
+  },
+  {
+   "id": "gov-1",
+   "secao": "presidente",
+   "titulo": "Lula faz live com Janones neste domingo, em meio à expectativa de novos ministros para 2027",
+   "texto": "Lula faz neste domingo (20), às 11h, uma *live* com o deputado federal André Janones (Rede-MG), transmitida pelo canal do presidente no YouTube. O anúncio saiu no sábado (19), em meio à expectativa de que Lula revele mais nomes do ministério do governo que começa em 2027.\n\nAté agora, poucos nomes foram confirmados. Um deles é Márcio Elias Rosa, que vai comandar o Ministério da Defesa. A Metrópoles conta quatro nomes confirmados até aqui. Na quarta-feira (16), ao voltar da cúpula do G20 (grupo das maiores economias do mundo), em Miami, Lula disse que terminaria de montar o governo quando chegasse, segundo a CNN Brasil. A emissora informou que ele ainda conversava com aliados e partidos do chamado centrão para fechar a lista.\n\nQuem acompanha a *live* também deve saber das atrações da festa da posse. Na transmissão anterior, a primeira-dama, Janja, citou nomes como Zeca Pagodinho, Maria Rita, Xamã, Fafá de Belém e Chico César. Segundo a Metrópoles, os artistas não vão cobrar cachê. A programação completa deve ser divulgada neste domingo. O festival está marcado para 5 de janeiro.\n\nNa prática, o que Lula disser na transmissão pode mostrar quem vai comandar cada ministério e como ficará a base de apoio no Congresso.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Esplanada_dos_Minist%C3%A9rios_%2852232232753%29.jpg/1920px-Esplanada_dos_Minist%C3%A9rios_%2852232232753%29.jpg",
+    "legenda": "Prédios dos ministérios na Esplanada dos Ministérios, em Brasília (foto de arquivo, 2022)",
+    "credito": "Agência Senado / Wikimedia Commons (CC BY 2.0)"
+   },
+   "fontes": [
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4375426/lula-participa-de-live-amanha-em-meio-a-expectativa-sobre-anuncios-de-ministerios",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/sob-expectativa-de-anuncios-lula-fara-live-com-janones-neste-domingo-20",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-retorna-ao-brasil-e-prepara-anuncio-de-nova-esplanada/",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "gov-china",
+   "secao": "presidente",
+   "titulo": "Brasil e China: primeiro navio do mundo com velas e metanol para transportar minério brasileiro é entregue na China",
+   "texto": "A China entregou, em 15 de dezembro, em Qingdao, o *Shandong Zhihai*, um navio feito para levar minério de ferro entre o Brasil e a China, ligado à Vale. É o primeiro do mundo desse porte com velas e combustível metanol, segundo a World Ports Organization, citada pelo Brasil de Fato.\n\nO navio tem 325 mil toneladas de porte bruto, o que mostra o tamanho da carga que pode levar. Ele usa cinco velas rotativas, que aproveitam o vento para ajudar a empurrar o casco. Os motores são de combustível duplo: podem queimar metanol ou combustível convencional.\n\nOs números de economia vêm do operador e do estaleiro, e são estimativas, não resultados medidos. O operador fala em economia de energia de até 27% e em corte de mais de 10 mil toneladas de carbono por ano. O estaleiro calcula economia teórica acima de 12% na rota prevista, com até cinco toneladas de combustível poupadas por dia.\n\nO minério de ferro é um dos principais produtos que o Brasil vende à China, e o transporte marítimo pesa nas emissões desse comércio. Por isso, um navio que gasta menos combustível chama atenção das duas pontas da rota.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Vale_Brasil_01.JPG/1920px-Vale_Brasil_01.JPG",
+    "legenda": "O Vale Brasil, graneleiro gigante de minério de ferro da Vale (foto de 2011); o navio da notícia é outro",
+    "credito": "Superfast1111 / Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/19/china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-brasileiro/",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "gov-eua",
+   "secao": "presidente",
+   "titulo": "Brasil e EUA: painel da OMC vai julgar duas tarifas americanas, de 25% e de 12,5%, e Washington diz que a disputa não resolve o impasse",
+   "texto": "A OMC (Organização Mundial do Comércio) formou, na quinta-feira (17), um painel para examinar duas tarifas dos Estados Unidos (EUA) sobre produtos brasileiros. Uma é de 25%. A outra, de 12,5%, está ligada a uma investigação americana sobre trabalho forçado.\n\nAs duas se apoiam na Seção 301 da lei de comércio dos EUA, usada para justificar tarifas unilaterais. A de 25% entrou em vigor em 22 de julho de 2026, depois de uma investigação aberta em 2025 sobre comércio digital, pagamentos eletrônicos, propriedade intelectual e desmatamento. A lista final poupa itens como café, carne bovina, laranja, suco de laranja e peças de aeronaves.\n\nO painel só saiu depois de um segundo pedido. Em novembro, os EUA vetaram o primeiro. O governo brasileiro chama a medida americana de arbitrária e injustificada, e diz que ela não respeita as regras do comércio internacional. O governo dos EUA lamentou o novo pedido e afirma que a disputa na OMC não vai resolver o impasse comercial.\n\nNa prática, o painel vai analisar o mérito das duas tarifas, mas não há prazo divulgado para a decisão. Até lá, as tarifas continuam valendo para os exportadores brasileiros.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ariana_Park_and_William_Rappard_Center.JPG/1920px-Ariana_Park_and_William_Rappard_Center.JPG",
+    "legenda": "Centro William Rappard, em Genebra, sede da Organização Mundial do Comércio (foto de 2012)",
+    "credito": "Mourad Ben Abdallah / Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/20/omc-forma-painel-examinar-tarifa-eua-brasil",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "moda-1",
+   "secao": "moda",
+   "publico": "feminino",
+   "titulo": "Moda feminina: vestido camisola midi off-white, sandália de tira fina e óculos de sol grandes para o calor de dezembro",
+   "texto": "Quando o calor de dezembro chega com festa, eu aposto no vestido camisola midi off-white: alças finas, caimento solto e um tecido que roça a pele sem pesar. É romântico, é leve e desenha o corpo só no movimento.\n\nO vestido camisola é aquele modelo inspirado nas peças de dormir, com alças fininhas e corte fluido. Pelas tendências de verão 2027, ele aparece em versões mini, midi e longa, com branco e off-white entre os tons favoritos. Prefira algodão leve ou um tecido fluido, que respira e não gruda.\n\nNos pés, uma sandália de tira fina deixa a perna longa e o look elegante sem esforço. Para a noite, vale um salto baixo e fino.\n\nOs óculos de sol grandes, redondos ou quadrados, com ar retrô, resolvem o dia e dão personalidade. À noite, troque por um par de argolas pequenas e uma bolsa de mão compacta.\n\nGosto de manter o resto simples: quando o vestido é o protagonista, o brilho fica por conta da pele e do sorriso. Se a noite esfriar, uma camisa branca aberta sobre os ombros resolve.\n\nMeu conselho: escolha o vestido que deixa você se mover com vontade. Sedução começa no conforto.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de estúdio, fundo liso em tom areia suave e luz de estúdio: uma mulher de pé, corpo inteiro dos pés à cabeça, vestindo vestido camisola midi off-white de algodão leve com alças finas, sandália de tira fina bege, óculos de sol grandes redondos de acetato e argolas pequenas douradas, segurando uma bolsa de mão compacta; pose relaxada, de frente, peso em uma perna, sem espelho e sem texto."
+   },
+   "pecas": [
+    {
+     "nome": "Vestido camisola midi off-white",
+     "busca": "vestido camisola midi off white feminino"
+    },
+    {
+     "nome": "Sandália de tira fina",
+     "busca": "sandália tira fina feminina"
+    },
+    {
+     "nome": "Óculos de sol grandes",
+     "busca": "óculos de sol feminino grande retrô"
+    },
+    {
+     "nome": "Argolas pequenas douradas",
+     "busca": "argola pequena dourada"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Steal the Look",
+     "url": "https://stealthelook.com.br/viemos-do-futuro-para-te-contar-quais-sao-as-tendencias-do-verao-2027/",
+     "data": "2026-07-20"
+    }
+   ]
+  },
+  {
+   "id": "moda-2",
+   "secao": "moda",
+   "publico": "masculino",
+   "titulo": "Moda masculina: camiseta cinza-clara encorpada, chino azul-marinho e tênis branco para o calor de dezembro",
+   "texto": "Calor não é desculpa para roupa mal-ajambrada. Minha fórmula para o dia a dia: camiseta lisa cinza-clara, chino azul-marinho leve e tênis branco limpo.\n\nComece pela camiseta. Escolha algodão encorpado, com gramatura boa. Peça muito fina marca o corpo e perde a forma na lavagem. O ombro deve ficar alinhado com a costura, e a barra, perto do quadril.\n\nO chino é uma calça de sarja leve, de corte reto. Prefira cintura no lugar certo e barra limpa, sem sobrar tecido. O azul-marinho funciona melhor no calor que o preto e combina com cinza-claro, branco e bege.\n\nTênis branco só vale se estiver limpo. Sujo, ele derruba o look inteiro. Couro liso é a escolha que dura mais e se limpa com um pano úmido. Meia curta e discreta, ou sem meia, se o calçado deixar.\n\nPara fechar, um cinto marrom e um relógio simples.\n\nSe o dia pedir algo mais arrumado, troque a camiseta por uma camisa de linho e o tênis por um mocassim. O chino fica. Roupa boa é a que resolve duas ocasiões com uma troca só.\n\nEvite peça larga demais: ela abafa e parece desleixo. Conforto com estrutura é o que vale.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de estúdio, fundo liso cinza-claro e luz de estúdio: um homem de pé, corpo inteiro dos pés à cabeça, firme, pés afastados na largura dos ombros, expressão tranquila e confiante, vestindo camiseta lisa cinza-clara de algodão encorpado, calça chino azul-marinho de corte reto com barra limpa, cinto de couro marrom, relógio simples de pulseira de couro e tênis de couro branco liso."
+   },
+   "pecas": [
+    {
+     "nome": "Camiseta de algodão cinza-clara",
+     "busca": "camiseta algodão lisa masculina cinza"
+    },
+    {
+     "nome": "Calça chino azul-marinho",
+     "busca": "calça chino masculina azul marinho"
+    },
+    {
+     "nome": "Tênis branco de couro",
+     "busca": "tênis branco couro masculino"
+    },
+    {
+     "nome": "Cinto de couro marrom",
+     "busca": "cinto couro marrom masculino"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Homem 360",
+     "url": "https://homem360.com/como-se-vestir-bem-no-calor/",
+     "data": "2026-01-23"
+    }
+   ]
+  },
+  {
+   "id": "guerras-lista",
+   "secao": "guerras",
+   "fixada": true,
+   "titulo": "Guerras em andamento no mundo",
+   "texto": "Esta é a lista de guerras e conflitos armados em andamento, atualizada em 20 de dezembro de 2026. O que mudou: o secretário de Estado dos EUA, Marco Rubio, disse que os Estados Unidos não estão mais perto de acabar a guerra contra o Irã; ataques russos mataram uma pessoa em Zaporíjia, na Ucrânia; e milhares de israelenses protestaram em Tel Aviv contra o governo do premiê Gadi Eisenkot. Cada quadro mostra a situação do conflito, os lados e os mortos, quando há estimativa de fonte reconhecida. As contagens de 2026 foram atualizadas pela lista da Wikipédia (List of ongoing armed conflicts), e nenhuma guerra aparece como encerrada.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2801%29.jpg/1600px-Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2801%29.jpg",
+    "legenda": "Centro comercial atingido por um ataque russo em Zaporíjia, na Ucrânia, em 21 de setembro de 2026 (foto de arquivo, não é de hoje).",
+    "credito": "Serviço Estatal de Emergência da Ucrânia / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+     "data": "2026-12-19"
+    },
+    {
+     "nome": "Wikipédia: List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "data": "2026-12-20"
+    }
+   ],
+   "guerras": [
+    {
+     "nome": "Guerra dos EUA e de Israel contra o Irã",
+     "regiao": "Oriente Médio",
+     "inicio": "28 de fevereiro de 2026",
+     "paises": [
+      "USA",
+      "ISR",
+      "IRN",
+      "KWT",
+      "IRQ",
+      "YEM",
+      "ARE"
+     ],
+     "lat": 27,
+     "lon": 55,
+     "situacao": "Sem trégua, no décimo mês. Em 20 de dezembro, o secretário de Estado dos EUA, Marco Rubio, disse que Washington não está mais perto de acabar a guerra. O Irã diz que quatro petroleiros bateram em minas no Estreito de Ormuz.",
+     "lados": [
+      {
+       "nome": "EUA, Israel e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Irã e aliados",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Sem estimativa confiável por lado nas páginas abertas. A lista da Wikipédia aponta 12.169 mortes em 2026 nos conflitos entre Israel, árabes e Irã, sem separar os lados. Os ataques a navios são atribuídos ao Irã pela Reuters; o Irã não respondeu ao pedido de comentário.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+     }
+    },
+    {
+     "nome": "Guerra de Gaza",
+     "regiao": "Oriente Médio",
+     "inicio": "7 de outubro de 2023",
+     "paises": [
+      "ISR",
+      "PSE"
+     ],
+     "lat": 31.4,
+     "lon": 34.4,
+     "situacao": "Cessar-fogo de outubro de 2025 só no papel: ataques israelenses seguem. Em 19 de dezembro, um ataque aéreo no campo de Maghazi matou uma mãe e a filha. Em 20 de dezembro, milhares protestaram em Tel Aviv contra o governo do premiê Eisenkot.",
+     "lados": [
+      {
+       "nome": "Gaza (palestinos)",
+       "mortos": "74.893, segundo o Ministério da Saúde palestino"
+      },
+      {
+       "nome": "Israel",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "O número palestino é do Ministério da Saúde palestino desde outubro de 2023 (74.893 em 13 de dezembro; em 19 de dezembro a Al Jazeera fala em quase 75 mil, e em quase 1.800 mortos desde o cessar-fogo). Do lado israelense, o ataque de 7 de outubro de 2023 matou 1.139 pessoas, mas não há total de mortos de Israel na guerra em página aberta hoje.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+     }
+    },
+    {
+     "nome": "Guerra Israel–Hezbollah no Líbano",
+     "regiao": "Oriente Médio",
+     "inicio": "2 de março de 2026",
+     "paises": [
+      "LBN",
+      "ISR"
+     ],
+     "lat": 33.3,
+     "lon": 35.5,
+     "situacao": "Cessar-fogo frágil, com ocupação israelense de parte do sul. Em 18 de dezembro, o Conselho de Segurança da ONU aprovou a retirada gradual da missão Unifil em 2027; o Hezbollah criticou a decisão.",
+     "lados": [
+      {
+       "nome": "Líbano e Hezbollah",
+       "mortos": "4.362 no total, segundo a Wikipédia"
+      },
+      {
+       "nome": "Israel",
+       "mortos": "41 soldados, segundo a Wikipédia"
+      }
+     ],
+     "nota_mortos": "A Wikipédia (infobox, sem data) soma 4.362 mortos no Líbano, civis e combatentes, e 41 soldados israelenses mortos. A página avisa que os dados podem estar desatualizados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+     }
+    },
+    {
+     "nome": "Guerra civil no Iêmen",
+     "regiao": "Oriente Médio",
+     "inicio": "setembro de 2014",
+     "paises": [
+      "YEM",
+      "SAU"
+     ],
+     "lat": 15.5,
+     "lon": 47.5,
+     "situacao": "Combates em várias frentes e ataques ao mar e à Arábia Saudita. O petroleiro Lilac afundou perto de Djibuti em 16 de dezembro: 19 resgatados e 7 desaparecidos, segundo Djibuti; os houthis são suspeitos. Eles atacaram duas vezes a guarda costeira em Aden.",
+     "lados": [
+      {
+       "nome": "Governo reconhecido e coalizão liderada pela Arábia Saudita",
+       "mortos": null
+      },
+      {
+       "nome": "Houthis",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 13.876 mortes em 2026, sem separar os lados. O ataque à guarda costeira de Aden, no sábado (12), matou cinco pessoas, segundo a Al Jazeera. Nenhum grupo assumiu o ataque ao petroleiro.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard"
+     }
+    },
+    {
+     "nome": "Guerra na Ucrânia",
+     "regiao": "Europa",
+     "inicio": "24 de fevereiro de 2022",
+     "paises": [
+      "UKR",
+      "RUS"
+     ],
+     "lat": 48.5,
+     "lon": 35,
+     "situacao": "Ataques seguem. Em 19 de dezembro, ataques russos mataram uma pessoa em Zaporíjia, e a Rússia diz ter derrubado 180 drones ucranianos. Três tréguas de 48 horas estão marcadas entre 24 de dezembro e 8 de janeiro.",
+     "lados": [
+      {
+       "nome": "Rússia",
+       "mortos": null
+      },
+      {
+       "nome": "Ucrânia",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Sem estimativa confiável por lado nas páginas abertas. A lista da Wikipédia aponta 56.251 mortes em 2026, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+     }
+    },
+    {
+     "nome": "Guerra civil no Sudão",
+     "regiao": "África",
+     "inicio": "15 de abril de 2023",
+     "paises": [
+      "SDN",
+      "TCD",
+      "SSD"
+     ],
+     "lat": 15.5,
+     "lon": 30,
+     "situacao": "Sem cessar-fogo. Em 18 de dezembro, a ONU disse que mais de 90 mil refugiados sudaneses entraram no Chade neste ano. Em 15 de dezembro, o Exército atacou o quartel-general das RSF em Nyala, em Darfur.",
+     "lados": [
+      {
+       "nome": "Exército sudanês (SAF)",
+       "mortos": null
+      },
+      {
+       "nome": "Forças de Apoio Rápido (RSF)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A Al Jazeera diz que mais de 200 mil pessoas morreram desde abril de 2023 e 13 milhões foram forçadas a deixar suas casas. A lista da Wikipédia aponta 14.518 mortes em 2026, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un"
+     }
+    },
+    {
+     "nome": "Leste da República Democrática do Congo (M23)",
+     "regiao": "África",
+     "inicio": "27 de março de 2022",
+     "paises": [
+      "COD",
+      "RWA"
+     ],
+     "lat": -1.7,
+     "lon": 29.2,
+     "situacao": "Em 9 de dezembro, o diretor da OMS (Organização Mundial da Saúde) pediu ao Conselho de Segurança da ONU uma trégua humanitária de seis meses para conter o ebola, com mais de 12.700 casos e 6.300 mortes desde maio.",
+     "lados": [
+      {
+       "nome": "Governo do Congo",
+       "mortos": null
+      },
+      {
+       "nome": "Rebeldes (M23/AFC e FRN, de Kabila)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 4.510 mortes em 2026 nos conflitos congoleses, sem separar os lados. Os 6.209 mortos são do ebola, não da guerra. Os rebeldes negam parte das acusações do Exército.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+     }
+    },
+    {
+     "nome": "Guerra civil na Somália",
+     "regiao": "África",
+     "inicio": "31 de janeiro de 2009",
+     "paises": [
+      "SOM"
+     ],
+     "lat": 5,
+     "lon": 46,
+     "situacao": "Em Baidoa, forças de um ex-líder do estado Sudoeste tomaram a cidade nesta semana, com pelo menos 40 mortos. Em 12 de dezembro, uma aeronave militar caiu e matou 13.",
+     "lados": [
+      {
+       "nome": "Governo e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Al-Shabaab",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 7.616 mortes em 2026, sem separar os lados. Fontes militares e médicas falam em até 100 mortos em Baidoa desde domingo; os balanços variam.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+     }
+    },
+    {
+     "nome": "Guerra no Tigré e na Etiópia",
+     "regiao": "África",
+     "inicio": "23 de setembro de 2026",
+     "paises": [
+      "ETH",
+      "ERI"
+     ],
+     "lat": 13.5,
+     "lon": 39.5,
+     "situacao": "Forças federais e aliadas entraram em Mekelle, capital do Tigré, em 4 de outubro; rebeldes prometem seguir lutando. Em 14 de novembro, a Etiópia culpou Egito e Eritreia por ataques no Tigré.",
+     "lados": [
+      {
+       "nome": "Governo da Etiópia",
+       "mortos": null
+      },
+      {
+       "nome": "Rebeldes tigrinos, com apoio da Eritreia segundo a Etiópia",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Não há estimativa confiável de mortos por lado nas páginas abertas. A lista da Wikipédia aponta 7.183 mortes em 2026 nos conflitos etíopes. A OMS (Organização Mundial da Saúde) alertou, em 2 de novembro, que a violência no norte empurra o sistema de saúde ao colapso.",
+     "fonte": {
+      "nome": "Al Jazeera: Etiópia",
+      "url": "https://www.aljazeera.com/where/ethiopia/"
+     }
+    },
+    {
+     "nome": "Insurgência islamista no Sahel (Mali, Burkina Faso, Níger)",
+     "regiao": "África",
+     "inicio": "16 de janeiro de 2012",
+     "paises": [
+      "MLI",
+      "BFA",
+      "NER"
+     ],
+     "lat": 15,
+     "lon": -1,
+     "situacao": "Governos e aliados enfrentam grupos islamistas. Em 16 de dezembro, o Exército do Mali disse ter resgatado 18 chineses sequestrados em áreas de mineração no sul do país.",
+     "lados": [
+      {
+       "nome": "Governos e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos islamistas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 23.528 mortes em 2026 nos conflitos islamistas do Magreb e do Sahel, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines"
+     }
+    },
+    {
+     "nome": "Guerra civil em Mianmar",
+     "regiao": "Ásia",
+     "inicio": "1º de fevereiro de 2021",
+     "paises": [
+      "MMR"
+     ],
+     "lat": 21,
+     "lon": 96,
+     "situacao": "Junta militar contra forças de resistência e grupos étnicos. Ataques aéreos de 26 a 28 de novembro mataram mais de 70 pessoas, entre elas crianças, em Shan, Rakhine e Magway.",
+     "lados": [
+      {
+       "nome": "Junta militar",
+       "mortos": null
+      },
+      {
+       "nome": "Forças de resistência e grupos étnicos",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 10.451 mortes em 2026, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
+     }
+    },
+    {
+     "nome": "Guerra entre Afeganistão e Paquistão",
+     "regiao": "Ásia",
+     "inicio": "21 de fevereiro de 2026",
+     "paises": [
+      "AFG",
+      "PAK"
+     ],
+     "lat": 33,
+     "lon": 69.5,
+     "situacao": "Tensão aberta desde fevereiro, sem cessar-fogo duradouro. Na madrugada de 8 de dezembro, caças paquistaneses atingiram um prédio da inteligência afegã em Nimroz: três soldados mortos e quatro feridos, segundo um oficial afegão.",
+     "lados": [
+      {
+       "nome": "Paquistão",
+       "mortos": null
+      },
+      {
+       "nome": "Afeganistão (Talibã)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Os números de militares divergem: cada governo dá o seu. A ONU (Unama) contou 358 civis afegãos mortos; a Wikipédia cita 730 civis paquistaneses mortos até 22 de outubro de 2026. A lista da Wikipédia aponta 6.418 mortes em 2026 nos conflitos afegãos.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+     }
+    },
+    {
+     "nome": "Guerra do tráfico no México",
+     "regiao": "América do Norte",
+     "inicio": "11 de dezembro de 2006",
+     "paises": [
+      "MEX"
+     ],
+     "lat": 23.6,
+     "lon": -102.5,
+     "situacao": "Governo contra cartéis. Em 2 de dezembro, duas explosões de carro-bomba atingiram Zacatecas, em meio à disputa entre os cartéis Jalisco Nova Geração e Sinaloa; houve um ferido leve.",
+     "lados": [
+      {
+       "nome": "Governo mexicano",
+       "mortos": null
+      },
+      {
+       "nome": "Cartéis",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 7.116 mortes em 2026 e estima de 358 mil a 417 mil desde 2006, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war"
+     }
+    },
+    {
+     "nome": "Insurgência separatista no Baluchistão (Paquistão)",
+     "regiao": "Ásia",
+     "inicio": "1948",
+     "paises": [
+      "PAK"
+     ],
+     "lat": 28.5,
+     "lon": 65,
+     "situacao": "Em 16 de dezembro, separatistas atacaram a Estrada Costeira perto de Pasni: dez civis e um soldado mortos, segundo o Exército, que diz ter matado seis atacantes. A Frente de Libertação do Baluchistão assumiu um ataque a sede da Marinha. O Paquistão culpa a Índia, que nega.",
+     "lados": [
+      {
+       "nome": "Governo do Paquistão",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos separatistas (BLF e BLA)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Sem estimativa confiável por lado. A Wikipédia estima 2.184 mortes em 2026 nas insurgências no Paquistão. O balanço do ataque é do ministro do Interior; a Barrick Mining relata contagem diferente (oito mortos entre empregados e terceirizados).",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+     }
+    },
+    {
+     "nome": "Violência de gangues no Haiti",
+     "regiao": "América Central e Caribe",
+     "inicio": "2018",
+     "paises": [
+      "HTI"
+     ],
+     "lat": 18.9,
+     "lon": -72.3,
+     "situacao": "Ofensiva em Carrefour, perto de Porto Príncipe, com tropas de El Salvador. A ONU diz que 297 pessoas morreram de 2 a 10 de dezembro e que cerca de 16 mil civis fugiram. Em 16 de dezembro, três soldados salvadorenhos morreram em combate.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Gangues armadas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 3.362 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+     }
+    },
+    {
+     "nome": "Conflitos civis na Nigéria",
+     "regiao": "África",
+     "inicio": "1998",
+     "paises": [
+      "NGA"
+     ],
+     "lat": 9.1,
+     "lon": 8.7,
+     "situacao": "Violência em curso. Ataques coordenados a vilarejos do estado de Plateau, de quinta (3) a sexta (4), deixaram ao menos 98 mortos e 11 desaparecidos, segundo um líder comunitário; autoria desconhecida.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos armados e islamistas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 3.650 mortes em 2026, segundo a Wikipédia (antes dos ataques de Plateau). O balanço de 98 mortos é de um líder comunitário citado pela Al Jazeera, e as autoridades locais falavam em 80.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+     }
+    },
+    {
+     "nome": "Conflito armado na Colômbia",
+     "regiao": "América do Sul",
+     "inicio": "1964",
+     "paises": [
+      "COL"
+     ],
+     "lat": 4.6,
+     "lon": -74.1,
+     "situacao": "Em 9 de dezembro, o presidente Abelardo de la Espriella disse que um drone mirou seu helicóptero em Pasto: uma mulher morreu e outra pessoa ficou gravemente ferida. Ele prometeu endurecer o combate aos grupos armados.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos armados ilegais",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 1.891 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+     }
+    },
+    {
+     "nome": "Conflito armado no Equador",
+     "regiao": "América do Sul",
+     "inicio": "1993",
+     "paises": [
+      "ECU"
+     ],
+     "lat": -1.8,
+     "lon": -78.2,
+     "situacao": "Conflito armado em curso, sem fato novo confirmado hoje. A Wikipédia estima 3.500 mortes em 2026.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Quadrilhas criminosas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 3.500 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Wikipédia: List of ongoing armed conflicts",
+      "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+     }
+    },
+    {
+     "nome": "Conflitos em Camarões",
+     "regiao": "África",
+     "inicio": "2012",
+     "paises": [
+      "CMR"
+     ],
+     "lat": 5.9,
+     "lon": 10.5,
+     "situacao": "Conflito armado em curso, sem fato novo confirmado hoje. A Wikipédia estima 1.810 mortes em 2026.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Separatistas e grupos armados",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 1.810 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Wikipédia: List of ongoing armed conflicts",
+      "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+     }
+    },
+    {
+     "nome": "Conflito no sul da Síria (Israel e Síria)",
+     "regiao": "Oriente Médio",
+     "inicio": "dezembro de 2024",
+     "paises": [
+      "SYR",
+      "ISR"
+     ],
+     "lat": 33.1,
+     "lon": 35.9,
+     "situacao": "Tropas israelenses seguem no sul da Síria. Um ataque israelense matou quatro soldados de paz do Nepal da ONU; em 17 de dezembro, o Conselho de Segurança ouviu pedidos de retirada. Israel diz que foi um tiro de artilharia disparado por engano.",
+     "lados": [
+      {
+       "nome": "Israel",
+       "mortos": null
+      },
+      {
+       "nome": "Síria",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia reúne esse conflito em \"consequências e transbordamento da guerra civil síria\", com 1.881 mortes em 2026, sem separar os lados. Os quatro soldados de paz mortos são os citados pela Al Jazeera. A data de início é aproximada e vem da queda do governo sírio anterior; não está nas páginas abertas.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guerras-1",
+   "secao": "guerras",
+   "fixada": false,
+   "titulo": "Rubio diz que EUA não estão mais perto de acabar a guerra com o Irã; Teerã fala em petroleiros atingidos por minas",
+   "texto": "O secretário de Estado dos Estados Unidos, Marco Rubio, disse neste domingo (20) que Washington não está mais perto de pôr fim à guerra contra o Irã. Segundo ele, o fluxo de petróleo pelo Estreito de Ormuz, a passagem marítima por onde sai boa parte do petróleo do Golfo, foi restabelecido \"em grande medida\".\n\nDo lado iraniano, o principal comandante militar do país, Ali Abdollahi, avisou que o risco para as tropas americanas será \"maior\" se os combates recomeçarem. As forças de segurança do Irã também disseram que quatro petroleiros bateram em minas e pegaram fogo em Ormuz. Essa informação é da versão iraniana e não foi confirmada por outra fonte nas páginas consultadas.\n\nA guerra começou em 28 de fevereiro de 2026, quando os Estados Unidos e Israel atacaram o Irã. Na prática, o que está em jogo é o transporte de petróleo: quando navios são atingidos ou o tráfego fica incerto, o preço do combustível pode subir em países longe do conflito, como o Brasil.\n\nNo sábado (19), o Irã também afirmou ter apreendido quase 500 armas contrabandeadas no último mês e acusou os EUA de armar grupos de oposição dentro do país. A emissora estatal iraniana fez a acusação, e críticos dizem que Teerã não apresentou provas. O governo americano deu sinais contraditórios sobre o assunto.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_%28Image_1_of_3%29.jpg",
+    "legenda": "Navio da Marinha dos EUA danificado após colidir com um petroleiro no Estreito de Ormuz, em 2012 (foto de arquivo, não é de hoje).",
+    "credito": "DVIDSHUB / Wikimedia Commons (CC BY 2.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "guerras-2",
+   "secao": "guerras",
+   "fixada": false,
+   "titulo": "Ataques russos matam uma pessoa em Zaporíjia, e drones ucranianos atingem a região de Rostov",
+   "texto": "Ataques russos na madrugada deste sábado (19) mataram uma pessoa e feriram ao menos três em Zaporíjia, cidade do sudeste da Ucrânia perto da linha de frente. Apartamentos pegaram fogo.\n\nDo outro lado da fronteira, o governador da região russa de Rostov, Yury Slyusar, disse que destroços de drones atingiram prédios residenciais em Rostov-on-Don, feriram uma pessoa e levaram à retirada de 350 moradores. Uma subestação elétrica foi danificada e deixou 150 casas sem luz. O Ministério da Defesa da Rússia disse ter derrubado 180 drones ucranianos durante a noite sobre Rostov, Krasnodar, a Crimeia e os mares Negro e de Azov.\n\nAo mesmo tempo, os dois países se preparam para uma pausa nos combates. Rússia e Ucrânia vão respeitar três tréguas de 48 horas entre 24 de dezembro e 8 de janeiro, que cobrem o Natal ocidental, o Ano-Novo e o Natal ortodoxo. A Al Jazeera diz que a pausa foi pedida pelo presidente americano, Donald Trump.\n\nO presidente ucraniano, Volodymyr Zelensky, disse esperar nova troca de prisioneiros durante as tréguas. Os lados concluíram na quarta-feira (16) uma troca de 1.002 prisioneiros de cada país, combinada em conversas mediadas pelos EUA em Abu Dhabi, nos Emirados Árabes Unidos. Zelensky afirmou que outra rodada pode ocorrer depois das festas.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2802%29.jpg/1600px-Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2802%29.jpg",
+    "legenda": "Centro comercial atingido por um ataque russo em Zaporíjia, em 21 de setembro de 2026 (foto de arquivo, não é de hoje).",
+    "credito": "Serviço Estatal de Emergência da Ucrânia / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "guerras-3",
+   "secao": "guerras",
+   "fixada": false,
+   "titulo": "Milhares protestam em Tel Aviv contra o governo de Eisenkot; polícia usa canhão de água",
+   "texto": "Milhares de pessoas protestaram neste fim de semana em Tel Aviv, em Israel, no maior ato até agora contra o governo do premiê Gadi Eisenkot, empossado neste mês. A agência France-Presse (AFP) estimou o público entre 7 mil e 8 mil pessoas. O protesto chegou a tomar a principal rodovia da cidade, fechada pela polícia.\n\nO ex-premiê Benjamin Netanyahu, hoje líder da oposição, pediu manifestações pelo país para derrubar o governo, que ele chama de ilegítimo por não ter maioria judaica. Ele falou à multidão por transmissão ao vivo e pediu novo ato no sábado seguinte.\n\nA polícia usou canhão de água e granadas de efeito moral. Segundo os policiais, centenas de manifestantes jogaram pedras, soltaram fogos e acenderam fogueiras. Foram 29 policiais feridos e mais de 20 pessoas presas. Os trens perto do local foram suspensos, e o partido Likud, de Netanyahu, disse que a medida buscava impedir o acesso ao ato.\n\nEisenkot pediu calma depois de episódios recentes de violência contra cidadãos árabes de Israel. O ministro da Segurança Nacional, Yair Golan, disse que há \"uma linha clara entre protesto e linchamento\". O governo depende do apoio do partido árabe Raam, de Mansour Abbas.\n\nO protesto ocorre com a guerra de Gaza sem solução: o governo diz que as tropas ficarão no território por \"muito tempo\".",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kaplan_271-Gil_Levin.jpg",
+    "legenda": "Protesto no cruzamento da rua Kaplan, em Tel Aviv, em 18 de maio de 2024 (foto de arquivo, não é de hoje).",
+    "credito": "Gil Levin / Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "pets-1",
+   "secao": "pets",
+   "titulo": "Doença de gatos transmitida por carrapatos já aparece na Europa e na Ásia, e há gatos que só carregam o parasita, diz revisão",
+   "texto": "Uma doença de gatos transmitida por carrapatos, antes vista quase sempre como fatal, está mudando de cara. É a citauxzoonose, causada por protozoários (micro-organismos de uma só célula) do gênero *Cytauxzoon*. Uma revisão publicada no *Journal of Parasitic Diseases* reúne o que se sabe sobre ela.\n\nSegundo os autores, o lince-vermelho (*bobcat*, em inglês) é o reservatório natural do parasita. Carrapatos das espécies *Amblyomma americanum* e *Dermacentor variabilis* passam o *C. felis* do lince para o gato doméstico. Até agora, a doença só foi registrada em felinos.\n\nA novidade é que surgem relatos de casos crônicos e de gatos que apenas carregam o parasita, algo que antes não se imaginava. A doença era descrita sobretudo nas Américas do Norte e do Sul, mas aparece agora também na Europa e na Ásia, com surtos pontuais na Índia.\n\nNa prática, o diagnóstico costuma começar pelo exame do sangue ao microscópio, onde se veem os parasitas dentro das hemácias (os glóbulos vermelhos). Nos casos agudos, o teste molecular é o que confirma. Se você suspeita de problema, procure um veterinário, e converse com ele sobre o controle de carrapatos. O estudo não traz números de casos.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma veterinária brasileira, de jaleco, examinando com cuidado o pelo de um gato doméstico malhado sobre a mesa de uma clínica veterinária, procurando carrapatos com os dedos; luz suave de janela, foco no gato e nas mãos dela."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Journal of Parasitic Diseases)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43121725/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "Como a citauxzoonose chega ao gato doméstico",
+    "itens": [
+     {
+      "rotulo": "Lince-vermelho",
+      "texto": "reservatório natural do parasita"
+     },
+     {
+      "rotulo": "Carrapato",
+      "texto": "espécies Amblyomma americanum e Dermacentor variabilis"
+     },
+     {
+      "rotulo": "Gato doméstico",
+      "texto": "recebe o Cytauxzoon felis"
+     },
+     {
+      "rotulo": "Doença",
+      "texto": "casos agudos, crônicos e gatos portadores"
+     }
+    ],
+    "nota": "Resumo da revisão no PubMed (Journal of Parasitic Diseases, 2026)."
+   }
+  },
+  {
+   "id": "pets-2",
+   "secao": "pets",
+   "titulo": "Apertar pontos do corpo do cavalo não substitui o exame do estômago para achar úlcera, mostra estudo com 48 animais",
+   "texto": "Dá para descobrir se um cavalo tem úlcera no estômago apenas apertando pontos do corpo dele? Um estudo nos Estados Unidos testou essa ideia e concluiu que ela ajuda, mas não substitui o exame.\n\nA síndrome da úlcera gástrica equina é comum em cavalos e costuma ser confirmada por gastroscopia, exame em que uma câmera fina entra no estômago do animal. Os pesquisadores acompanharam 48 cavalos com suspeita da doença num hospital-escola. Dois acupunturistas certificados avaliaram a reação do animal, de 0 a 3, em seis pontos do corpo (a acupressão). Depois, todos fizeram a gastroscopia.\n\nO exame achou úlcera em 21 dos 48 cavalos (43,8%). A concordância entre os dois avaliadores foi só razoável, e o menos experiente errou mais, apontando doença onde não havia. Três pontos se destacaram. Combinados, acertaram 57,1% dos cavalos doentes (sensibilidade) e 60% dos sadios (especificidade), com acerto geral de 58%.\n\nNa prática, a acupressão pode servir como uma triagem inicial, mas quem manda no diagnóstico é a gastroscopia. Se você suspeita de úlcera no seu cavalo, converse com o veterinário.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um veterinário brasileiro, de roupa de trabalho, passando a mão com firmeza no flanco de um cavalo castanho calmo dentro de uma baia de estábulo; luz natural entrando pela porta, palha no chão, foco no gesto e no cavalo."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Journal of Veterinary Internal Medicine)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43118297/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Quanto a acupressão acertou, em %",
+    "itens": [
+     {
+      "rotulo": "Acerto nos cavalos doentes",
+      "valor": 57.1,
+      "texto": "57,1%"
+     },
+     {
+      "rotulo": "Acerto nos cavalos sadios",
+      "valor": 60,
+      "texto": "60%"
+     },
+     {
+      "rotulo": "Acerto geral",
+      "valor": 58,
+      "texto": "58%"
+     }
+    ],
+    "nota": "Combinação de três pontos, 48 cavalos; resumo do estudo no PubMed."
+   }
+  },
+  {
+   "id": "pets-3",
+   "secao": "pets",
+   "titulo": "Entregar um cão a um abrigo rompe vínculos que só comida e abrigo não reparam, defendem pesquisadores",
+   "texto": "Dar um cão para adoção ou passá-lo de um abrigo para outro costuma ser visto como algo sem maldade, desde que o animal continue bem alimentado e abrigado. Pesquisadores discordam em artigo na revista *Animal Welfare*, dedicada ao bem-estar animal.\n\nO texto é um argumento ético, não um experimento: não traz números nem amostras. Os autores lembram que cães criam vínculos estáveis com quem cuida deles e que romper esse laço de repente é uma fonte previsível de sofrimento. Hoje, porém, a avaliação do bem-estar olha sobretudo se o animal recebe cuidado físico.\n\nComo exemplo, eles citam a Justiça italiana, que muitas vezes não considera abandono a entrega voluntária de um cão, desde que o cuidado material continue. Os autores propõem um conceito de bem-estar relacional: o dano inclui a perda das ligações afetivas do animal. Isso valeria também para as transferências entre abrigos, que podem, na prática, se parecer com um abandono.\n\nA conclusão é que as regras de abrigos e de adoção deveriam dar ao vínculo o mesmo peso que dão a comida e abrigo. Para quem pensa em adotar, a mensagem é: o compromisso é para a vida toda do cão.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um cão de pelo caramelo, de olhar atento, sentado atrás da grade de um canil num abrigo de animais, enquanto uma voluntária, vista de costas, estende a mão para tocá-lo; luz suave de fim de tarde."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Animal Welfare)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43189668/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "O argumento dos autores",
+    "itens": [
+     {
+      "rotulo": "Cão cria vínculo",
+      "texto": "apego estável com quem cuida"
+     },
+     {
+      "rotulo": "Entrega ou transferência",
+      "texto": "o laço é rompido de repente"
+     },
+     {
+      "rotulo": "Sofrimento previsível",
+      "texto": "mesmo com comida e abrigo garantidos"
+     },
+     {
+      "rotulo": "Proposta",
+      "texto": "políticas devem proteger também o vínculo"
+     }
+    ],
+    "nota": "Artigo de argumentação (não experimento), resumo no PubMed, Animal Welfare, 2026."
+   }
+  },
+  {
+   "id": "beleza-1",
+   "secao": "moda",
+   "publico": "feminino",
+   "titulo": "Beleza feminina: sérum com alga fermentada melhorou hidratação e manchas, mas o apoio vem de pesquisa ligada à indústria",
+   "texto": "Eu adoro uma pele macia, com aquele brilho saudável que a gente percebe ao toque. Um estudo recente fala justamente disso: um sérum com extrato de alga fermentada (*Macrocystis pyrifera*), usado duas vezes ao dia. A pesquisa reuniu dados clínicos com a análise de oito dermatologistas e saiu no *Journal of Cosmetic Dermatology*.\n\nOs números: a hidratação subiu 14% em quatro semanas e 16% em oito. A perda de água pela pele caiu 11% na oitava semana, e a resistência da barreira da pele, testada com fita adesiva, melhorou 30%. Num teste com 52 mulheres de 20 a 62 anos, a vermelhidão e as manchas que ficam depois de uma inflamação perderam quase 50% da intensidade em 12 semanas.\n\nMeu conselho é procurar um sérum hidratante com ingredientes calmantes, aplicar de manhã e à noite e não abrir mão do protetor solar. Mas vá com calma: o resumo não deixa claro se havia um grupo de comparação, e duas autoras trabalham numa grande empresa de cosméticos. Antes de mudar a rotina, converse com um dermatologista.",
+   "fixada": false,
+   "pecas": [
+    {
+     "nome": "Sérum hidratante com ingredientes calmantes",
+     "busca": "sérum hidratante facial calmante"
+    },
+    {
+     "nome": "Sérum com extrato de alga",
+     "busca": "sérum facial extrato de alga"
+    },
+    {
+     "nome": "Hidratante facial para barreira da pele",
+     "busca": "hidratante facial barreira da pele ceramidas"
+    },
+    {
+     "nome": "Protetor solar facial",
+     "busca": "protetor solar facial fps 50"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de estúdio, fundo liso em tom areia suave e luz de estúdio: uma mulher adulta brasileira, vista de frente, aplicando com a ponta dos dedos um sérum transparente no rosto, com um frasco conta-gotas sem marca na outra mão; sem texto, sem nudez."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Journal of Cosmetic Dermatology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43047310/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "O que o sérum mudou na pele, em %",
+    "itens": [
+     {
+      "rotulo": "Hidratação em 4 semanas",
+      "valor": 14,
+      "texto": "+14%"
+     },
+     {
+      "rotulo": "Hidratação em 8 semanas",
+      "valor": 16,
+      "texto": "+16%"
+     },
+     {
+      "rotulo": "Menos perda de água (8 sem.)",
+      "valor": 11,
+      "texto": "-11%"
+     },
+     {
+      "rotulo": "Resistência da barreira (8 sem.)",
+      "valor": 30,
+      "texto": "+30%"
+     },
+     {
+      "rotulo": "Manchas e vermelhidão (12 sem.)",
+      "valor": 50,
+      "texto": "quase -50%"
+     }
+    ],
+    "nota": "Resumo da pesquisa no PubMed (J Cosmet Dermatol, 2026); 52 mulheres no teste das manchas."
+   }
+  },
+  {
+   "id": "beleza-2",
+   "secao": "moda",
+   "publico": "masculino",
+   "titulo": "Beleza masculina: suplementos para o cabelo mostram sinais em estudos pequenos, mas sem prova firme",
+   "texto": "Queda de cabelo preocupa muito homem, e a prateleira de suplementos está cheia. Vou direto ao ponto. Uma pesquisa publicada na *Current Issues in Molecular Biology* reuniu estudos sobre suplementos e a saúde do fio. O resultado é cauteloso.\n\nAlguns trabalhos relataram mudança na densidade dos fios, na contagem de cabelo e na fase de crescimento. Mas as amostras eram pequenas, e as fórmulas, as formas de uso e as comparações variavam muito. Os autores avisam: o efeito de um ingrediente em laboratório não prova que ele funcione quando tomado pela boca. A pesquisa não traz números.\n\nEles também propõem o que medir de forma padronizada: densidade de fios grossos, espessura do fio, queda diária, proporção de fios em crescimento, velocidade de crescimento e tempo de recuperação. Esses indicadores ainda não formam um teste validado.\n\nMeu conselho é prático. Não espere milagre de cápsula. Cuide do couro cabeludo com um shampoo suave e mantenha a alimentação equilibrada. Se a queda for forte ou durar, procure um dermatologista. Um aviso: os dois autores são fundadores de uma empresa de suplementos.",
+   "fixada": false,
+   "pecas": [
+    {
+     "nome": "Shampoo suave para couro cabeludo",
+     "busca": "shampoo suave couro cabeludo masculino"
+    },
+    {
+     "nome": "Condicionador hidratante",
+     "busca": "condicionador hidratante masculino"
+    },
+    {
+     "nome": "Suplemento de vitaminas para cabelo",
+     "busca": "suplemento vitaminas cabelo masculino"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia de estúdio, fundo liso em cinza-claro e luz de estúdio: um homem adulto brasileiro, de pé, firme, pés afastados na largura dos ombros, camiseta cinza lisa, expressão tranquila e confiante, passando a mão no cabelo com um frasco de shampoo sem marca na outra mão; sem texto."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Current Issues in Molecular Biology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43088432/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "O que os autores propõem medir no cabelo",
+    "colunas": [
+     "Indicador",
+     "O que mostra"
+    ],
+    "linhas": [
+     [
+      "Densidade de fios grossos",
+      "quantos fios fortes há numa área"
+     ],
+     [
+      "Espessura do fio",
+      "se o fio está mais fino ou mais grosso"
+     ],
+     [
+      "Queda diária",
+      "quantos fios caem"
+     ],
+     [
+      "Fios em crescimento",
+      "proporção na fase ativa"
+     ],
+     [
+      "Tempo de recuperação",
+      "quanto o fio leva para se refazer"
+     ]
+    ],
+    "nota": "Indicadores sugeridos, ainda não validados, segundo o resumo no PubMed (2026)."
+   }
+  },
+  {
+   "id": "saude-1",
+   "secao": "longevidade",
+   "titulo": "Viver mais com saúde: revisão põe hábitos comprovados à frente de remédios da moda contra o envelhecimento",
+   "texto": "Quer viver mais e com saúde? Uma revisão publicada na revista Cureus organizou as estratégias contra o envelhecimento pela força das provas, e o resultado é pouco glamouroso: o que mais funciona é o básico.\n\nOs pesquisadores analisaram o que se sabe sobre intervenções de longevidade ligadas ao coração. As provas mais fortes em pessoas estão em atividade física, alimentação saudável, parar de fumar, controlar a pressão arterial e baixar o colesterol e outras gorduras do sangue.\n\nNum segundo nível aparecem os inibidores de SGLT2 (remédios usados em diabetes e insuficiência cardíaca) e algumas terapias parecidas com hormônios do intestino, usadas em obesidade e diabetes. Eles ajudam grupos definidos de pacientes, como quem tem insuficiência cardíaca, doença renal crônica, diabetes ou obesidade, mas não mostraram que desaceleram o envelhecimento em si.\n\nJá a metformina, a inibição da via mTOR, a reposição de NAD+ (molécula ligada à energia das células) e os senolíticos (substâncias que eliminam células envelhecidas) têm apoio em laboratório ou em estudos pequenos, com resultados inconsistentes em gente de verdade.\n\nNa prática, o recado é investir nos hábitos já comprovados e conversar com o médico antes de apostar em qualquer tratamento da moda. Os autores pedem estudos mais longos e com populações mais variadas.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um casal brasileiro de idosos, ambos de roupa esportiva, caminhando em ritmo animado por um parque arborizado ao amanhecer, com luz suave dourada; ao fundo, uma feira de frutas e verduras frescas."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed / Cureus",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43215037/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "O que a revisão encontrou, por força da prova",
+    "colunas": [
+     "Estratégia",
+     "Prova em pessoas"
+    ],
+    "linhas": [
+     [
+      "Atividade física, alimentação saudável, parar de fumar, controle da pressão e das gorduras do sangue",
+      "Mais forte"
+     ],
+     [
+      "SGLT2 e terapias parecidas com hormônios do intestino",
+      "Ajudam grupos definidos, sem prova de frear o envelhecimento"
+     ],
+     [
+      "Metformina, via mTOR, NAD+ e senolíticos",
+      "Resultados inconsistentes, estudos pequenos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saude-2",
+   "secao": "longevidade",
+   "titulo": "Estresse prolongado pode acelerar o envelhecimento do corpo, mostra revisão de 55 estudos",
+   "texto": "O estresse que não passa pode deixar marcas no corpo. É o que indica uma revisão de 55 estudos, publicada na revista Frontiers in Digital Health, sobre estresse crônico e envelhecimento biológico.\n\nOs pesquisadores reuniram trabalhos que ligam o estresse constante a alterações no cortisol (o hormônio do estresse), ao encurtamento dos telômeros (as pontas dos cromossomos, que protegem o material genético), à inflamação e ao avanço dos relógios epigenéticos (medidas que estimam a idade biológica a partir do DNA).\n\nA revisão também olhou para a tecnologia. Sensores vestíveis que juntam a variação dos batimentos do coração e a condutividade da pele conseguem identificar bem quando a pessoa está estressada. Por outro lado, aplicativos e sistemas de saúde digital mal desenhados aumentam o esforço mental de quem os usa: a carga chegou a subir até 76% em uma medida técnica de complexidade de uso, o que pode ativar o sistema de alerta do corpo.\n\nPara os autores, um desenho mais simples poderia amenizar esse efeito. Mas ainda não há estudos longos que mostrem se essas ferramentas realmente retardam os marcadores moleculares do envelhecimento.\n\nNa prática, vale cuidar do estresse com sono, atividade física e apoio profissional quando for preciso. Em caso de dúvida, converse com um médico.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma mulher brasileira de meia-idade sentada em um sofá numa sala iluminada pela luz da tarde, respirando fundo de olhos fechados, com um relógio inteligente no pulso e o celular apoiado na mesa ao lado."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed / Frontiers in Digital Health",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43213926/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "Do estresse ao envelhecimento, segundo a revisão",
+    "itens": [
+     {
+      "rotulo": "Estresse que não passa",
+      "texto": "desregula o cortisol"
+     },
+     {
+      "rotulo": "Inflamação e telômeros mais curtos"
+     },
+     {
+      "rotulo": "Relógios do DNA avançam",
+      "texto": "sinal de envelhecimento biológico mais rápido"
+     }
+    ]
+   }
+  },
+  {
+   "id": "saude-3",
+   "secao": "longevidade",
+   "titulo": "Mastigar bem importa para o cérebro de idosos? Revisão de 22 estudos vê ligação, mas sem provar causa",
+   "texto": "Perder dentes pode afetar mais do que a mordida. Uma revisão de 22 estudos com pessoas, publicada na revista Oral, investigou como a mastigação se relaciona com o cérebro ao longo da vida, com foco nos idosos.\n\nOs trabalhos usaram exames de imagem do cérebro, estimulação magnética e medições da atividade dos músculos, entre outros métodos. O achado central: mastigar ativa uma rede ampla do cérebro, que inclui o córtex motor primário, a área que comanda os movimentos.\n\nQuando a pessoa envelhece, perde dentes ou recebe menos informação sensorial da boca, essa organização do cérebro muda. Por outro lado, o treino da mastigação e a reabilitação dentária (como próteses) alteraram a resposta do córtex em alguns estudos, o que sugere que o cérebro continua se adaptando.\n\nA revisão também encontrou ligações entre mastigar e raciocínio e memória, mas a maioria dos estudos comparou grupos em um único momento. Por isso, os autores afirmam que a evidência mostra uma associação, e não que mastigar mal cause perda de memória.\n\nNa prática, cuidar dos dentes e da prótese, e ir ao dentista com regularidade, é um bom hábito para a saúde em geral. Para saber o que serve ao seu caso, consulte um profissional.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um senhor brasileiro de cabelos grisalhos sorrindo no consultório de um dentista, sentado na cadeira enquanto a dentista, de jaleco e luvas, mostra a ele um modelo de arcada dentária; luz branca de consultório."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed / Oral",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43213575/",
+     "data": "2026-12-19"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "O que a revisão de 22 estudos encontrou",
+    "colunas": [
+     "Tema",
+     "O que os estudos acharam"
+    ],
+    "linhas": [
+     [
+      "Mastigar",
+      "Ativa uma rede ampla do cérebro, incluindo o córtex motor"
+     ],
+     [
+      "Perda de dentes e idade",
+      "Mudam a organização do cérebro"
+     ],
+     [
+      "Treino e reabilitação dentária",
+      "Alteraram a resposta do córtex em alguns estudos"
+     ],
+     [
+      "Mastigação e memória",
+      "Ligação existe, mas é associação, não causa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saude-4",
+   "secao": "longevidade",
+   "titulo": "Exames de DNA que medem inflamação e idade biológica ainda precisam de testes antes de virem para o consultório",
+   "texto": "Cada vez mais se fala em medir a idade biológica pelo DNA. Uma revisão publicada na revista Immunological Reviews olhou de perto um tipo desses exames: os modelos baseados em metilação do DNA, marcas químicas que mudam com a idade e com o estado do sistema de defesa.\n\nOs pesquisadores compararam como esses modelos são construídos e quão bem acertam. Eles tentam estimar quais células de defesa a pessoa tem, quanto há de substâncias inflamatórias no sangue e até medidas combinadas de inflamação e de envelhecimento biológico. Os resultados aparecem ligados a memória e saúde mental, doenças do coração e do metabolismo, câncer e gravidez, além do próprio envelhecimento.\n\nO alerta é que há problemas técnicos, como o excesso de variáveis para poucas pessoas, o risco de o modelo \"decorar\" os dados e a dificuldade de comparar estudos. Além disso, medidas combinadas como a idade biológica não têm um padrão de referência para conferir se estão certas, e uma associação com doenças não prova que o resultado seja específico nem útil para o paciente.\n\nA conclusão: esses exames podem complementar os tradicionais em pesquisas populacionais, principalmente quando não dá para medir direto. Antes de uso na clínica, faltam validação independente e prova de que acrescentam algo.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma pesquisadora brasileira de jaleco em um laboratório, colocando uma amostra de sangue em um equipamento de análise de DNA, com telas de computador ao fundo; luz fria de laboratório."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed / Immunological Reviews",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210976/",
+     "data": "2026-12-18"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "Como os exames de metilação do DNA são usados, segundo a revisão",
+    "itens": [
+     {
+      "rotulo": "Marcas químicas no DNA",
+      "texto": "metilação, que muda com a idade"
+     },
+     {
+      "rotulo": "Modelo de computador",
+      "texto": "estima células de defesa, inflamação e idade biológica"
+     },
+     {
+      "rotulo": "Validação independente",
+      "texto": "ainda falta antes do uso clínico"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turismo-1",
+   "secao": "turismo",
+   "pais": "Portugal",
+   "titulo": "Lisboa, Portugal, no inverno: Torre de Belém, Jerónimos, Praça do Comércio e Castelo em 4 dias, sem a passagem",
+   "texto": "Lisboa é uma boa aposta para o inverno: segundo o guia Wikivoyage, neve e geada são quase desconhecidas ali. O voo direto da TAP saindo de São Paulo aparece a partir de R$ 4.193 para janeiro e fevereiro de 2027, no Kayak.\n\nO que fazer:\n\n**Torre de Belém** é uma fortaleza do século XVI à beira do Tejo. O ingresso custa € 15. Abre de terça a domingo, das 9h30 às 17h30, e fecha às segundas, em 25 de dezembro e em 1º de janeiro.\n\n![Torre de Belém (foto: Richard Bartz / Wikimedia Commons, CC BY-SA 2.5)](https://upload.wikimedia.org/wikipedia/commons/8/81/Torre_de_Bel%C3%A9m_Lisboa_Richard_Bartz.jpg)\n\n**Mosteiro dos Jerónimos** tem um claustro de pedra rendada e uma igreja de abóbadas impressionantes. O ingresso normal custa € 18. O claustro abre de terça a domingo, das 9h30 às 17h30, com última entrada às 17h; a bilheteria fecha às 16h30.\n\n![Interior da igreja do Mosteiro dos Jerónimos (foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Monasterio_de_los_Jer%C3%B3nimos%2C_Lisboa%2C_Portugal%2C_2022-07-24%2C_DD_38-40_HDR.jpg/1920px-Monasterio_de_los_Jer%C3%B3nimos%2C_Lisboa%2C_Portugal%2C_2022-07-24%2C_DD_38-40_HDR.jpg)\n\n**Praça do Comércio** abre a cidade para o rio e tem o Arco da Rua Augusta. A entrada é livre.\n\n![Arco da Rua Augusta e um bonde turístico na Praça do Comércio (foto: Berthold Werner / Wikimedia Commons, CC BY-SA 4.0)](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Lisbon_Pra%C3%A7a_do_Com%C3%A9rcio_BW_2018-10-03_13-29-10.jpg/1920px-Lisbon_Pra%C3%A7a_do_Com%C3%A9rcio_BW_2018-10-03_13-29-10.jpg)\n\n**Castelo de São Jorge** fica no alto da colina, com muralhas e vista da cidade. O ingresso adulto custa € 17. No inverno abre todos os dias, das 9h às 18h, com última entrada às 17h30. Fecha em 24, 25 e 31 de dezembro e em 1º de janeiro. A visita à câmara escura é guiada e já vem no ingresso.\n\n![Muralha e oliveira no Castelo de São Jorge (foto: Simon Burchell / Wikimedia Commons, CC BY-SA 4.0)](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Castelo_de_S%C3%A3o_Jorge%2C_Lisboa_116.jpg/1920px-Castelo_de_S%C3%A3o_Jorge%2C_Lisboa_116.jpg)\n\nRoteiro sugerido (estimativa por adulto, com € 1 = R$ 6,06):\n\n- Dia 1: chegada, metrô do aeroporto e **Praça do Comércio**, com passeio a pé pelo centro — cerca de R$ 517 por adulto\n- Dia 2: **Torre de Belém** e **Mosteiro dos Jerónimos**, com bilhete de 24 horas — cerca de R$ 749 por adulto\n- Dia 3: **Castelo de São Jorge** e descida a pé pelos becos ao redor — cerca de R$ 652 por adulto\n- Dia 4: última manhã de passeio e volta ao aeroporto — cerca de R$ 197 por adulto\n\nTotal do roteiro: cerca de R$ 2.115 por adulto, sem a passagem. A hospedagem usa metade de um quarto duplo simples (cerca de R$ 640 a diária). A comida segue os preços do Numbeo. O dia 2 não pode cair numa segunda-feira. São estimativas: confira os preços na hora de reservar.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Torre_de_Bel%C3%A9m_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg/1920px-Torre_de_Bel%C3%A9m_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg",
+    "legenda": "A Torre de Belém e a passarela de madeira sobre o Tejo, em Lisboa (foto de 2026)",
+    "credito": "Norbert Nagel / Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "custos": {
+    "saida": "São Paulo",
+    "dias": 4,
+    "itens": {
+     "passagem": {
+      "valor": 4193,
+      "nota": "ida e volta, voo direto TAP; menor tarifa listada no Kayak para jan/fev de 2027 (31/1 a 15/2). Varia com as datas"
+     },
+     "hospedagem": {
+      "valor": 960,
+      "nota": "3 noites, metade de um quarto duplo a cerca de R$ 640 por noite (hotéis simples, preços 'a partir de' do Booking, sem data fixa)"
+     },
+     "alimentacao": {
+      "valor": 740,
+      "nota": "4 dias: 1 refeição em restaurante simples (€ 15), 1 refeição leve (€ 10) e 2 cafés (€ 2,76), segundo o Numbeo"
+     },
+     "passeios": {
+      "valor": 303,
+      "nota": "Torre de Belém € 15, Jerónimos € 18 e Castelo de São Jorge € 17 (preços oficiais); Praça do Comércio é grátis"
+     },
+     "transporte": {
+      "valor": 112,
+      "nota": "metrô do aeroporto (2 trajetos de € 2) e 2 bilhetes de 24 horas Carris/Metro (€ 7,25 cada)"
+     },
+     "seguro": {
+      "valor": 112,
+      "nota": "seguro de viagem com cobertura mínima de € 30 mil; faixa de € 15 a 22 para 7 dias, adulto de 18 a 39 anos"
+     },
+     "chip": {
+      "valor": 112,
+      "nota": "eSIM Airalo para Portugal, dados ilimitados por 5 dias (€ 18,50)"
+     }
+    }
+   },
+   "fontes": [
+    {
+     "nome": "Museus e Monumentos de Portugal: Torre de Belém",
+     "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/torre-de-belem",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Museus e Monumentos de Portugal: Mosteiro dos Jerónimos",
+     "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-dos-jeronimos-e-capela-de-sao-jeronimo",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Castelo de São Jorge: ingressos",
+     "url": "https://castelodesaojorge.pt/en/plan-your-visit/choose-your-ticket/",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Castelo de São Jorge: horários",
+     "url": "https://castelodesaojorge.pt/en/plan-your-visit/schedules/",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Kayak: voos São Paulo–Lisboa",
+     "url": "https://www.kayak.com.br/voos/Sao-Paulo-SAO/Lisboa-LIS",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Booking: hotéis em Lisboa",
+     "url": "https://www.booking.com/city/pt/lisbon.pt-br.html",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Numbeo: custo de vida em Lisboa",
+     "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Schengen Compare: preço do seguro-viagem",
+     "url": "https://schengencompare.com/pt/guides/quanto-custa-seguro-viagem-europa",
+     "data": "2026-07-16"
+    },
+    {
+     "nome": "Airalo: eSIM para Portugal",
+     "url": "https://www.airalo.com/portugal-esim",
+     "data": "2026-12-20"
+    },
+    {
+     "nome": "Wise: cotação euro-real",
+     "url": "https://www.wise.com/gb/currency-converter/eur-to-brl-rate",
+     "data": "2026-12-20"
+    }
+   ]
+  }
+ ]
+}
