@@ -53,7 +53,7 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil (**sem citar meteorologia**: veja "Moda: linguagem"). Campo **`publico`** obrigatório (`"feminino"` ou `"masculino"`) e `pecas` com 3 ou 4 peças citadas, **a principal em primeiro lugar** (o sistema faz uma foto de perto dela). Veja "Moda: quem assina" e "Fotos de Moda". | `ia`, uma por matéria |
 | `moda` (beleza) | **Duas** matérias de **beleza** (com o campo `publico`), todo dia: um produto de beleza **feminino** e um **masculino**, cada uma a partir de um estudo de dermatologia/cosmetologia no PubMed, **só sobre cosméticos vendidos sem receita** (veja "Beleza: estudo no PubMed"). Título começa com "Beleza feminina:" ou "Beleza masculina:". Campos `pecas` (3 ou 4 tipos de produto para procurar) e `grafico`. | `ia`, uma por matéria + `grafico` |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
-| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias. | `foto` obrigatória |
+| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias, **todas sobre guerras militares** (veja "Mapa das guerras"), cada uma com `"tipo_guerra": "militar"`. **Não** escreva matéria sobre guerra civil, insurgência ou crime organizado: esses conflitos ficam só no mapa. | `foto` obrigatória |
 | `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde nem imposto**. **Tudo o que for de saúde vai para `longevidade`** (Saúde) e **tudo o que for de imposto vai para `economia`**, mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
 | `presidente` (Governo) | **Duas matérias de relações exteriores, todo dia**: (1) **Brasil e China** (comércio, soja, minério, carne, investimentos, acordos, visitas, diplomacia, tecnologia) e (2) **Brasil e Estados Unidos** (tarifas, comércio, acordos, diplomacia, decisões da Casa Branca ou do Congresso americano que atingem o Brasil, câmbio e juros americanos quando afetam o Brasil). O título começa com **"Brasil e China:"** e **"Brasil e EUA:"**. Cada uma conta a notícia das últimas 24 horas sobre a relação entre os dois países; sem notícia nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu (nunca repita o assunto de ontem sem fato novo); sem nenhuma, não publique aquela. Só fatos confirmados por fonte oficial ou veículo de peso, tom neutro, **sem opinião nem rumor**. Assunto de saúde vai para `longevidade` e de imposto para `economia`, como nas outras matérias de Governo. | `foto` obrigatória, que **explique o assunto** (porto, navios, lavoura, fábrica, prédio da embaixada ou do Congresso; nunca só o retrato do presidente) |
 
@@ -159,8 +159,17 @@ O site desenha o quadro "Quanto custa ir" e soma o total. Valores em reais, **po
 
 Na matéria fixada, o campo `guerras` lista **todas** as guerras e conflitos armados em andamento. O **texto** dessa matéria é só uma abertura (400 a 900 caracteres: o que mudou no dia e de onde vem a lista), **sem repetir a lista por região**: o que se sabe de cada guerra vai no quadro dela, no campo `situacao`.
 
+Cada guerra leva o campo `tipo` (obrigatório), que é o filtro da tela:
+
+- `militar`: forças armadas de um país contra as de outro, ou operação militar de um país fora das suas fronteiras ou contra um território que não controla (ex.: Rússia e Ucrânia; EUA, Israel e Irã; Gaza; Israel e Hezbollah; Paquistão e Afeganistão).
+- `civil`: luta interna pelo poder ou pelo território de um país, mesmo com apoio de fora (ex.: Sudão, Iêmen, Mianmar, Somália, Etiópia, leste do Congo).
+- `insurgencia`: grupos armados, separatistas ou jihadistas contra o Estado, sem chegar a guerra civil (ex.: Sahel, Baluchistão, Nigéria, Colômbia, Camarões).
+- `crime`: cartéis, gangues e quadrilhas (ex.: México, Haiti, Equador).
+
+As **matérias do dia** em Mundo são só de guerras `militar`. O mapa continua listando **todas**.
+
 ```json
-{"nome": "Guerra na Ucrânia", "regiao": "Europa", "inicio": "24 de fevereiro de 2022", "paises": ["UKR", "RUS"], "lat": 48.5, "lon": 35.0,
+{"nome": "Guerra na Ucrânia", "tipo": "militar", "regiao": "Europa", "inicio": "24 de fevereiro de 2022", "paises": ["UKR", "RUS"], "lat": 48.5, "lon": 35.0,
  "situacao": "Invasão em larga escala da Rússia. Nesta semana, ataques com drones aos dois lados.",
  "lados": [{"nome": "Rússia", "mortos": "cerca de 200 mil a 250 mil militares"}, {"nome": "Ucrânia", "mortos": null}],
  "nota_mortos": "De onde vêm os números e o que entra neles.", "fonte": {"nome": "nome da fonte", "url": "https://..."}}

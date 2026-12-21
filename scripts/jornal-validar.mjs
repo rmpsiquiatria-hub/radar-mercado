@@ -59,6 +59,7 @@ function guerras(lista, e) {
   for (const [k, g] of lista.entries()) {
     const x = t => e(`guerra ${k + 1} (${g.nome || "?"}): ${t}`);
     if (!texto(g.nome, 3, 160) || !texto(g.regiao, 2, 60) || !texto(g.inicio, 4, 60)) x("precisa de nome, regiao e inicio");
+    if (!["militar", "civil", "insurgencia", "crime"].includes(g.tipo)) x("precisa de tipo: militar, civil, insurgencia ou crime");
     if (!texto(g.situacao, 10, 400)) x("precisa de situacao (como o conflito está hoje, até 400 caracteres)");
     if (!Array.isArray(g.paises) || !g.paises.length || g.paises.length > 12 || !g.paises.every(p => /^[A-Z]{3}$/.test(p))) x("paises: códigos ISO de 3 letras");
     if (!(Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180)) x("lat e lon em graus");
@@ -150,6 +151,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (m.secao === "musica" && !/morre|morte|morreu|luto|faleceu|fale[cç]/i.test(`${m.titulo} ${m.resumo || ""}`)) avisos.push(`${m.id}: Música só leva matéria de obituário (morte de músico); outra notícia não entra`);
   if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
+  if (m.secao === "guerras" && !m.fixada && m.tipo_guerra !== "militar") e('em Mundo a matéria do dia é só de guerra militar: "tipo_guerra": "militar" (se o assunto for guerra civil, insurgência ou crime organizado, tire a matéria)');
   if (m.secao !== "turismo" && /\*\*/.test(m.texto || "")) e("negrito (**) só em Turismo");
   if (m.secao === "turismo" && !/\*\*[^*\n]+\*\*/.test(m.texto || "")) avisos.push(`${m.id}: ponha em **negrito** o nome de cada lugar sugerido`);
 }
