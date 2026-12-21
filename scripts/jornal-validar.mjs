@@ -59,7 +59,8 @@ function guerras(lista, e) {
   for (const [k, g] of lista.entries()) {
     const x = t => e(`guerra ${k + 1} (${g.nome || "?"}): ${t}`);
     if (!texto(g.nome, 3, 160) || !texto(g.regiao, 2, 60) || !texto(g.inicio, 4, 60)) x("precisa de nome, regiao e inicio");
-    if (!["militar", "civil", "insurgencia", "crime"].includes(g.tipo)) x("precisa de tipo: militar, civil, insurgencia ou crime");
+    if (g.tipo === "crime") x("crime organizado não entra no jornal: tire da lista");
+    else if (!["militar", "civil", "insurgencia"].includes(g.tipo)) x("precisa de tipo: militar, civil ou insurgencia");
     if (!texto(g.situacao, 10, 400)) x("precisa de situacao (como o conflito está hoje, até 400 caracteres)");
     if (!Array.isArray(g.paises) || !g.paises.length || g.paises.length > 12 || !g.paises.every(p => /^[A-Z]{3}$/.test(p))) x("paises: códigos ISO de 3 letras");
     if (!(Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180)) x("lat e lon em graus");
