@@ -48,16 +48,55 @@ Faça os subagentes (ferramenta Agent) em paralelo, um por grupo abaixo, passand
 | `esportes` | **Uma notícia de cada outro esporte** em destaque no dia. Campo `esporte` obrigatório em todas as matérias da seção. | `foto` ou `ia` |
 | `esportes` | **Atletismo todos os dias** (`"esporte": "atletismo"`; o site tem o filtro fixo): uma notícia das últimas 24 horas (World Athletics, CBAt, a Confederação Brasileira de Atletismo, corridas de rua, maratonas). Sem notícia nova nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu. Triatlo continua em `outros`. | `foto` ou `ia` |
 | `esportes` | **Surfe todos os dias** (`"esporte": "surfe"`; o site tem o filtro fixo): o resultado ou a notícia mais importante das últimas 24 horas (circuito mundial da WSL, CBSurf, campeonatos no Brasil, ondas gigantes, brasileiros em destaque). Sem notícia nova nesse prazo, a mais recente dos últimos 7 dias que ainda não saiu; sem nenhuma, não publique. **Todo dia leva o campo `grafico` (tipo `tabela`) com o ranking atualizado da WSL**: colunas `["Pos.", "Surfista", "País", "Pontos"]` (o **país** do surfista, em português, como "Brasil", "Estados Unidos", "Austrália"), os 10 primeiros do ranking **da etapa mais recente concluída** (circuito masculino; se a matéria for do feminino, o feminino), copiados de uma página oficial **aberta por você** (worldsurfleague.com, rankings), com `titulo` dizendo a categoria e a etapa ("Ranking da WSL após a etapa de ...") e `nota` com a fonte e a data. Entressafra do circuito: o ranking final da temporada. | `foto` ou `ia` |
-| `musica` | **Só se houver:** a morte de um músico, cantor, compositor ou maestro **conhecido** (do Brasil ou do mundo) ocorrida ou anunciada nas últimas 24 horas. Uma matéria só, de **obituário**: quem foi, a trajetória e as obras mais conhecidas, a data e (se divulgada pela família ou pela imprensa) a causa, em tom respeitoso e **sem sensacionalismo** (nada de detalhes macabros, de especulação sobre a causa nem de rumor: só a morte **confirmada** pela família, pela assessoria ou por veículo de imprensa de peso). Título começa com o nome: "Morre Fulano, ...". Sem morte relevante nas últimas 24 horas, **não publique nada** nesta seção. Imagem: `foto` do Wikimedia Commons (o músico, se houver foto livre; senão um palco, um instrumento ou o gênero musical dele). Nunca `ia` (não se cria foto de pessoa real). | `foto` |
+| `musica` | **Falecimentos e prisões** de músicos, cantores, compositores e maestros conhecidos, do Brasil e do mundo (veja "Falecimentos e prisões"). Sem fato das últimas 24 horas, **não publique nada** nesta seção. | `foto` |
+| `filmes` | **Falecimentos e prisões** de atores, atrizes, diretores, roteiristas e produtores (veja "Falecimentos e prisões"), além das 8 indicações. | `foto` |
+| `esportes` | **Falecimentos e prisões** de atletas, ex-atletas, técnicos e dirigentes esportivos (veja "Falecimentos e prisões"). | `foto` |
+| `guerras` (Mundo) | **Falecimentos e prisões** de presidentes e ex-presidentes de qualquer país (veja "Falecimentos e prisões"). | `foto` |
+| `presidente` (Governo) | **Falecimentos e prisões** de políticos brasileiros do Executivo, do Legislativo e do Judiciário, de qualquer esfera (veja "Falecimentos e prisões"). | `foto` |
+| `investimentos` | **Oscilação brusca** de um índice: uma matéria por índice que aparecer em `node scripts/jornal-indices.mjs` (veja "Oscilações fortes"). Sem nenhum, não publique. | `ia` |
 | `turismo` | Um destino do mundo. O título traz **cidade e país**; campo `pais`. Veja o "Roteiro de turismo" abaixo. | `foto` obrigatória + uma foto de cada lugar no texto |
 | `moda` | **Duas** matérias sobre como se vestir hoje: uma para mulheres e outra para homens, levando em conta a estação no Brasil (**sem citar meteorologia**: veja "Moda: linguagem"). Campo **`publico`** obrigatório (`"feminino"` ou `"masculino"`) e `pecas` com 3 ou 4 peças citadas, **a principal em primeiro lugar** (o sistema faz uma foto de perto dela). Veja "Moda: quem assina" e "Fotos de Moda". | `ia`, uma por matéria |
 | `moda` (beleza) | **Duas** matérias de **beleza** (com o campo `publico`), todo dia: um produto de beleza **feminino** e um **masculino**, cada uma a partir de um estudo de dermatologia/cosmetologia no PubMed, **só sobre cosméticos vendidos sem receita** (veja "Beleza: estudo no PubMed"). Título começa com "Beleza feminina:" ou "Beleza masculina:". Campos `pecas` (3 ou 4 tipos de produto para procurar) e `grafico`. | `ia`, uma por matéria + `grafico` |
 | `guerras` (Mundo) | Uma matéria **fixada** (`"fixada": true`) "Guerras em andamento no mundo", com o campo `guerras` (veja abaixo) e um texto curto de abertura. | `foto` obrigatória |
-| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias, **todas sobre guerras militares** (veja "Mapa das guerras"), cada uma com `"tipo_guerra": "militar"`. **Não** escreva matéria sobre guerra civil nem insurgência (ficam só no mapa) e **nunca** sobre crime organizado (fora do jornal). | `foto` obrigatória |
+| `guerras` (Mundo) | As novidades do dia: 2 a 4 matérias, **todas sobre guerras militares** (veja "Mapa das guerras"), cada uma com `"tipo_guerra": "militar"`. **Não** escreva matéria sobre guerra civil nem insurgência (ficam só no mapa) e **nunca** sobre crime organizado (fora do jornal). Falecimento e prisão de presidente ou ex-presidente são matérias à parte (com `pessoa`, sem `tipo_guerra`). | `foto` obrigatória |
 | `presidente` (Governo) | Uma matéria do dia sobre o presidente do Brasil em exercício (confirme quem é), em assunto **que não seja saúde nem imposto**. **Tudo o que for de saúde vai para `longevidade`** (Saúde) e **tudo o que for de imposto vai para `economia`**, mesmo envolvendo o presidente ou o governo. | `foto` obrigatória, que **explique o assunto** (nunca só o retrato do presidente) |
 | `presidente` (Governo) | **Duas matérias de relações exteriores, todo dia**: (1) **Brasil e China** (comércio, soja, minério, carne, investimentos, acordos, visitas, diplomacia, tecnologia) e (2) **Brasil e Estados Unidos** (tarifas, comércio, acordos, diplomacia, decisões da Casa Branca ou do Congresso americano que atingem o Brasil, câmbio e juros americanos quando afetam o Brasil). O título começa com **"Brasil e China:"** e **"Brasil e EUA:"**. Cada uma conta a notícia das últimas 24 horas sobre a relação entre os dois países; sem notícia nesse prazo, a mais recente dos últimos 3 dias que ainda não saiu (nunca repita o assunto de ontem sem fato novo); sem nenhuma, não publique aquela. Só fatos confirmados por fonte oficial ou veículo de peso, tom neutro, **sem opinião nem rumor**. Assunto de saúde vai para `longevidade` e de imposto para `economia`, como nas outras matérias de Governo. | `foto` obrigatória, que **explique o assunto** (porto, navios, lavoura, fábrica, prédio da embaixada ou do Congresso; nunca só o retrato do presidente) |
 
 **Leis e atos do Diário Oficial não entram aqui**: o sistema já os traz do Radar de leis. Em **Investimentos** entram **só as matérias sobre estudos** e, em **Economia**, só os estudos e as **notícias de impostos** descritos abaixo: cotações, empresas e leis o sistema monta sozinho.
+
+### Falecimentos e prisões
+
+Pedido do administrador em 21/12/2026: **vale mesmo que a pauta não cite**. Cada uma dessas matérias leva o campo **`"pessoa": "falecimento"`** ou **`"pessoa": "prisao"`**.
+
+| Seção | De quem | Máximo por dia |
+|---|---|---|
+| `musica` | músicos, cantores, compositores, maestros | 4 |
+| `filmes` | atores, atrizes, diretores, roteiristas, produtores de cinema e TV | 4 |
+| `esportes` | atletas, ex-atletas, técnicos, dirigentes | 4 |
+| `guerras` | presidentes e ex-presidentes de qualquer país | 3 |
+| `presidente` | políticos brasileiros: presidente, vice, ministros, governadores, prefeitos, senadores, deputados, vereadores, ministros de tribunais superiores e magistrados | 5 |
+
+- **Só pessoas conhecidas** do público, e só fatos **das últimas 24 horas** (morte ocorrida ou anunciada; prisão feita). Sem fato, não publique. Não vale relembrar caso antigo sem novidade.
+- **Só o confirmado.** Falecimento: confirmado pela família, pela assessoria ou por veículo de imprensa de peso. Prisão: confirmada pela polícia, pela Justiça, pelo Ministério Público ou por veículo de peso. Nada de rumor.
+- **Prisão: presunção de inocência.** Escreva "preso por suspeita de", "acusado de", ou "condenado" só quando houver condenação. Diga o motivo informado pela autoridade, se a prisão é preventiva, temporária ou para cumprir pena, e o que disse a defesa (se não disse nada, informe). Não chame ninguém de criminoso nem afirme culpa. Não cite nome de vítima nem de menor de idade, nem detalhes que identifiquem vítima.
+- **Sem sensacionalismo** e sem detalhes macabros. Tom neutro com políticos de qualquer partido.
+- **Título:** "Morre Fulano, ..." ou "Fulano é preso ...".
+- **Imagem: sempre `foto` real** do Wikimedia Commons (a pessoa; sem foto livre, o lugar ou o tema, sem dar a entender que é a cena do fato). **Nunca `ia`.**
+- **Texto:** de 400 a 2.200 caracteres, com `resumo` e `fontes`, inclusive em `filmes` (aqui **sem** o campo `filme`).
+- Em `esportes`, preencha `esporte` com a modalidade da pessoa (nunca `mercado`) e **não** preencha `time` nem `times`: não conta na regra de uma matéria por clube.
+
+### Oscilações fortes (Investimentos)
+
+Todo dia rode `node scripts/jornal-indices.mjs`. Para **cada índice** que ele listar, escreva uma matéria em `investimentos` com o campo **`"indice"`** (o código que o script mostrou, por exemplo `"^BVSP"`), **sem** `estudo`:
+
+- **Título:** o nome do índice, a direção e o tamanho (ex.: "Ibovespa cai 3,1% nesta segunda").
+- **Texto:** quanto variou (de quanto para quanto), o que a imprensa e as fontes oficiais apontam como motivo (abra as páginas; se não houver motivo claro, diga isso) e o que o número quer dizer em palavras simples. **Sem recomendação de investimento** e sem previsão.
+- Confira o número em uma fonte independente antes de publicar. Se o script disser que não há oscilação brusca, não publique.
+- `imagem` do tipo `ia` e ao menos uma fonte.
+
+### Quem é quem do Executivo (Governo)
+
+`relatorios/jornal/governo.json` é a lista que o site mostra em Governo, "Quem é quem": presidente, vice e ministros, com cargo, partido, foto e salário. **Confira todo dia** se houve posse ou saída (Diário Oficial da União e https://www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-ministras/ministros-1) e, só quando mudar, atualize o arquivo e o campo `atualizado_em`. Toda filiação partidária tem de estar em fonte confiável; sem ela, omita `partido`. Foto só do Wikimedia Commons, com o crédito; sem foto livre, omita `foto`. Se o valor do subsídio mudar, atualize `salario`. **Em 5 de janeiro de 2027 toma posse um novo governo:** nesse dia, refaça a lista inteira.
 
 ### Fase do Brasileirão (Esportes)
 
@@ -275,7 +314,9 @@ Campos por seção:
 - `moda`: `"publico": "feminino"` ou `"masculino"` e `"pecas": [{"nome": "Calça pantalona de linho", "busca": "calça pantalona linho feminina"}]` (a `busca` é o que se digitaria no Mercado Livre).
 - `filmes`: `"filme": {"titulo_original": "Mission: Impossible - Rogue Nation", "titulo": "Missão: Impossível – Nação Secreta", "ano": 2015, "tipo": "filme" ou "serie", "servico": "Netflix" | "Prime Video" | "Disney+" | "Globoplay"}`. Para série, `ano` é o da estreia da primeira temporada.
 - `id`: único na edição, só letras minúsculas, números e hífen (ex.: `saude-1`, `pets-1`, `filme-netflix-2`, `bola-3`, `guerras-lista`). **Não mude o id de uma matéria já publicada.**
-- **Filmes**: só `id`, `secao`, `titulo`, `texto` e `filme`; sem `imagem` e `fontes`.
+- **Filmes** (indicações): só `id`, `secao`, `titulo`, `texto` e `filme`; sem `imagem` e `fontes`. Falecimento e prisão em `filmes` seguem o formato das outras matérias, com `pessoa`.
+- `pessoa`: `"falecimento"` ou `"prisao"` (veja "Falecimentos e prisões").
+- `investimentos` sobre oscilação de índice: `"indice": "^BVSP"`, sem `estudo`.
 - Todas as outras precisam de ao menos uma fonte e de imagem.
 
 ### Imagens: sempre realistas, e toda matéria com imagem

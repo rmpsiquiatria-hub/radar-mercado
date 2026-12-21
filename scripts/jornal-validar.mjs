@@ -89,7 +89,13 @@ for (const [k, m] of (ed.materias || []).entries()) {
   titulos.add(t);
   if (/<[a-z/!]/i.test(`${m.titulo} ${m.texto || ""}`)) e("sem HTML");
   if (/^##/m.test(m.texto || "")) e("sem subtítulos (##) no texto");
-  if (m.secao === "filmes") {
+  if (m.pessoa !== undefined && m.pessoa !== null) {
+    if (!["falecimento", "prisao"].includes(m.pessoa)) e('pessoa: "falecimento" ou "prisao"');
+    if (!["musica", "filmes", "esportes", "guerras", "presidente"].includes(m.secao)) e("falecimento e prisão só em Música, Filmes, Esportes, Mundo e Governo");
+    if (m.imagem?.tipo !== "foto") e("falecimento e prisão levam foto real (Wikimedia Commons), nunca imagem de IA");
+  }
+  if (m.indice !== undefined && m.indice !== null && !(m.secao === "investimentos" && texto(m.indice, 2, 12))) e("indice: o código do índice, só em Investimentos");
+  if (m.secao === "filmes" && !m.pessoa) {
     if (!texto(m.texto, 80, 2200)) e("texto de filme precisa ter de 80 a 2.200 caracteres");
     if (m.imagem || m.fontes?.length) e("filme não tem imagem nem fontes");
     const f = m.filme;
@@ -102,7 +108,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (!Array.isArray(m.fontes) || !m.fontes.length || m.fontes.length > 10) e("de 1 a 10 fontes");
   else for (const f of m.fontes) if (!texto(f.nome, 2, 200) || !https(f.url) || (f.data && !/^\d{4}-\d\d-\d\d$/.test(f.data))) e(`fonte inválida: ${JSON.stringify(f).slice(0, 160)}`);
   const i = m.imagem;
-  if (IA.includes(m.secao) || (FOTO_OU_IA.includes(m.secao) && i?.tipo === "ia")) {
+  if (!m.pessoa && (IA.includes(m.secao) || (FOTO_OU_IA.includes(m.secao) && i?.tipo === "ia"))) {
     if (i?.tipo !== "ia" || !texto(i.cena, 40, 700)) e("precisa de imagem do tipo ia, com cena de 40 a 700 caracteres");
   } else if (i?.tipo !== "foto") e("precisa de foto real (Wikimedia Commons)" + (FOTO_OU_IA.includes(m.secao) ? " ou cena do tipo ia" : ""));
   else {
@@ -111,7 +117,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
     if (i.legenda && !texto(i.legenda, 3, 200)) e("legenda com até 200 caracteres");
   }
   if (m.secao === "esportes" && !ESPORTES.includes(m.esporte)) e(`esporte deve ser um destes: ${ESPORTES.join(", ")}`);
-  if (m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && !clubesDe(m).length) e("futebol e mercado precisam do campo time (um clube) ou times (lista de clubes), como está na tabela do Brasileirão");
+  if (!m.pessoa && m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && !clubesDe(m).length) e("futebol e mercado precisam do campo time (um clube) ou times (lista de clubes), como está na tabela do Brasileirão");
   if (m.secao === "esportes" && m.times !== undefined && m.times !== null && !(Array.isArray(m.times) && m.times.length >= 1 && m.times.length <= 4 && m.times.every(x => texto(x, 2, 60)))) e("times deve ser uma lista de 1 a 4 clubes, cada um com 2 a 60 letras");
   if (m.secao === "turismo") {
     if (!texto(m.pais, 2, 60)) e("turismo precisa do campo pais");
@@ -139,7 +145,7 @@ for (const [k, m] of (ed.materias || []).entries()) {
   if (estudo && !m.grafico) e("matéria de estudo científico precisa do campo grafico");
   const imposto = m.secao === "economia" && m.tema === "impostos";
   if (m.tema && !imposto) e('tema só aceita "impostos", em Economia');
-  if (ESTUDOS.includes(m.secao) && !imposto) {
+  if (ESTUDOS.includes(m.secao) && !imposto && !m.indice) {
     const x = m.estudo;
     if (!x || !texto(x.onde, 2, 120) || !/^\d{4}-\d\d-\d\d$/.test(x.publicado_em || "") || typeof x.revisado !== "boolean") e("precisa do campo estudo {onde, publicado_em: AAAA-MM-DD, revisado: true|false}");
     else if (x.publicado_em > dia) e("estudo.publicado_em está no futuro");
@@ -149,10 +155,10 @@ for (const [k, m] of (ed.materias || []).entries()) {
     if (!(m.grafico?.tipo === "tabela" && m.grafico.linhas?.length >= 3)) avisos.push(`${m.id}: ${m.esporte} precisa do grafico tipo tabela com o ranking/classificação atualizado (top 10, de página oficial aberta por você)`);
     else if (!m.grafico.nota) avisos.push(`${m.id}: o ranking precisa da nota com a fonte e a data`);
   }
-  if (m.secao === "musica" && !/morre|morte|morreu|luto|faleceu|fale[cç]/i.test(`${m.titulo} ${m.resumo || ""}`)) avisos.push(`${m.id}: Música só leva matéria de obituário (morte de músico); outra notícia não entra`);
+  if (m.secao === "musica" && !m.pessoa) e('Música só leva falecimento ou prisão de músico: preencha "pessoa"');
   if (m.autor && !(texto(m.autor.nome, 2, 120) && wikimedia(m.autor.foto) && texto(m.autor.credito, 5, 200) && /wikimedia commons/i.test(m.autor.credito))) e("autor: nome, foto do Wikimedia Commons e crédito (ou omita)");
   if (m.secao === "guerras" && m.fixada) guerras(m.guerras, e);
-  if (m.secao === "guerras" && !m.fixada && m.tipo_guerra !== "militar") e('em Mundo a matéria do dia é só de guerra militar: "tipo_guerra": "militar" (se o assunto for guerra civil, insurgência ou crime organizado, tire a matéria)');
+  if (m.secao === "guerras" && !m.fixada && !m.pessoa && m.tipo_guerra !== "militar") e('em Mundo a matéria do dia é só de guerra militar: "tipo_guerra": "militar" (se o assunto for guerra civil, insurgência ou crime organizado, tire a matéria)');
   if (m.secao !== "turismo" && /\*\*/.test(m.texto || "")) e("negrito (**) só em Turismo");
   if (m.secao === "turismo" && !/\*\*[^*\n]+\*\*/.test(m.texto || "")) avisos.push(`${m.id}: ponha em **negrito** o nome de cada lugar sugerido`);
 }
@@ -160,7 +166,7 @@ const n = s => (ed.materias || []).filter(m => m.secao === s).length;
 // Esportes: no máximo uma matéria por clube na edição (futebol e mercado da bola juntos), mercado dos 8 dentro da matéria do clube,
 // uma matéria só para o mesmo jogo e nada repetido de dias anteriores.
 const chave = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(fc|ec|sc|clube|futebol|de|do|da)\b/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
-const doTime = (ed.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && clubesDe(m).length);
+const doTime = (ed.materias || []).filter(m => !m.pessoa && m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte) && clubesDe(m).length);
 const porTime = new Map();
 for (const m of doTime) for (const c of clubesDe(m)) porTime.set(chave(c), [...(porTime.get(chave(c)) || []), m]);
 for (const [, lista] of porTime) if (new Set(lista).size > 1) erros.push(`clube "${clubesDe(lista[0]).find(c => chave(c) === chave(clubesDe(lista[0])[0])) ?? clubesDe(lista[0])[0]}" está em ${new Set(lista).size} matérias (${[...new Set(lista)].map(m => m.id).join(", ")}): é no máximo uma por clube na edição; se for o mesmo jogo ou assunto, junte numa matéria só com o campo times`);
@@ -175,7 +181,7 @@ const RUMOR = /\brumor(es)?\b|\bboatos?\b|especula/i;
 const ABERTO = /(^|\s)(sonda(m|gem)?|sondou|interesse|interessad[oa]|na mira|mira|negocia(m|ndo)?|negocia[çc](ão|ões)|conversas?|pode(m)?|poderá|perto de|próximo de|a caminho|avalia(m)?|cogita(m)?|monitora(m)?|encaminha(m|d[oa])?|aguarda(m)?|deve(m)?|quer(em)?|tenta(m)?|estuda(m)?|prepara(m)? (uma )?proposta|faz(em)? proposta|alvo)(?=$|[\s,.;:!?)])/i;
 const serieA = fase?.serie_a ?? (entressafra ? null : fase?.teams ?? (tabela.length ? tabela : null));
 const mesmoClube = (a, b) => { const x = chave(a), y = chave(b); return !!x && !!y && (x.startsWith(y) || y.startsWith(x) || (x.split(" ")[0].length >= 4 && x.split(" ")[0] === y.split(" ")[0])); };
-for (const m of (ed.materias || []).filter(x => x.secao === "esportes")) {
+for (const m of (ed.materias || []).filter(x => x.secao === "esportes" && !x.pessoa)) {
   if (RUMOR.test(m.titulo || "")) erros.push(`${m.id}: Esportes não publica rumor`);
   if (m.esporte !== "mercado") continue;
   if (ABERTO.test(m.titulo || "")) erros.push(`${m.id}: mercado da bola só com contratação, transferência ou demissão já efetivada (o título fala de negócio em aberto)`);
@@ -205,8 +211,8 @@ const repetida = (novo, velho, clubes) => { const s = parecido(novo, velho); ret
 const antes = (await readdir(new URL("../relatorios/jornal/edicoes/", import.meta.url)).catch(() => [])).filter(f => f.endsWith(".json") && f.slice(0, 10) < dia).sort().slice(-3);
 for (const nome of antes) {
   const velha = JSON.parse(await readFile(new URL(`../relatorios/jornal/edicoes/${nome}`, import.meta.url), "utf8").catch(() => "{}") || "{}");
-  for (const v of (velha.materias || []).filter(m => m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte)))
-    for (const m of (ed.materias || []).filter(x => x.secao === "esportes" && ["futebol", "mercado"].includes(x.esporte)))
+  for (const v of (velha.materias || []).filter(m => !m.pessoa && m.secao === "esportes" && ["futebol", "mercado"].includes(m.esporte)))
+    for (const m of (ed.materias || []).filter(x => !x.pessoa && x.secao === "esportes" && ["futebol", "mercado"].includes(x.esporte)))
       if (repetida(m.titulo, v.titulo, clubesDe(m))) erros.push(`${m.id}: parece repetir "${v.titulo}" de ${velha.data}; o assunto de ontem não volta: só escreva se houve fato novo (resultado, anúncio oficial) e conte só o fato novo`);
 }
 // Esportes: nada de edição só com estádios.
@@ -219,7 +225,7 @@ if (n("presidente")) {
 }
 // Investimentos: um estudo de finanças por dia (até a versão 1.0.204 do site, era só aos domingos).
 const faltam = SECOES.filter(s => !n(s));
-const estudosDe = s => (ed.materias || []).filter(m => m.secao === s && m.tema !== "impostos").length;
+const estudosDe = s => (ed.materias || []).filter(m => m.secao === s && m.tema !== "impostos" && !m.indice).length;
 if (estudosDe("investimentos") > 1 || estudosDe("economia") > 1) avisos.push("o combinado é um estudo por seção");
 if (n("economia") - estudosDe("economia") > 5) avisos.push("no máximo 5 notícias de impostos");
 if (faltam.length) avisos.push("seções sem matéria: " + faltam.join(", "));
@@ -233,6 +239,13 @@ if (n("moda") !== 4) avisos.push(`Moda tem ${n("moda")} matéria(s); o combinado
 const estudosSaude = (ed.materias || []).filter(m => m.secao === "longevidade" && (m.fontes || []).some(f => /pubmed/i.test(f.url || ""))).length;
 if (estudosSaude < 2) avisos.push(`Saúde tem ${estudosSaude} estudo(s) de longevidade; o combinado são pelo menos 2 por dia`);
 if (!(ed.materias || []).some(m => m.secao === "guerras" && m.fixada)) avisos.push("falta a lista fixada das guerras em Mundo");
+// Quem é quem do Executivo: a lista que o site mostra em Governo.
+const governo = await readFile(new URL("../relatorios/jornal/governo.json", import.meta.url), "utf8").then(JSON.parse).catch(x => (x.code === "ENOENT" ? null : (erros.push("governo.json não é um JSON válido"), null)));
+if (governo) {
+  if (!Array.isArray(governo.membros) || governo.membros.length < 30 || governo.membros.length > 80) erros.push("governo.json: a lista de membros precisa ter de 30 a 80 nomes");
+  else for (const g of governo.membros) if (!texto(g.nome, 3, 120) || !texto(g.cargo, 3, 200) || (g.partido && !texto(g.partido, 1, 40)) || (g.foto && !(wikimedia(g.foto.url) && texto(g.foto.credito, 3, 220)))) erros.push(`governo.json: confira "${g.nome || "sem nome"}" (nome, cargo, partido e foto do Wikimedia com crédito)`);
+  if (!(governo.salario?.valor > 0)) erros.push("governo.json: falta salario.valor");
+}
 if (erros.length) { console.error("Problemas:\n- " + erros.join("\n- ")); process.exit(1); }
 for (const a of avisos) console.log("Aviso:", a);
 console.log(`ok: ${ed.materias.length} matérias em ${dia} (${SECOES.map(s => `${s} ${n(s)}`).join(", ")})`);
