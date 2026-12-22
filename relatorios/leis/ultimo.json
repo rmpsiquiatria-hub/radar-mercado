@@ -1,52 +1,105 @@
 {
- "data": "2026-12-18",
- "gerado_em": "2026-12-19T05:15:00-03:00",
+ "data": "2026-12-21",
+ "gerado_em": "2026-12-22T05:12:00-03:00",
  "resumo": {
-  "federal": "A coleta do Diário Oficial da União deste dia falhou (índice sem dados), então não há análise federal. O sistema tenta de novo nos próximos dias.",
-  "estadual": "A coleta do Diário Oficial do Rio Grande do Sul deste dia falhou (erro de conexão), então não há análise estadual.",
-  "municipal": "Lajeado publicou dois decretos de crédito suplementar, de valores pequenos, sem mudança de regras para a população."
+  "federal": "A coleta do Diário Oficial da União falhou neste dia (índice do DOU sem dados), então não há análise federal. O programa tenta de novo nos próximos dias e a parte federal será recuperada depois.",
+  "estadual": "A edição do Rio Grande do Sul teve poucas normas gerais. O destaque é a regra da Secretaria de Habitação para regularizar e dar título a assentados da reforma agrária estadual. A AGERGS abriu consultas públicas sobre a concessão Caminhos da Serra Gaúcha e o saneamento, e o CONSEMA divulgou uma ordem judicial sobre construções em áreas de preservação permanente rurais. A saúde pactuou novo plano de cirurgias eletivas.",
+  "municipal": "A coleta do Diário Oficial de Lajeado falhou (HTTP 403), então não há análise municipal neste dia."
  },
  "destaques": [
   {
-   "id": "laj-2712-1",
-   "relevancia": "media",
-   "area": "fazenda",
+   "id": "rs-1518525",
+   "relevancia": "alta",
+   "area": "saude",
    "temas": [
-    "orçamento"
+    "saúde",
+    "SUS"
    ],
-   "o_que_muda": "A prefeitura abre crédito extra de R$ 51.000,00 no orçamento de 2026 para pagar sentenças judiciais. O dinheiro é remanejado de outra linha da mesma Procuradoria-Geral.",
-   "quem_afeta": "Contas públicas do município; ninguém precisa fazer nada.",
-   "vigencia": "Na publicação (18/12/2026).",
-   "esfera": "municipal",
-   "titulo": "DECRETO Nº 14.490, DE 18 DE DEZEMBRO DE 2026.",
-   "orgao": "Prefeitura de Lajeado",
-   "tipo": "DECRETO",
-   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
-   "fonte": "DOM Lajeado ed. 2712"
+   "o_que_muda": "A Comissão Intergestores do RS aprovou um novo Plano Estadual de Redução de Filas para cirurgias eletivas em 2026. O estado tem R$ 124,3 milhões do Ministério da Saúde para o programa e novos hospitais e prestadores foram habilitados.",
+   "quem_afeta": "Pacientes na fila de cirurgias eletivas do SUS, hospitais, prestadores credenciados e secretarias municipais de saúde.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO Nº 729/26 - CIB/RS",
+   "orgao": "Assessoria de Gestão e Planejamento",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518525",
+   "fonte": "DOE-RS"
   },
   {
-   "id": "laj-2712-2",
+   "id": "rs-1518714",
    "relevancia": "media",
-   "area": "fazenda",
+   "area": "outros",
    "temas": [
-    "orçamento",
-    "obras"
+    "reforma agrária",
+    "terra"
    ],
-   "o_que_muda": "A prefeitura abre crédito extra de R$ 7.588,00 para obras e melhorias em ginásios, parques, praças e jardins, usando superávit financeiro de 2026.",
-   "quem_afeta": "Frequentadores de praças e parques de Lajeado, indiretamente; sem efeito direto.",
-   "vigencia": "Na publicação (18/12/2026).",
-   "esfera": "municipal",
-   "titulo": "DECRETO Nº 14.491, DE 18 DE DEZEMBRO DE 2026.",
-   "orgao": "Prefeitura de Lajeado",
-   "tipo": "DECRETO",
-   "url": "https://www.lajeado.rs.gov.br/servico/704084/4975?titulo=Di%C3%A1rio+Oficial+Eletr%C3%B4nico",
-   "fonte": "DOM Lajeado ed. 2712"
+   "o_que_muda": "Define os passos para regularizar ocupantes e dar título a beneficiários de lotes em assentamentos estaduais da reforma agrária. A distribuição começa com um Termo de Concessão de Uso gratuito e depois pode virar Título de Domínio. O título não pode ficar em nome de pessoa jurídica, e lotes não podem ser divididos abaixo da fração mínima.",
+   "quem_afeta": "Famílias assentadas e candidatas a lotes em assentamentos estaduais do RS. Não vale para assentamentos compartilhados com o INCRA.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA SEHAB Nº 08/2026",
+   "orgao": "GABINETE",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518714",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1518540",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "meio ambiente"
+   ],
+   "o_que_muda": "Por decisão da Justiça (liminar), o estado não pode usar o art. 2º da Resolução CONSEMA 481/2022 para regularizar casas, casas de lazer ou de veraneio construídas depois de 22/07/2008 em áreas de preservação permanente rurais.",
+   "quem_afeta": "Proprietários rurais com construções em APP e profissionais de licenciamento ambiental.",
+   "vigencia": "Enquanto durar a liminar",
+   "esfera": "estadual",
+   "titulo": "O CONSELHO ESTADUAL DO MEIO AMBIENTE - CONSEMA, em cumprimento à decisão liminar proferida nos autos da Ação Civil Pública nº 5213006-35.2026.8.21.0001/RS, TORNA PÚBLICO que foi deferida parcialmente ",
+   "orgao": "Gabinete",
+   "tipo": "Atos Administrativos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518540",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1518609",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "pedágio",
+    "concessões"
+   ],
+   "o_que_muda": "A AGERGS abriu consulta pública, de 23/12/2026 a 13/01/2027, sobre o reequilíbrio financeiro das obras da concessão Caminhos da Serra Gaúcha após a calamidade das enchentes. A audiência pública on-line será em 13/01/2027, às 14h.",
+   "quem_afeta": "Usuários das rodovias da concessão e interessados em tarifas de pedágio.",
+   "vigencia": "Consulta de 23/12/2026 a 13/01/2027",
+   "esfera": "estadual",
+   "titulo": "Consulta Pública nº 11/2026 e Audiência Pública nº 11/2026",
+   "orgao": "Conselho-Superior",
+   "tipo": "Diversos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518609",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1518608",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "saneamento"
+   ],
+   "o_que_muda": "A AGERGS reabriu o prazo da Consulta Pública 10/2026 sobre a agenda regulatória de saneamento de 2027-2028. As contribuições valem de 23/12/2026 a 13/01/2027.",
+   "quem_afeta": "Empresas de saneamento, municípios e cidadãos que queiram opinar.",
+   "vigencia": "De 23/12/2026 a 13/01/2027",
+   "esfera": "estadual",
+   "titulo": "REABERTURA DO PRAZO DA CONSULTA PÚBLICA Nº 10/2026",
+   "orgao": "Conselho-Superior",
+   "tipo": "Diversos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518608",
+   "fonte": "DOE-RS"
   }
  ],
  "demais": {
-  "federal": "Sem dados: fonte falhou.",
-  "estadual": "Sem dados: fonte falhou.",
-  "municipal": "Nada além dos dois decretos."
+  "federal": "Sem dados: a coleta federal falhou.",
+  "estadual": "O restante foi de atos sem regra geral: portarias de pessoal e de comissões, prorrogação de sindicâncias, designação de fiscais de contratos, delegações do Governador para convênios, notificações de trânsito do DAER, resoluções individuais da AGERGS, aposentadorias e a lista do índice de alfabetização das escolas (SEDUC).",
+  "municipal": "Sem dados: a coleta de Lajeado falhou."
  },
  "fontes": {
   "federal": {
@@ -54,22 +107,20 @@
    "erro": "índice do DOU sem dados (do1)"
   },
   "estadual": {
-   "ok": false,
-   "erro": "fetch failed"
+   "ok": true,
+   "atos": 120,
+   "lista": 250,
+   "publicados": 406
   },
   "municipal": {
-   "ok": true,
-   "atos": 2,
-   "lista": 0,
-   "edicoes": [
-    "2712 (Normal)"
-   ]
+   "ok": false,
+   "erro": "HTTP 403"
   }
  },
- "coletado_em": "2026-12-19T03:08:32.488Z",
+ "coletado_em": "2026-12-22T04:53:08.237Z",
  "totais": {
   "federal": 0,
-  "estadual": 0,
-  "municipal": 2
+  "estadual": 370,
+  "municipal": 0
  }
 }
