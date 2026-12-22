@@ -121,7 +121,7 @@ const closeDay = TF === "diario" && lastCandle ? ddmm(lastCandle) : null;
 const datesBox = `<table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;margin:10px 0 0;background:#f4f6f8;border-radius:8px">
     <tr><td colspan="2" style="padding:10px 14px 4px"><b>📅 Que período cada análise usa</b></td></tr>
     ${closeDay ? `<tr><td colspan="2" style="padding:0 14px 6px">Em resumo: este e-mail mostra o mercado <b>como ele fechou em ${closeDay}</b>. Ele é montado entre 6h e 7h15, antes da abertura da bolsa, então nada do pregão de hoje entra aqui.</td></tr>` : ""}
-    <tr><td style="padding:3px 14px;vertical-align:top;width:42%;color:#0f766e"><b>Fundamentalista</b></td><td style="padding:3px 14px 3px 0">a <b>última recomendação que cada casa publicou</b> até as 6h de ${researchDay} (a maioria é de dias ou semanas antes; poucas publicam algo novo antes das 6h) · indicadores (P/L, dividendos etc.) calculados com o <b>preço de fechamento${closeDay ? ` de ${closeDay}` : " do pregão anterior"}</b> e o <b>último balanço trimestral</b> de cada empresa · mudanças de recomendação dos <b>últimos 7 dias</b></td></tr>
+    <tr><td style="padding:3px 14px;vertical-align:top;width:42%;color:#0f766e"><b>Fundamentalista</b></td><td style="padding:3px 14px 3px 0">a <b>última recomendação que cada casa publicou</b> até as 6h de ${researchDay} (a maioria é de dias ou semanas antes; poucas publicam algo novo antes das 6h) · indicadores (P/L, dividendos etc.) calculados com o <b>preço de fechamento${closeDay ? ` de ${closeDay}` : " do pregão anterior"}</b> e o <b>último balanço trimestral</b> de cada empresa</td></tr>
     <tr><td style="padding:3px 14px 10px;vertical-align:top;color:#6d28d9"><b>Técnica (gráfico ${FRAME_LABEL[TF].toLowerCase()})</b></td><td style="padding:3px 14px 10px 0">fotografia do gráfico no fim <b>${techDa}</b>, o último candle já fechado. A tendência compara o preço com as médias de 50 e 200 ${{ diario: "pregões", semanal: "semanas", mensal: "meses" }[TF]}; cruzamentos contam se aconteceram ${{ diario: "nos últimos 5 pregões", semanal: "nas últimas 3 semanas", mensal: "nos últimos 2 meses" }[TF]}.</td></tr>
   </table>`;
 const h2 = t => `<h2 style="font-size:17px;margin:26px 0 8px;padding-bottom:6px;border-bottom:2px solid ${LINE}">${t}</h2>`;
@@ -214,12 +214,6 @@ function convTable(list) {
         <div style="font-size:13px"><span style="color:#0f766e">📊 ${esc(s.why[0])}</span><br><span style="color:#6d28d9">📈 tendência ${esc(t.tendencia)}${ev.length ? " · " + esc(ev.map(x => x.texto).join(" · ")) : ""}</span></div></td></tr>`; }).join("")}</table>`;
 }
 
-function changesSection() {
-  const all = emps.flatMap(e => (e.mudancas || []).map(m => [e, m])).sort((a, b) => b[1].data.localeCompare(a[1].data));
-  if (!all.length) return hint("Nenhuma mudança relevante noticiada nos últimos 7 dias.");
-  return porMercado(all, ([e]) => e, all => `<ul style="margin:0;padding-left:18px;font-size:14px">${all.map(([e, m]) => `<li style="margin:4px 0">${link(e)}${DESC[e.ticker] ? ` <span style="color:${MUTED};font-size:12px">(${esc(DESC[e.ticker])})</span>` : ""} — ${esc(m.descricao)} <span style="color:${MUTED}">(${esc(m.fonte)}, ${dateBR(m.data, { day: "2-digit", month: "2-digit" })})</span></li>`).join("")}</ul>`);
-}
-
 function overviewTable() {
   // Only the assets where both analyses point the same way: buy side first, then sell side.
   const rows = [...convBuy, ...convSell].map(([e]) => e);
@@ -258,9 +252,6 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
   ${signalRows(warnsNew, "atencao")}
 
   ${sairam.length ? `${h2(`⚪ Deixaram de ter sinal (${sairam.length})`)}${hint("Tinham sinal no relatório anterior e hoje não têm nenhum (mudou a recomendação de alguma casa, um indicador ou a notícia).")}<ul style="margin:0;padding-left:18px;font-size:14px">${sairam.map(p => `<li style="margin:4px 0">${link(p)} ${esc(p.nome)} — era ${KIND_TXT[prevKind.get(p.ticker)]}, agora sem sinal${sig.some(([e]) => e.ticker === p.ticker) ? "" : " (saiu do relatório)"}</li>`).join("")}</ul>` : ""}
-
-  ${h2("📰 Mudanças recentes nas recomendações (7 dias)")}
-  ${changesSection()}
 
   <div style="margin:30px 0 0;padding:10px 14px;border-radius:8px;background:#6d28d9;color:#ffffff;font-weight:700;font-size:16px">📈 PARTE 2 · ANÁLISE TÉCNICA · gráfico ${FRAME_LABEL[TF].toLowerCase()} · ${techPeriod}</div>
   ${techSection(TF)}
