@@ -1,126 +1,145 @@
 {
- "data": "2026-12-21",
- "gerado_em": "2026-12-22T05:12:00-03:00",
+ "data": "2026-12-22",
+ "gerado_em": "2026-12-23T08:15:00-03:00",
  "resumo": {
-  "federal": "A coleta do Diário Oficial da União falhou neste dia (índice do DOU sem dados), então não há análise federal. O programa tenta de novo nos próximos dias e a parte federal será recuperada depois.",
-  "estadual": "A edição do Rio Grande do Sul teve poucas normas gerais. O destaque é a regra da Secretaria de Habitação para regularizar e dar título a assentados da reforma agrária estadual. A AGERGS abriu consultas públicas sobre a concessão Caminhos da Serra Gaúcha e o saneamento, e o CONSEMA divulgou uma ordem judicial sobre construções em áreas de preservação permanente rurais. A saúde pactuou novo plano de cirurgias eletivas.",
-  "municipal": "A coleta do Diário Oficial de Lajeado falhou (HTTP 403), então não há análise municipal neste dia."
+  "federal": "Não foi possível ler o Diário Oficial da União deste dia (a coleta falhou: fetch failed). A parte federal será recuperada em dias seguintes, se o programa conseguir baixar.",
+  "estadual": "O destaque do Rio Grande do Sul é a nova regra da Secretaria da Segurança Pública para o uso de reconhecimento facial em câmeras de vias públicas. Também saíram regras da Receita Estadual sobre o Acordo Gaúcho (transação de dívidas de impostos) e sobre o ICMS (estoques e empresas excluídas do Simples Nacional).",
+  "municipal": "Não foi possível ler o Diário Oficial de Lajeado neste dia (a coleta falhou: HTTP 403). Não dá para dizer se houve publicação."
  },
  "destaques": [
   {
-   "id": "rs-1518525",
+   "id": "rs-1518737",
    "relevancia": "alta",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "dívida ativa"
+   ],
+   "o_que_muda": "Define como empresas e pessoas que devem ICMS ao Estado podem propor um acordo individual (transação) para quitar a dívida, com reduções, parcelamento e uso de compensações limitadas a 60% do valor. A Receita Estadual cuida das dívidas em cobrança administrativa e a Procuradoria-Geral das em cobrança judicial. O acordo não é um direito: depende de análise do Estado.",
+   "quem_afeta": "Contribuintes com débitos de ICMS (administrativos ou judiciais) no RS e seus contadores.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO CONJUNTA Nº 02, de 18 de dezembro 2026",
+   "orgao": "Receita Estadual",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518737",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1513363",
+   "relevancia": "alta",
+   "area": "outros",
+   "temas": [
+    "segurança pública",
+    "privacidade"
+   ],
+   "o_que_muda": "Substitui a norma de 2021 e fixa regras para o reconhecimento facial por inteligência artificial nas câmeras de vias públicas, só para achar pessoas desaparecidas, recapturar foragidos e cumprir mandados de prisão. Proíbe monitorar a população em geral, inferir emoções e perfilar pessoas por raça, cor ou gênero. Alertas descartados têm imagens e dados biométricos apagados em até 90 dias.",
+   "quem_afeta": "Pessoas que circulam em locais com câmeras de videomonitoramento no RS; policiais que atendem os alertas.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA SSP Nº 02/2026",
+   "orgao": "Gabinete do Secretário",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1513363",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1518011",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "ICMS",
+    "substituição tributária"
+   ],
+   "o_que_muda": "Detalha como as empresas informam, no arquivo fiscal (EFD), o inventário de mercadorias que saíram da substituição tributária do ICMS para recuperar crédito. Se houver erro ou pendência, a apropriação das parcelas do crédito fica suspensa até a correção.",
+   "quem_afeta": "Empresas do RS com mercadorias excluídas da substituição tributária, e seus contadores.",
+   "vigencia": "Na publicação, com efeitos a partir de 1º/01/2027.",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA RE Nº 100/26",
+   "orgao": "Receita Estadual",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518011",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1517610",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "ICMS",
+    "Simples Nacional"
+   ],
+   "o_que_muda": "Define como a empresa excluída do Simples Nacional (ou que passou do limite de receita) registra, na EFD, o crédito presumido de ICMS (7% das operações e 10% dos serviços de comunicação) e o inventário de estoque. Só orienta o preenchimento; os percentuais já constavam do regulamento.",
+   "quem_afeta": "Empresas desenquadradas do Simples Nacional no RS e seus contadores.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA RE Nº 101/26",
+   "orgao": "Receita Estadual",
+   "tipo": "Instruções Normativas",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1517610",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1519160",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "segurança pública"
+   ],
+   "o_que_muda": "Regulamenta a Gestão Estatística de Segurança Pública (GESeg), criada pela Lei 16.614/2026 (Programa RS Seguro), e define como instituições pedem e recebem acesso ao sistema de dados criminais.",
+   "quem_afeta": "Órgãos de segurança, justiça e servidores que usam dados do sistema GESeg.",
+   "vigencia": "",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO CONJUNTA Nº 001, DE 18 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1519160",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1518839",
+   "relevancia": "media",
    "area": "saude",
    "temas": [
     "saúde",
     "SUS"
    ],
-   "o_que_muda": "A Comissão Intergestores do RS aprovou um novo Plano Estadual de Redução de Filas para cirurgias eletivas em 2026. O estado tem R$ 124,3 milhões do Ministério da Saúde para o programa e novos hospitais e prestadores foram habilitados.",
-   "quem_afeta": "Pacientes na fila de cirurgias eletivas do SUS, hospitais, prestadores credenciados e secretarias municipais de saúde.",
-   "vigencia": "",
+   "o_que_muda": "Aprova a desabilitação de 10 leitos de UTI adulto tipo II da Fundação Hospitalar Getúlio Vargas, em Sapucaia do Sul, e pede ao Ministério da Saúde que os retire do cadastro do hospital.",
+   "quem_afeta": "Pacientes e gestores de saúde da região de Sapucaia do Sul.",
+   "vigencia": "Na publicação.",
    "esfera": "estadual",
-   "titulo": "RESOLUÇÃO Nº 729/26 - CIB/RS",
+   "titulo": "RESOLUÇÃO Nº 744/26 - CIB/RS",
    "orgao": "Assessoria de Gestão e Planejamento",
    "tipo": "Resoluções",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518525",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1518714",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "reforma agrária",
-    "terra"
-   ],
-   "o_que_muda": "Define os passos para regularizar ocupantes e dar título a beneficiários de lotes em assentamentos estaduais da reforma agrária. A distribuição começa com um Termo de Concessão de Uso gratuito e depois pode virar Título de Domínio. O título não pode ficar em nome de pessoa jurídica, e lotes não podem ser divididos abaixo da fração mínima.",
-   "quem_afeta": "Famílias assentadas e candidatas a lotes em assentamentos estaduais do RS. Não vale para assentamentos compartilhados com o INCRA.",
-   "vigencia": "",
-   "esfera": "estadual",
-   "titulo": "INSTRUÇÃO NORMATIVA SEHAB Nº 08/2026",
-   "orgao": "GABINETE",
-   "tipo": "Instruções Normativas",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518714",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1518540",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "meio ambiente"
-   ],
-   "o_que_muda": "Por decisão da Justiça (liminar), o estado não pode usar o art. 2º da Resolução CONSEMA 481/2022 para regularizar casas, casas de lazer ou de veraneio construídas depois de 22/07/2008 em áreas de preservação permanente rurais.",
-   "quem_afeta": "Proprietários rurais com construções em APP e profissionais de licenciamento ambiental.",
-   "vigencia": "Enquanto durar a liminar",
-   "esfera": "estadual",
-   "titulo": "O CONSELHO ESTADUAL DO MEIO AMBIENTE - CONSEMA, em cumprimento à decisão liminar proferida nos autos da Ação Civil Pública nº 5213006-35.2026.8.21.0001/RS, TORNA PÚBLICO que foi deferida parcialmente ",
-   "orgao": "Gabinete",
-   "tipo": "Atos Administrativos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518540",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1518609",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "pedágio",
-    "concessões"
-   ],
-   "o_que_muda": "A AGERGS abriu consulta pública, de 23/12/2026 a 13/01/2027, sobre o reequilíbrio financeiro das obras da concessão Caminhos da Serra Gaúcha após a calamidade das enchentes. A audiência pública on-line será em 13/01/2027, às 14h.",
-   "quem_afeta": "Usuários das rodovias da concessão e interessados em tarifas de pedágio.",
-   "vigencia": "Consulta de 23/12/2026 a 13/01/2027",
-   "esfera": "estadual",
-   "titulo": "Consulta Pública nº 11/2026 e Audiência Pública nº 11/2026",
-   "orgao": "Conselho-Superior",
-   "tipo": "Diversos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518609",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1518608",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "saneamento"
-   ],
-   "o_que_muda": "A AGERGS reabriu o prazo da Consulta Pública 10/2026 sobre a agenda regulatória de saneamento de 2027-2028. As contribuições valem de 23/12/2026 a 13/01/2027.",
-   "quem_afeta": "Empresas de saneamento, municípios e cidadãos que queiram opinar.",
-   "vigencia": "De 23/12/2026 a 13/01/2027",
-   "esfera": "estadual",
-   "titulo": "REABERTURA DO PRAZO DA CONSULTA PÚBLICA Nº 10/2026",
-   "orgao": "Conselho-Superior",
-   "tipo": "Diversos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518608",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1518839",
    "fonte": "DOE-RS"
   }
  ],
  "demais": {
-  "federal": "Sem dados: a coleta federal falhou.",
-  "estadual": "O restante foi de atos sem regra geral: portarias de pessoal e de comissões, prorrogação de sindicâncias, designação de fiscais de contratos, delegações do Governador para convênios, notificações de trânsito do DAER, resoluções individuais da AGERGS, aposentadorias e a lista do índice de alfabetização das escolas (SEDUC).",
-  "municipal": "Sem dados: a coleta de Lajeado falhou."
+  "federal": "Sem dados: o DOU não foi lido.",
+  "estadual": "Cerca de 70 outros atos: súmulas de contratos e convênios, designações de fiscais de contrato, notificações do DAER e de defesa vegetal, decisões de vigilância sanitária, revisões de proventos, deliberações do Conselho Estadual de Educação sobre cursos de escolas específicas e uma resolução da CIB/RS repassando R$ 1 milhão a um hospital de Farroupilha.",
+  "municipal": "Sem dados: o diário de Lajeado não foi lido."
  },
  "fontes": {
   "federal": {
    "ok": false,
-   "erro": "índice do DOU sem dados (do1)"
+   "erro": "fetch failed (do1)"
   },
   "estadual": {
    "ok": true,
-   "atos": 120,
+   "atos": 78,
    "lista": 250,
-   "publicados": 406
+   "publicados": 354
   },
   "municipal": {
    "ok": false,
    "erro": "HTTP 403"
   }
  },
- "coletado_em": "2026-12-22T04:53:08.237Z",
+ "coletado_em": "2026-12-23T04:03:03.056Z",
  "totais": {
   "federal": 0,
-  "estadual": 370,
+  "estadual": 328,
   "municipal": 0
  }
 }
