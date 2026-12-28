@@ -1,6 +1,6 @@
 {
  "data": "2026-12-28",
- "gerado_em": "2026-12-28T09:10:52.044Z",
+ "gerado_em": "2026-12-28T19:17:46.224Z",
  "pesquisa_data": "2026-12-28",
  "indicadores_data": "2026-12-28",
  "resumo_mercado": "O Ibovespa subiu 0,63% e fechou a 166.987 pontos em 23/12, último pregão antes do Natal (B3 fechada em 24 e 25/12, volta hoje); Money Times e Brasil 61 citam a equipe econômica anunciada por Trabuco, o IPCA-15 de 0,67% em dezembro e ganhos de bancos, Petrobras e Vale. O dólar fechou a R$ 5,6452 (-0,23%) em 24/12. Em 24/12, em sessão reduzida, o S&P 500 subiu 0,71% (7.430,93), o Dow Jones 0,86% (50.539,15) e o Nasdaq 0,63% (25.187,15); a AP não aponta causa específica e a NYSE fechou em 25/12. Hoje, Xangai cai 0,11% (3.553,67) e o Hang Seng 1,38% (22.383,55). Na China, o NBS informou em 27/12 que o lucro industrial subiu 14,8% em 11 meses, com 4,9% só em novembro, puxado por eletrônicos e alta tecnologia.",
@@ -149,24 +149,24 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 43.82,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 39.23,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 41.7195,
-      "mms21": 39.7623,
-      "mms50": 32.2373,
-      "mms200": 22.9754
+      "mme9": 41.2216,
+      "mms21": 40.1782,
+      "mms50": 32.4853,
+      "mms200": 23.0958
      },
-     "ifr14": 58.4,
+     "ifr14": 51.5,
      "macd": {
-      "macd": 2.9724,
-      "sinal": 3.3488,
-      "histograma": -0.3763
+      "macd": 2.5908,
+      "sinal": 3.1972,
+      "histograma": -0.6064
      },
-     "suporte": 29.6505,
+     "suporte": 33.1553,
      "resistencia": 50.85,
      "candles": [],
      "cruzamentos": [],
@@ -574,36 +574,36 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 57.6,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 55.1,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": -1,
      "medias": {
-      "mme9": 69.7444,
-      "mms21": 67.921,
-      "mms50": 68.084,
-      "mms200": 51.1205
+      "mme9": 66.8155,
+      "mms21": 67.8448,
+      "mms50": 67.8434,
+      "mms200": 51.1305
      },
-     "ifr14": 39.1,
+     "ifr14": 37.4,
      "macd": {
-      "macd": 1.0495,
-      "sinal": 2.5507,
-      "histograma": -1.5011
+      "macd": -0.233,
+      "sinal": 1.9939,
+      "histograma": -2.2269
      },
-     "suporte": 48.77,
+     "suporte": 49.72,
      "resistencia": 91.62,
      "candles": [],
      "cruzamentos": [
       {
-       "nome": "MACD × linha de sinal",
+       "nome": "MME 9 × MMS 21 (curto prazo)",
        "sinal": "baixa",
-       "data": "2026-10-01"
+       "data": "2026-12-01"
       }
      ],
      "sinais": [
       {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
        "sinal": "baixa"
       }
      ]
@@ -910,31 +910,41 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 41.83,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 41.04,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 44.2311,
-      "mms21": 38.2729,
-      "mms50": 35.5784,
-      "mms200": 24.2687
+      "mme9": 43.5929,
+      "mms21": 38.4576,
+      "mms50": 35.803,
+      "mms200": 24.3099
      },
-     "ifr14": 52.3,
+     "ifr14": 51.5,
      "macd": {
-      "macd": 3.3608,
-      "sinal": 2.526,
-      "histograma": 0.8348
+      "macd": 2.9451,
+      "sinal": 2.6098,
+      "histograma": 0.3353
      },
      "suporte": 28.86,
      "resistencia": 59.79,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Enforcado",
+       "sinal": "baixa",
+       "descricao": "Sombra inferior longa depois de alta: sinal de cansaço dos compradores."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "Candle: Enforcado — Sombra inferior longa depois de alta: sinal de cansaço dos compradores.",
+       "sinal": "baixa"
       }
      ]
     }
@@ -1234,30 +1244,40 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 50.97,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 49.85,
      "tendencia": "alta",
      "vies": "alta",
-     "pontuacao": 2,
+     "pontuacao": 3,
      "medias": {
-      "mme9": 52.5564,
-      "mms21": 51.139,
-      "mms50": 43.908,
-      "mms200": 26.4171
+      "mme9": 52.0151,
+      "mms21": 51.5705,
+      "mms50": 43.9086,
+      "mms200": 26.5429
      },
-     "ifr14": 51.5,
+     "ifr14": 50.4,
      "macd": {
-      "macd": 2.7953,
-      "sinal": 3.7426,
-      "histograma": -0.9473
+      "macd": 2.3857,
+      "sinal": 3.4712,
+      "histograma": -1.0855
      },
      "suporte": 37.42,
      "resistencia": 67.84,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Martelo",
+       "sinal": "alta",
+       "descricao": "Sombra inferior longa depois de queda: compradores reagiram no fundo."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
+       "sinal": "alta"
+      },
+      {
+       "texto": "Candle: Martelo — Sombra inferior longa depois de queda: compradores reagiram no fundo.",
        "sinal": "alta"
       }
      ]
@@ -1517,22 +1537,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 46.98,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 46.35,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 49.2978,
-      "mms21": 41.9576,
-      "mms50": 38.7968,
-      "mms200": 26.0584
+      "mme9": 48.7082,
+      "mms21": 42.221,
+      "mms50": 39.0586,
+      "mms200": 26.1054
      },
-     "ifr14": 53,
+     "ifr14": 52.5,
      "macd": {
-      "macd": 4.1692,
-      "sinal": 3.0852,
-      "histograma": 1.0841
+      "macd": 3.7359,
+      "sinal": 3.2153,
+      "histograma": 0.5206
      },
      "suporte": 30.84,
      "resistencia": 66.49,
@@ -1852,40 +1872,30 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 30.18,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 27.57,
      "tendencia": "alta",
      "vies": "alta",
-     "pontuacao": 3,
+     "pontuacao": 2,
      "medias": {
-      "mme9": 27.7282,
-      "mms21": 26.3939,
-      "mms50": 19.1452,
-      "mms200": 9.1337
+      "mme9": 27.6966,
+      "mms21": 26.7648,
+      "mms50": 19.4635,
+      "mms200": 9.2607
      },
-     "ifr14": 60.8,
+     "ifr14": 55.2,
      "macd": {
-      "macd": 2.6123,
-      "sinal": 3.148,
-      "histograma": -0.5357
+      "macd": 2.4314,
+      "sinal": 3.0047,
+      "histograma": -0.5733
      },
-     "suporte": 19.3755,
+     "suporte": 20.5177,
      "resistencia": 35.318,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
        "sinal": "alta"
       }
      ]
@@ -2189,24 +2199,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 107.02,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 115.47,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 92.8179,
-      "mms21": 83.47,
-      "mms50": 52.7794,
-      "mms200": 26.043
+      "mme9": 97.3483,
+      "mms21": 85.8376,
+      "mms50": 54.8138,
+      "mms200": 26.5694
      },
-     "ifr14": 73.8,
+     "ifr14": 76.9,
      "macd": {
-      "macd": 12.4753,
-      "sinal": 12.0721,
-      "histograma": 0.4033
+      "macd": 13.5861,
+      "sinal": 12.3749,
+      "histograma": 1.2112
      },
-     "suporte": 58.12,
+     "suporte": 62.44,
      "resistencia": 116.78,
      "candles": [],
      "cruzamentos": [
@@ -2226,7 +2236,7 @@
        "sinal": "alta"
       },
       {
-       "texto": "IFR(14) em 74: sobrecomprado",
+       "texto": "IFR(14) em 77: sobrecomprado",
        "sinal": "baixa"
       },
       {
@@ -2628,31 +2638,31 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 14.45,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 12.82,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 3,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 13.4574,
-      "mms21": 12.356,
-      "mms50": 10.2325,
-      "mms200": 7.3604
+      "mme9": 13.3299,
+      "mms21": 12.5253,
+      "mms50": 10.3168,
+      "mms200": 7.3993
      },
-     "ifr14": 61.1,
+     "ifr14": 53.1,
      "macd": {
-      "macd": 1.1007,
-      "sinal": 1.0977,
-      "histograma": 0.0031
+      "macd": 0.9873,
+      "sinal": 1.0756,
+      "histograma": -0.0883
      },
-     "suporte": 8.9804,
+     "suporte": 9.9608,
      "resistencia": 16.63,
      "candles": [],
      "cruzamentos": [
       {
        "nome": "MACD × linha de sinal",
-       "sinal": "alta",
-       "data": "2026-11-01"
+       "sinal": "baixa",
+       "data": "2026-12-01"
       }
      ],
      "sinais": [
@@ -2661,8 +2671,8 @@
        "sinal": "alta"
       },
       {
-       "texto": "MACD × linha de sinal para alta em 01/11/2026",
-       "sinal": "alta"
+       "texto": "MACD × linha de sinal para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -2850,41 +2860,31 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 17.25,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 15.35,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 16.06,
-      "mms21": 15.1005,
-      "mms50": 13.326,
-      "mms200": 9.7658
+      "mme9": 15.918,
+      "mms21": 15.2533,
+      "mms50": 13.3322,
+      "mms200": 9.7851
      },
-     "ifr14": 55.7,
+     "ifr14": 51.2,
      "macd": {
-      "macd": 0.9972,
-      "sinal": 1.0005,
-      "histograma": -0.0033
+      "macd": 0.8836,
+      "sinal": 0.9771,
+      "histograma": -0.0935
      },
-     "suporte": 11.6,
+     "suporte": 11.83,
      "resistencia": 24.28,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -3110,24 +3110,24 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.05,
-     "tendencia": "lateral",
-     "vies": "neutro",
-     "pontuacao": -1,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.22,
+     "tendencia": "baixa",
+     "vies": "baixa",
+     "pontuacao": -3,
      "medias": {
-      "mme9": 17.122,
-      "mms21": 17.4399,
-      "mms50": 15.6648,
-      "mms200": 15.9489
+      "mme9": 16.5416,
+      "mms21": 17.5137,
+      "mms50": 15.552,
+      "mms200": 15.9649
      },
-     "ifr14": 47.7,
+     "ifr14": 43.4,
      "macd": {
-      "macd": 0.3144,
-      "sinal": 0.7338,
-      "histograma": -0.4195
+      "macd": 0.0497,
+      "sinal": 0.597,
+      "histograma": -0.5473
      },
-     "suporte": 11.82,
+     "suporte": 12.95,
      "resistencia": 23,
      "candles": [],
      "cruzamentos": [
@@ -3138,6 +3138,10 @@
       }
      ],
      "sinais": [
+      {
+       "texto": "Tendência de baixa: preço abaixo das médias de 50 e 200 meses",
+       "sinal": "baixa"
+      },
       {
        "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/11/2026",
        "sinal": "baixa"
@@ -3480,31 +3484,41 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 50.43,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 47.09,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 48.3216,
-      "mms21": 45.4843,
-      "mms50": 43.4714,
-      "mms200": 19.5018
+      "mme9": 48.0753,
+      "mms21": 45.5705,
+      "mms50": 43.6076,
+      "mms200": 19.7241
      },
-     "ifr14": 57.4,
+     "ifr14": 51.6,
      "macd": {
-      "macd": 1.7159,
-      "sinal": 1.5431,
-      "histograma": 0.1728
+      "macd": 1.5262,
+      "sinal": 1.5397,
+      "histograma": -0.0136
      },
      "suporte": 35.25,
      "resistencia": 54.53,
      "candles": [],
-     "cruzamentos": [],
+     "cruzamentos": [
+      {
+       "nome": "MACD × linha de sinal",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      }
+     ],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "MACD × linha de sinal para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -3745,41 +3759,31 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 61.15,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 54.89,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 56.5612,
-      "mms21": 51.1533,
-      "mms50": 39.1072,
+      "mme9": 56.227,
+      "mms21": 52.1624,
+      "mms50": 39.6262,
       "mms200": null
      },
-     "ifr14": 60.6,
+     "ifr14": 54.6,
      "macd": {
-      "macd": 5.9753,
-      "sinal": 6.1482,
-      "histograma": -0.1729
+      "macd": 5.4952,
+      "sinal": 6.0176,
+      "histograma": -0.5224
      },
-     "suporte": 32.27,
+     "suporte": 37.18,
      "resistencia": 84.58,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 21 e 50 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -4039,22 +4043,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.02,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.99,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 15.2819,
-      "mms21": 14.44,
-      "mms50": 13.767,
-      "mms200": 15.1507
+      "mme9": 15.2235,
+      "mms21": 14.511,
+      "mms50": 13.7468,
+      "mms200": 15.1963
      },
-     "ifr14": 58,
+     "ifr14": 52.5,
      "macd": {
-      "macd": 0.6282,
-      "sinal": 0.5301,
-      "histograma": 0.0981
+      "macd": 0.5726,
+      "sinal": 0.5386,
+      "histograma": 0.0341
      },
      "suporte": 11.68,
      "resistencia": 17.04,
@@ -4313,33 +4317,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 29.92,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 27.06,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": -1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 26.0229,
-      "mms21": 20.9014,
-      "mms50": 15.9028,
-      "mms200": 36.7718
+      "mme9": 26.2303,
+      "mms21": 21.6267,
+      "mms50": 16.1604,
+      "mms200": 36.5115
      },
-     "ifr14": 75.5,
+     "ifr14": 64.9,
      "macd": {
-      "macd": 3.7976,
-      "sinal": 3.2215,
-      "histograma": 0.5761
+      "macd": 3.6849,
+      "sinal": 3.3142,
+      "histograma": 0.3707
      },
-     "suporte": 11.48,
+     "suporte": 13,
      "resistencia": 32.4,
      "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "IFR(14) em 76: sobrecomprado",
-       "sinal": "baixa"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "Segundo as fontes, o tom é positivo: BTG, Ágora, Bradesco BBI (alvo R$ 37, 14/12) e XP recomendam compra, com alvo médio de cerca de R$ 35,9. Em 18/12 a Eneva concluiu a cessão de recebíveis da UTE Parnaíba II, com captação líquida de até R$ 1,285 bilhão a DI + 0,71% (Cenário Energia, 21/12). Em 22/12 a PDVSA assinou com a Eneva um contrato de participação na produção na Venezuela, sem valores, prazo ou campo informados (Rio Times); a Brapi relata, em 23/12, um acordo não vinculante de 120 dias de exclusividade, e o Bradesco BBI vê a Eneva entre as beneficiadas pela reconstrução venezuelana. Em 24/12 a Brapi relata a 15ª emissão de debêntures de R$ 3 bilhões, com vencimento em 2043.",
@@ -4616,31 +4615,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.52,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 15.2,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 3,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 15.0277,
-      "mms21": 13.4586,
-      "mms50": 10.3702,
-      "mms200": 5.2683
+      "mme9": 15.0621,
+      "mms21": 13.7362,
+      "mms50": 10.534,
+      "mms200": 5.3266
      },
-     "ifr14": 67.8,
+     "ifr14": 59.9,
      "macd": {
-      "macd": 1.6254,
-      "sinal": 1.5888,
-      "histograma": 0.0366
+      "macd": 1.5479,
+      "sinal": 1.5806,
+      "histograma": -0.0327
      },
-     "suporte": 9.26,
+     "suporte": 10.34,
      "resistencia": 18,
      "candles": [],
      "cruzamentos": [
       {
        "nome": "MACD × linha de sinal",
-       "sinal": "alta",
-       "data": "2026-11-01"
+       "sinal": "baixa",
+       "data": "2026-12-01"
       }
      ],
      "sinais": [
@@ -4649,8 +4648,8 @@
        "sinal": "alta"
       },
       {
-       "texto": "MACD × linha de sinal para alta em 01/11/2026",
-       "sinal": "alta"
+       "texto": "MACD × linha de sinal para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -4972,31 +4971,41 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 38.85,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 34.98,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 37.9781,
-      "mms21": 37.8524,
-      "mms50": 33.7448,
-      "mms200": 16.8572
+      "mme9": 37.3785,
+      "mms21": 37.9943,
+      "mms50": 33.8445,
+      "mms200": 17.0166
      },
-     "ifr14": 53.6,
+     "ifr14": 47.9,
      "macd": {
-      "macd": 1.3392,
-      "sinal": 1.9102,
-      "histograma": -0.5711
+      "macd": 1.003,
+      "sinal": 1.7288,
+      "histograma": -0.7258
      },
      "suporte": 31.36,
      "resistencia": 51.26,
      "candles": [],
-     "cruzamentos": [],
+     "cruzamentos": [
+      {
+       "nome": "MME 9 × MMS 21 (curto prazo)",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      }
+     ],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -5301,24 +5310,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 63.05,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 56.53,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 60.855,
-      "mms21": 50.4371,
-      "mms50": 45.36,
+      "mme9": 59.99,
+      "mms21": 51.2338,
+      "mms50": 45.7828,
       "mms200": null
      },
-     "ifr14": 59.2,
+     "ifr14": 53.5,
      "macd": {
-      "macd": 6.668,
-      "sinal": 5.3214,
-      "histograma": 1.3466
+      "macd": 5.992,
+      "sinal": 5.4555,
+      "histograma": 0.5364
      },
-     "suporte": 32.68,
+     "suporte": 33.71,
      "resistencia": 74.6,
      "candles": [],
      "cruzamentos": [],
@@ -5594,36 +5603,30 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.68,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.44,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 20.0932,
-      "mms21": 22.2857,
-      "mms50": 23.5815,
-      "mms200": 17.1535
+      "mme9": 18.9626,
+      "mms21": 21.631,
+      "mms50": 23.5001,
+      "mms200": 17.1507
      },
-     "ifr14": 37.7,
+     "ifr14": 34.3,
      "macd": {
-      "macd": -1.4396,
-      "sinal": -0.8176,
-      "histograma": -0.622
+      "macd": -1.8311,
+      "sinal": -1.0203,
+      "histograma": -0.8108
      },
      "suporte": 14.02,
      "resistencia": 30.04,
-     "candles": [
-      {
-       "nome": "Doji",
-       "sinal": "neutro",
-       "descricao": "Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
      "sinais": [
       {
-       "texto": "Candle: Doji — Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão.",
+       "texto": "Fechou abaixo da banda de Bollinger inferior (esticado)",
        "sinal": "neutro"
       }
      ]
@@ -6063,24 +6066,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 34.31,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 32.1,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 32.1411,
-      "mms21": 26.9347,
-      "mms50": 21.9782,
+      "mme9": 32.1329,
+      "mms21": 27.6728,
+      "mms50": 22.2794,
       "mms200": null
      },
-     "ifr14": 61,
+     "ifr14": 57.1,
      "macd": {
-      "macd": 3.7107,
-      "sinal": 3.2351,
-      "histograma": 0.4756
+      "macd": 3.5133,
+      "sinal": 3.2907,
+      "histograma": 0.2226
      },
-     "suporte": 15.7875,
+     "suporte": 16.5997,
      "resistencia": 41.22,
      "candles": [],
      "cruzamentos": [],
@@ -6353,43 +6356,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 39.93,
-     "tendencia": "alta",
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 36.64,
+     "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 36.7172,
-      "mms21": 37.4486,
-      "mms50": 31.9124,
+      "mme9": 36.7018,
+      "mms21": 37.8505,
+      "mms50": 32.0018,
       "mms200": null
      },
-     "ifr14": 55,
+     "ifr14": 50.8,
      "macd": {
-      "macd": 0.6338,
-      "sinal": 0.9621,
-      "histograma": -0.3283
+      "macd": 0.5796,
+      "sinal": 0.8856,
+      "histograma": -0.306
      },
-     "suporte": 27.8,
+     "suporte": 30.61,
      "resistencia": 48.41,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
-     "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 21 e 50 meses",
-       "sinal": "alta"
-      },
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      }
-     ]
+     "cruzamentos": [],
+     "sinais": []
     }
    },
    "resumo": "Segundo a Brapi (11/12), o Bradesco BBI mantém compra na Rede D'Or e classificou como levemente negativa a evolução das provisões judiciais da SulAmérica (cobertura estável em 230%). Itaú BBA mantém compra com alvo de R$ 48 (antes R$ 53), BTG compra com alvo de R$ 52 (17/11) e Santander compra com alvo de R$ 50 e a empresa como favorita do setor (04/12; projeta 547 novos leitos em 2027); o Seu Dinheiro (15/12) relata que o Santander a inclui entre as sete favoritas para 2027, sem preço-alvo. A Brapi (14/12, citando Valor e Money Times) informa que a SulAmérica estima até R$ 340 milhões em despesas médicas adicionais entre novembro e março por causa do El Niño, e o Valor projeta até R$ 3,7 bi para o setor. A Rede D'Or fixou JCP de R$ 0,1846 por ação (R$ 400 mi), com pagamento em 30/12; o dividendo de R$ 0,9517 por ação (R$ 2,1 bi) foi pago em 09/12. Segundo o Times Brasil (12/11), o 3T26 trouxe lucro de R$ 1,45 bi (-0,1%), Ebitda ajustado de R$ 3,61 bi (+11,6%) e dívida líquida/Ebitda de 1,65x. Em 15/12 o InvestNews relatou que, para o BTG, o pior cenário do El Niño na SulAmérica seria despesa extra de cerca de R$ 68 milhões por mês (2% da receita mensal projetada para o 4T26), compensada pela queda esperada da sinistralidade; o banco mantém a Rede D'Or como ação preferida da saúde. O Seu Dinheiro (15/12) confirma a Rede D'Or entre as sete ações do Santander para 2027, sem alvo. Atualização: a Brapi (23/12) registra apenas que o fundo HGRU11 comprou imóvel no Rio (R$ 79,3 mi, 8.471 m²) alugado à Rede D'Or São Luiz até 2031; a matéria não traz recomendação. Não achei revisão de casa nova até 25/12.",
@@ -6593,31 +6581,41 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 32.68,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 31.72,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 30.9608,
-      "mms21": 24.9333,
-      "mms50": 21.874,
-      "mms200": 14.0985
+      "mme9": 31.1126,
+      "mms21": 25.629,
+      "mms50": 22.2402,
+      "mms200": 14.2427
      },
-     "ifr14": 61.3,
+     "ifr14": 59.3,
      "macd": {
-      "macd": 3.6602,
-      "sinal": 2.7163,
-      "histograma": 0.9439
+      "macd": 3.5465,
+      "sinal": 2.8824,
+      "histograma": 0.6642
      },
      "suporte": 15.58,
      "resistencia": 41,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Enforcado",
+       "sinal": "baixa",
+       "descricao": "Sombra inferior longa depois de alta: sinal de cansaço dos compradores."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "Candle: Enforcado — Sombra inferior longa depois de alta: sinal de cansaço dos compradores.",
+       "sinal": "baixa"
       }
      ]
     }
@@ -6879,31 +6877,41 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 26.29,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 24.74,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 23.602,
-      "mms21": 20.1848,
-      "mms50": 20.0294,
-      "mms200": 14.7162
+      "mme9": 23.8296,
+      "mms21": 20.5924,
+      "mms50": 20.1154,
+      "mms200": 14.7392
      },
-     "ifr14": 64.8,
+     "ifr14": 59.5,
      "macd": {
-      "macd": 1.7608,
-      "sinal": 1.0777,
-      "histograma": 0.6831
+      "macd": 1.7761,
+      "sinal": 1.2174,
+      "histograma": 0.5587
      },
-     "suporte": 13.74,
+     "suporte": 14.48,
      "resistencia": 28.72,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Engolfo de baixa",
+       "sinal": "baixa",
+       "descricao": "Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "Candle: Engolfo de baixa — Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta.",
+       "sinal": "baixa"
       }
      ]
     }
@@ -7197,22 +7205,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 53.06,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 3,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 48.37,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 47.8691,
-      "mms21": 48.9071,
-      "mms50": 51.2334,
-      "mms200": 34.8613
+      "mme9": 47.9693,
+      "mms21": 48.6895,
+      "mms50": 51.1368,
+      "mms200": 35.0231
      },
-     "ifr14": 54,
+     "ifr14": 48.7,
      "macd": {
-      "macd": -1.5018,
-      "sinal": -1.8074,
-      "histograma": 0.3056
+      "macd": -1.3651,
+      "sinal": -1.7189,
+      "histograma": 0.3538
      },
      "suporte": 39.17,
      "resistencia": 59.65,
@@ -7225,10 +7233,6 @@
       }
      ],
      "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      },
       {
        "texto": "MACD × linha de sinal para alta em 01/11/2026",
        "sinal": "alta"
@@ -7617,49 +7621,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 34.87,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 29.27,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 37.5951,
-      "mms21": 40.4624,
-      "mms50": 46.883,
-      "mms200": 29.1871
+      "mme9": 35.9301,
+      "mms21": 40.2567,
+      "mms50": 46.0635,
+      "mms200": 29.3055
      },
-     "ifr14": 44.2,
+     "ifr14": 40.1,
      "macd": {
-      "macd": -2.5719,
-      "sinal": -1.8005,
-      "histograma": -0.7714
+      "macd": -3.1175,
+      "sinal": -2.0639,
+      "histograma": -1.0536
      },
      "suporte": 26.21,
      "resistencia": 54.87,
-     "candles": [
-      {
-       "nome": "Piercing line",
-       "sinal": "alta",
-       "descricao": "Abriu abaixo e fechou acima da metade do candle de baixa anterior."
-      }
-     ],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
-     "sinais": [
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Piercing line — Abriu abaixo e fechou acima da metade do candle de baixa anterior.",
-       "sinal": "alta"
-      }
-     ]
+     "candles": [],
+     "cruzamentos": [],
+     "sinais": []
     }
    },
    "resumo": "Em 16/12 o Goldman Sachs reiterou recomendação neutra para a Localiza com alvo de R$ 34,90 (antes R$ 41), vendo lucro de 2027 quase estável, perto de R$ 4,2 bilhões, com a reforma tributária pesando pouco (CBS de cerca de 10,4% da receita), segundo a brapi (não confirmado em fonte original). Segundo o InfoMoney, o BofA (11/12) cortou o lucro de 2027 para R$ 4 bilhões (-14%) e o alvo de R$ 50 para R$ 47, mantendo compra e preferindo a Localiza à Movida; a XP (InfoMoney, 14/12) mantém compra com alvo de R$ 47 (potencial de 70% sobre R$ 27,61, lucro implícito de R$ 3,2 bi em 2027, 30% abaixo do consenso), vendo a cobrança de até 25% sobre importados como possível alívio para a depreciação da frota, enquanto o Bradesco BBI mantém previsão de depreciação mais acentuada. O BB Investimentos incluiu a Localiza na carteira ESG de dezembro (15/12); a ação cai 32,3% em 2026. BTG e Itaú BBA (compra, alvos de R$ 55 e R$ 47) e Morgan Stanley (compra) seguem positivos, enquanto o UBS BB (24/11) tem venda com alvo de R$ 30 e o JPMorgan, neutro. O 3T26 teve lucro de R$ 1,125 bilhão, em linha com o consenso. Segundo comunicado de 09/12/2026 citado em resultado de busca (não abri a fonte original), a Dynamo passou a administrar ações preferenciais da Localiza (RENT4) equivalentes a 30,03% do total. Segundo a brapi (21/12/2026), a Localiza aprovou R$ 632,7 milhões em JCP (cerca de R$ 0,581 por ação bruto), com data de corte em 28/12 e pagamento em 17/02/2027. O Seu Dinheiro (carteiras ESG, após 14/12) cita a XP com alvo de R$ 76 (potencial de até 166%), número que diverge do alvo de R$ 47 da XP no InfoMoney de 14/12 e que não consegui reconciliar; mantive R$ 47 no consenso.",
@@ -8013,41 +7996,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 35.39,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 36.1,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 33.2571,
-      "mms21": 33.3064,
-      "mms50": 27.3619,
-      "mms200": 22.5426
+      "mme9": 33.8257,
+      "mms21": 33.839,
+      "mms50": 27.6708,
+      "mms200": 22.6487
      },
-     "ifr14": 56.7,
+     "ifr14": 57.8,
      "macd": {
-      "macd": 1.5147,
-      "sinal": 2.2755,
-      "histograma": -0.7607
+      "macd": 1.6275,
+      "sinal": 2.1459,
+      "histograma": -0.5183
      },
-     "suporte": 24.63,
+     "suporte": 27.06,
      "resistencia": 43.47,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -8304,43 +8277,28 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 38.16,
-     "tendencia": "alta",
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 36.26,
+     "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 38.5264,
-      "mms21": 36.8971,
-      "mms50": 34.8758,
+      "mme9": 38.0731,
+      "mms21": 36.7048,
+      "mms50": 35.0072,
       "mms200": null
      },
-     "ifr14": 53.6,
+     "ifr14": 49.5,
      "macd": {
-      "macd": 1.4601,
-      "sinal": 1.1668,
-      "histograma": 0.2933
+      "macd": 1.2067,
+      "sinal": 1.1748,
+      "histograma": 0.032
      },
      "suporte": 31.53,
      "resistencia": 44.34,
-     "candles": [
-      {
-       "nome": "Engolfo de baixa",
-       "sinal": "baixa",
-       "descricao": "Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 21 e 50 meses",
-       "sinal": "alta"
-      },
-      {
-       "texto": "Candle: Engolfo de baixa — Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta.",
-       "sinal": "baixa"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "O Safra manteve venda para a BB Seguridade e cortou o alvo de R$ 39 para R$ 37 (18/12), e o Goldman rebaixou para venda com alvo de R$ 34 (01/12); o consenso das casas é predominantemente de venda. Em 18/12 o conselho aprovou destinar 100% do lucro de 2026 a dividendos, com valor por ação e datas só no balanço previsto para 15/02/2027. Segundo levantamento da Quantum citado pela Brapi (24/12), a BBSE3 teve o maior retorno em proventos do ano (12,8% para quem comprou no início de 2026) entre as empresas do Ibovespa listadas. No 3T26 o lucro foi de R$ 2,4 bi (-5% a/a).",
@@ -8650,28 +8608,33 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 17.97,
-     "tendencia": "lateral",
-     "vies": "neutro",
-     "pontuacao": 0,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 15.83,
+     "tendencia": "baixa",
+     "vies": "baixa",
+     "pontuacao": -2,
      "medias": {
-      "mme9": 15.579,
-      "mms21": 15.9514,
-      "mms50": 18.6964,
+      "mme9": 15.6292,
+      "mms21": 15.9329,
+      "mms50": 18.5702,
       "mms200": null
      },
-     "ifr14": 54,
+     "ifr14": 48,
      "macd": {
-      "macd": -0.8817,
-      "sinal": -1.1528,
-      "histograma": 0.2711
+      "macd": -0.8016,
+      "sinal": -1.0825,
+      "histograma": 0.2809
      },
      "suporte": 12.16,
      "resistencia": 20.53,
      "candles": [],
      "cruzamentos": [],
-     "sinais": []
+     "sinais": [
+      {
+       "texto": "Tendência de baixa: preço abaixo das médias de 21 e 50 meses",
+       "sinal": "baixa"
+      }
+     ]
     }
    },
    "resumo": "Segundo o Brapi, a Rumo lucrou R$ 605 milhões no 3T26 (-17,4%), com dívida líquida de R$ 17,8 bilhões e alavancagem de 2,2x; a Agência iNFRA (13/11) relata orçamento de investimentos de 2027 cerca de R$ 1 bilhão menor e a ANTT contabilizou só 12 de 83 obrigações da Malha Paulista. As casas são majoritariamente de compra: Safra (R$ 19,20, elevou em 27/11), Itaú BBA (R$ 20,50), XP (R$ 22) e BB-BI (R$ 20); JPMorgan (R$ 19,50) e Goldman Sachs (R$ 17,80, que em 16/12 vê a reforma tributária favorável à Rumo) estão neutros, e o Santander (14/12) inclui a Rumo entre as principais recomendações do setor, sem alvo no texto. Riscos citados: a reestruturação da Cosan, que vendeu 10% da Rumo à Cofco por cerca de R$ 3,4 bilhões (Fitch manteve a Cosan em BB com perspectiva negativa), e a Malha Paulista; não encontrei alvos novos em dezembro além do Goldman.",
@@ -8906,24 +8869,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 64.29,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 57.66,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 55.0628,
-      "mms21": 44.0452,
-      "mms50": 29.8634,
-      "mms200": 17.2051
+      "mme9": 55.5822,
+      "mms21": 45.8505,
+      "mms50": 30.7094,
+      "mms200": 17.4521
      },
-     "ifr14": 67.5,
+     "ifr14": 60.8,
      "macd": {
-      "macd": 9.1127,
-      "sinal": 8.668,
-      "histograma": 0.4448
+      "macd": 8.8168,
+      "sinal": 8.6977,
+      "histograma": 0.1191
      },
-     "suporte": 19.06,
+     "suporte": 20.3,
      "resistencia": 67.82,
      "candles": [],
      "cruzamentos": [],
@@ -9183,39 +9146,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 17.57,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 16.03,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": -1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 18.5329,
-      "mms21": 19.1604,
-      "mms50": 22.4621,
-      "mms200": 13.8049
+      "mme9": 18.0323,
+      "mms21": 19.0343,
+      "mms50": 22.2866,
+      "mms200": 13.8757
      },
-     "ifr14": 44.4,
+     "ifr14": 41.7,
      "macd": {
-      "macd": -1.1735,
-      "sinal": -0.8625,
-      "histograma": -0.3109
+      "macd": -1.3176,
+      "sinal": -0.9536,
+      "histograma": -0.364
      },
      "suporte": 12.8137,
      "resistencia": 27.42,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
-     "sinais": [
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      }
-     ]
+     "cruzamentos": [],
+     "sinais": []
     }
    },
    "resumo": "Segundo a Brapi (30/11), o Itaú BBA elevou a RD Saúde para compra com alvo de R$ 22 (fim de 2027), citando a ação descontada (queda de cerca de 27% em 2026) e a recompra de R$ 600 mi; o Mercado Livre é o principal risco apontado. A companhia prevê abrir 340 a 360 lojas em 2027 e a Genial incluiu a RADL3 na carteira recomendada de dezembro. Segundo a Brapi (23/12), o Morgan Stanley (relatório de 22/12) avalia que uma eventual reversão da suspensão pela Anvisa da importação de insumos de GLP-1 manipulados eliminaria o ganho extra já precificado (alta de 9,9% no lucro anualizado no cenário alternativo); o texto não traz recomendação nem alvo. Outros pontos recentes: escala 5x2 em vigor (custo estimado de até R$ 1,7 bi para as redes) e projeto do piso de R$ 6.500 para farmacêuticos, com estimativas de Bradesco BBI e Itaú BBA. O Safra, segundo a Brapi (15/12), estima margem bruta 1,2 ponto percentual maior no 2º tri de 2027 com reajustes de medicamentos de até 5,75% e mantém visão positiva; título de 26/11 indica corte do alvo para R$ 20 com compra mantida (só o título foi lido).",
@@ -9441,50 +9393,30 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 11.47,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 10.87,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 11.108,
-      "mms21": 11.169,
-      "mms50": 10.3524,
-      "mms200": 7.6181
+      "mme9": 11.0604,
+      "mms21": 11.1981,
+      "mms50": 10.3949,
+      "mms200": 7.6356
      },
-     "ifr14": 53.6,
+     "ifr14": 49.5,
      "macd": {
-      "macd": 0.1729,
-      "sinal": 0.321,
-      "histograma": -0.1481
+      "macd": 0.1387,
+      "sinal": 0.2846,
+      "histograma": -0.1459
      },
-     "suporte": 9.81,
+     "suporte": 9.86,
      "resistencia": 13.87,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "candles": [],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      },
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
        "sinal": "alta"
       }
      ]
@@ -9759,24 +9691,24 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 14.63,
-     "tendencia": "lateral",
-     "vies": "neutro",
-     "pontuacao": -1,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 13.07,
+     "tendencia": "baixa",
+     "vies": "baixa",
+     "pontuacao": -3,
      "medias": {
-      "mme9": 15.1542,
-      "mms21": 15.192,
-      "mms50": 13.8002,
-      "mms200": 14.5318
+      "mme9": 14.7374,
+      "mms21": 15.2739,
+      "mms50": 13.7288,
+      "mms200": 14.5555
      },
-     "ifr14": 49.3,
+     "ifr14": 44.6,
      "macd": {
-      "macd": 0.3457,
-      "sinal": 0.622,
-      "histograma": -0.2762
+      "macd": 0.1497,
+      "sinal": 0.5275,
+      "histograma": -0.3778
      },
-     "suporte": 10.59,
+     "suporte": 11.66,
      "resistencia": 20.24,
      "candles": [],
      "cruzamentos": [
@@ -9787,6 +9719,10 @@
       }
      ],
      "sinais": [
+      {
+       "texto": "Tendência de baixa: preço abaixo das médias de 50 e 200 meses",
+       "sinal": "baixa"
+      },
       {
        "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/11/2026",
        "sinal": "baixa"
@@ -10179,24 +10115,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 56,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 49.94,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 3,
      "medias": {
-      "mme9": 50.1053,
-      "mms21": 47.5316,
-      "mms50": 43.7469,
-      "mms200": 27.7225
+      "mme9": 50.0723,
+      "mms21": 48.1781,
+      "mms50": 43.8641,
+      "mms200": 27.9322
      },
-     "ifr14": 60.2,
+     "ifr14": 52.9,
      "macd": {
-      "macd": 2.3922,
-      "sinal": 2.2455,
-      "histograma": 0.1467
+      "macd": 2.248,
+      "sinal": 2.246,
+      "histograma": 0.002
      },
-     "suporte": 35.9091,
+     "suporte": 39,
      "resistencia": 69.05,
      "candles": [],
      "cruzamentos": [
@@ -10507,24 +10443,24 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 22.61,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 21.83,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 21.1717,
-      "mms21": 22.0933,
-      "mms50": 18.2234,
-      "mms200": 12.6155
+      "mme9": 21.3034,
+      "mms21": 22.2757,
+      "mms50": 18.396,
+      "mms200": 12.6941
      },
-     "ifr14": 54.9,
+     "ifr14": 52.8,
      "macd": {
-      "macd": 0.6258,
-      "sinal": 1.2934,
-      "histograma": -0.6676
+      "macd": 0.6184,
+      "sinal": 1.1584,
+      "histograma": -0.54
      },
-     "suporte": 16.28,
+     "suporte": 16.7,
      "resistencia": 28.74,
      "candles": [],
      "cruzamentos": [],
@@ -10794,33 +10730,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 37.55,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 31.09,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": 0,
      "medias": {
-      "mme9": 34.7422,
-      "mms21": 37.989,
-      "mms50": 33.0516,
-      "mms200": 19.6826
+      "mme9": 34.0118,
+      "mms21": 37.8805,
+      "mms50": 33.0102,
+      "mms200": 19.7984
      },
-     "ifr14": 53.4,
+     "ifr14": 45.2,
      "macd": {
-      "macd": -0.0938,
-      "sinal": 0.6375,
-      "histograma": -0.7312
+      "macd": -0.4063,
+      "sinal": 0.4287,
+      "histograma": -0.835
      },
      "suporte": 26.5,
      "resistencia": 48.4,
      "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "As fontes são majoritariamente positivas: seis de sete casas em compra, com alvos de R$ 47 a R$ 56. Em 03/12 o Citi rebaixou a Totvs para neutra (alvo de R$ 40), dizendo que novos ganhos dependem de provas de monetização da IA (InfoMoney). O Itaú BBA mantém outperform com alvo de R$ 47 (11/09, Money Times), citando P/L de 15,3x em 2027. Segundo a Brapi (14/12), a Totvs analisou 45 mil reuniões comerciais com IA, o que poupou 7,5 mil horas; não há revisões de casas posteriores a 03/12 nas páginas abertas.",
@@ -11073,24 +11004,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 17.74,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 15.86,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 1,
      "medias": {
-      "mme9": 15.6692,
-      "mms21": 14.9295,
-      "mms50": 13.5006,
-      "mms200": 14.2921
+      "mme9": 15.7073,
+      "mms21": 15.1305,
+      "mms50": 13.5586,
+      "mms200": 14.3211
      },
-     "ifr14": 60.3,
+     "ifr14": 53.5,
      "macd": {
-      "macd": 0.7704,
-      "sinal": 0.7068,
-      "histograma": 0.0636
+      "macd": 0.744,
+      "sinal": 0.7142,
+      "histograma": 0.0298
      },
-     "suporte": 11.34,
+     "suporte": 11.92,
      "resistencia": 20.83,
      "candles": [],
      "cruzamentos": [
@@ -11383,22 +11314,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 11.37,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 9.86,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 1,
      "medias": {
-      "mme9": 9.4186,
-      "mms21": 9.2776,
-      "mms50": 11.1426,
+      "mme9": 9.5069,
+      "mms21": 9.3881,
+      "mms50": 10.9434,
       "mms200": null
      },
-     "ifr14": 55.4,
+     "ifr14": 50.7,
      "macd": {
-      "macd": -0.2608,
-      "sinal": -0.5755,
-      "histograma": 0.3147
+      "macd": -0.1993,
+      "sinal": -0.5002,
+      "histograma": 0.301
      },
      "suporte": 6.91,
      "resistencia": 14.23,
@@ -11632,22 +11563,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 19.05,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 18.49,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 17.8998,
-      "mms21": 19.5419,
-      "mms50": 14.2059,
-      "mms200": 11.0267
+      "mme9": 18.0179,
+      "mms21": 19.5624,
+      "mms50": 14.3629,
+      "mms200": 11.0284
      },
-     "ifr14": 53.1,
+     "ifr14": 51.9,
      "macd": {
-      "macd": 0.4585,
-      "sinal": 0.9869,
-      "histograma": -0.5284
+      "macd": 0.4603,
+      "sinal": 0.8816,
+      "histograma": -0.4213
      },
      "suporte": 14.49,
      "resistencia": 27.66,
@@ -11930,41 +11861,31 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 29.63,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 27.25,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 27.7161,
-      "mms21": 26.4452,
-      "mms50": 23.4798,
+      "mme9": 27.6229,
+      "mms21": 26.8319,
+      "mms50": 23.5902,
       "mms200": null
      },
-     "ifr14": 56.6,
+     "ifr14": 52,
      "macd": {
-      "macd": 1.3811,
-      "sinal": 1.5972,
-      "histograma": -0.2161
+      "macd": 1.2574,
+      "sinal": 1.5293,
+      "histograma": -0.2719
      },
-     "suporte": 18.81,
+     "suporte": 20.89,
      "resistencia": 36.26,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 21 e 50 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -12238,41 +12159,31 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 27.21,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 25.9,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 26.8653,
-      "mms21": 26.0048,
-      "mms50": 24.9128,
-      "mms200": 17.9753
+      "mme9": 26.6722,
+      "mms21": 26.1743,
+      "mms50": 24.9408,
+      "mms200": 18.0475
      },
-     "ifr14": 53.7,
+     "ifr14": 49.5,
      "macd": {
-      "macd": 0.6784,
-      "sinal": 0.8181,
-      "histograma": -0.1398
+      "macd": 0.5576,
+      "sinal": 0.766,
+      "histograma": -0.2084
      },
      "suporte": 20.99,
      "resistencia": 32.19,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -12612,39 +12523,28 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 27.05,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 26.19,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": -1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 29.5915,
-      "mms21": 30.4858,
-      "mms50": 29.8503,
-      "mms200": 24.3316
+      "mme9": 28.9112,
+      "mms21": 30.42,
+      "mms50": 29.7995,
+      "mms200": 24.3993
      },
-     "ifr14": 42.3,
+     "ifr14": 40.6,
      "macd": {
-      "macd": -0.2245,
-      "sinal": 0.4059,
-      "histograma": -0.6304
+      "macd": -0.5059,
+      "sinal": 0.2235,
+      "histograma": -0.7295
      },
      "suporte": 24.54,
      "resistencia": 39.36,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
-     "sinais": [
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      }
-     ]
+     "cruzamentos": [],
+     "sinais": []
     }
    },
    "resumo": "No 3T26 a Engie Brasil teve lucro líquido de R$ 711 milhões (-3,7% a/a), receita líquida de R$ 3,67 bilhões (+9,8%), Ebitda de R$ 1,948 bilhão (+4,1%) e dívida líquida de R$ 25,28 bilhões (3,1x). As casas citadas estão majoritariamente neutras, com alvos de R$ 31,50 a R$ 38 (BTG neutro com R$ 37), e o UBS BB mantém venda com alvo de R$ 30. Segundo o InfoMoney (14/12), a Engie informou o pagamento, em 05/02/2027, de dividendos intercalares de R$ 770,8 milhões (R$ 0,5442 por ação, posição de 20/08, aprovados em agosto) e JCP de R$ 102,5 milhões (R$ 0,0724 por ação, sem datas divulgadas); segundo a brapi, o conselho aprovou emissão de R$ 1,5 bilhão em debêntures da Graúna (10/12); a Engie venceu 300 MW no leilão de baterias (investimento estimado de R$ 1,94 bilhão) e a Aneel liberou a prorrogação de hidrelétricas por até 20 anos (08/12). O Itaú BBA vê impacto limitado do leilão de baterias (VPL de R$ 56 milhões, TIR de 12,51%). Segundo o BP Money (17/12, entrevista do CEO Eduardo Sattamini ao MegaCast), a Engie Brasil não deve deliberar sobre novos aportes em geração eólica e solar nos próximos dois anos, com foco em transmissão e baterias e interesse em aquisições se os preços forem atrativos; o CEO disse que o setor está 'muito próximo do colapso' e que a crise das comercializadoras pode migrar para as geradoras. A matéria não traz reação de analistas. A Money Times de 23/01/2026 já relatava que a empresa via inviabilidade econômica de novos projetos renováveis greenfield por causa do curtailment.",
@@ -12924,22 +12824,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 21.0093,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 19.87,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 18.9743,
-      "mms21": 21.3262,
-      "mms50": 20.6008,
+      "mme9": 19.1534,
+      "mms21": 21.3,
+      "mms50": 20.6516,
       "mms200": null
      },
-     "ifr14": 50.9,
+     "ifr14": 48.8,
      "macd": {
-      "macd": -0.9032,
-      "sinal": -0.49,
-      "histograma": -0.4131
+      "macd": -0.7952,
+      "sinal": -0.5511,
+      "histograma": -0.2442
      },
      "suporte": 14,
      "resistencia": 27.52,
@@ -13258,22 +13158,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 20.58,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 18.82,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 19.4838,
-      "mms21": 17.2471,
-      "mms50": 14.3722,
+      "mme9": 19.3511,
+      "mms21": 17.4333,
+      "mms50": 14.5722,
       "mms200": null
      },
-     "ifr14": 67.2,
+     "ifr14": 57.1,
      "macd": {
-      "macd": 1.7832,
-      "sinal": 1.5304,
-      "histograma": 0.2528
+      "macd": 1.6378,
+      "sinal": 1.5519,
+      "histograma": 0.0859
      },
      "suporte": 13.17,
      "resistencia": 22.54,
@@ -13555,41 +13455,35 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.76,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.06,
      "tendencia": "baixa",
      "vies": "baixa",
-     "pontuacao": -3,
+     "pontuacao": -2,
      "medias": {
-      "mme9": 17.7631,
-      "mms21": 18.1594,
-      "mms50": 19.2279,
+      "mme9": 17.0225,
+      "mms21": 17.9492,
+      "mms50": 19.1199,
       "mms200": null
      },
-     "ifr14": 41.5,
+     "ifr14": 33.1,
      "macd": {
-      "macd": -0.6049,
-      "sinal": -0.5153,
-      "histograma": -0.0895
+      "macd": -0.8691,
+      "sinal": -0.5861,
+      "histograma": -0.283
      },
-     "suporte": 16.1,
+     "suporte": 13.48,
      "resistencia": 21.25,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de baixa: preço abaixo das médias de 21 e 50 meses",
        "sinal": "baixa"
       },
       {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
+       "texto": "Fechou abaixo da banda de Bollinger inferior (esticado)",
+       "sinal": "neutro"
       }
      ]
     }
@@ -13825,31 +13719,37 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 24.08,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 21.87,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 0,
+     "pontuacao": -1,
      "medias": {
-      "mme9": 19.5186,
-      "mms21": 16.2829,
-      "mms50": 15.4913,
-      "mms200": 15.6867
+      "mme9": 19.9889,
+      "mms21": 16.7671,
+      "mms50": 15.5744,
+      "mms200": 15.7542
      },
-     "ifr14": 69.8,
+     "ifr14": 62.1,
      "macd": {
-      "macd": 1.7246,
-      "sinal": 0.8181,
-      "histograma": 0.9065
+      "macd": 1.8468,
+      "sinal": 1.0238,
+      "histograma": 0.823
      },
-     "suporte": 11.28,
+     "suporte": 12.16,
      "resistencia": 28.65,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Nuvem negra",
+       "sinal": "baixa",
+       "descricao": "Abriu acima e fechou abaixo da metade do candle de alta anterior."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
-       "texto": "Fechou acima da banda de Bollinger superior (esticado)",
-       "sinal": "neutro"
+       "texto": "Candle: Nuvem negra — Abriu acima e fechou abaixo da metade do candle de alta anterior.",
+       "sinal": "baixa"
       }
      ]
     }
@@ -14071,22 +13971,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 27.5,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 27,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 28.1231,
-      "mms21": 29.5686,
-      "mms50": 28.6788,
-      "mms200": 25.536
+      "mme9": 27.8985,
+      "mms21": 29.5819,
+      "mms50": 28.6232,
+      "mms200": 25.5745
      },
-     "ifr14": 47.1,
+     "ifr14": 46.1,
      "macd": {
-      "macd": -0.4976,
-      "sinal": 0.0212,
-      "histograma": -0.5189
+      "macd": -0.5777,
+      "sinal": -0.0986,
+      "histograma": -0.4792
      },
      "suporte": 23.77,
      "resistencia": 37.83,
@@ -14360,28 +14260,39 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 11.97,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 11.16,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 0,
+     "pontuacao": -1,
      "medias": {
-      "mme9": 10.4823,
-      "mms21": 8.8019,
-      "mms50": 8.5682,
-      "mms200": 9.2701
+      "mme9": 10.6178,
+      "mms21": 9.0136,
+      "mms50": 8.6226,
+      "mms200": 9.1983
      },
-     "ifr14": 67.9,
+     "ifr14": 61.5,
      "macd": {
-      "macd": 0.9015,
-      "sinal": 0.5731,
-      "histograma": 0.3285
+      "macd": 0.9161,
+      "sinal": 0.6417,
+      "histograma": 0.2745
      },
-     "suporte": 5.7526,
+     "suporte": 6.0527,
      "resistencia": 13.3,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Harami de baixa",
+       "sinal": "baixa",
+       "descricao": "Candle pequeno de baixa dentro do corpo de um candle de alta longo: a alta perdeu força."
+      }
+     ],
      "cruzamentos": [],
-     "sinais": []
+     "sinais": [
+      {
+       "texto": "Candle: Harami de baixa — Candle pequeno de baixa dentro do corpo de um candle de alta longo: a alta perdeu força.",
+       "sinal": "baixa"
+      }
+     ]
     }
    },
    "resumo": "Segundo as fontes, a cobertura é escassa: Bank of America (alvo R$ 13) e Rico (R$ 11,90, 31/07) têm compra; o JPMorgan teria elevado GGBR4 e GOAU4 para compra, sem data nem alvo na matéria. A Metalúrgica Gerdau acompanha os resultados da Gerdau (3T26: lucro líquido de R$ 1,52 bilhão) e pagou dividendo de R$ 0,16 por ação em dezembro (data-com 10/11; pagamento em 15 ou 16/12, conforme a fonte). A Brapi registra em 01/12 a troca da PwC pela KPMG como auditora das contas de 2027 de Gerdau, Metalúrgica Gerdau e Seiva. O StockAnalysis (S&P Global, 23/12) mostra 4 analistas, com consenso de compra (1 compra forte, 1 compra, 2 neutro) e alvo médio de R$ 12,90 (faixa R$ 10,30 a R$ 15,00), sem nomear as casas. A Brapi não traz novas recomendações para a GOAU4 em dezembro.",
@@ -14655,24 +14566,24 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 30.87,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 28.16,
      "tendencia": "alta",
      "vies": "alta",
      "pontuacao": 2,
      "medias": {
-      "mme9": 29.2965,
-      "mms21": 28.7676,
-      "mms50": 26.4426,
-      "mms200": 20.9825
+      "mme9": 29.0692,
+      "mms21": 29.0324,
+      "mms50": 26.4786,
+      "mms200": 21.0734
      },
-     "ifr14": 54.4,
+     "ifr14": 50,
      "macd": {
-      "macd": 1.0009,
-      "sinal": 1.2683,
-      "histograma": -0.2674
+      "macd": 0.8435,
+      "sinal": 1.1833,
+      "histograma": -0.3399
      },
-     "suporte": 22.16,
+     "suporte": 22.51,
      "resistencia": 39.38,
      "candles": [],
      "cruzamentos": [],
@@ -14985,41 +14896,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 41.53,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 38.96,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 40.4866,
-      "mms21": 39.0705,
-      "mms50": 36.9146,
-      "mms200": 26.5362
+      "mme9": 40.1813,
+      "mms21": 39.3229,
+      "mms50": 36.89,
+      "mms200": 26.6667
      },
-     "ifr14": 56.7,
+     "ifr14": 50.2,
      "macd": {
-      "macd": 1.3002,
-      "sinal": 1.3545,
-      "histograma": -0.0542
+      "macd": 1.1024,
+      "sinal": 1.3041,
+      "histograma": -0.2017
      },
      "suporte": 32.84,
      "resistencia": 46.91,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -15280,24 +15181,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 10.28,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 8.62,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -2,
      "medias": {
-      "mme9": 12.0662,
-      "mms21": 14.3081,
-      "mms50": 14.9861,
-      "mms200": 18.0273
+      "mme9": 11.377,
+      "mms21": 14.1362,
+      "mms50": 14.5967,
+      "mms200": 18.0412
      },
-     "ifr14": 40.4,
+     "ifr14": 37.2,
      "macd": {
-      "macd": -1.3595,
-      "sinal": -0.8955,
-      "histograma": -0.4641
+      "macd": -1.5738,
+      "sinal": -1.0312,
+      "histograma": -0.5427
      },
-     "suporte": 8.68,
+     "suporte": 8.52,
      "resistencia": 19.87,
      "candles": [],
      "cruzamentos": [],
@@ -15608,31 +15509,41 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 44.55,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 42.28,
      "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "vies": "neutro",
+     "pontuacao": 1,
      "medias": {
-      "mme9": 44.8524,
-      "mms21": 44.1852,
-      "mms50": 38.1822,
-      "mms200": 27.4437
+      "mme9": 44.3379,
+      "mms21": 44.4033,
+      "mms50": 38.3194,
+      "mms200": 27.5709
      },
-     "ifr14": 53.9,
+     "ifr14": 49.7,
      "macd": {
-      "macd": 2.0924,
-      "sinal": 2.8152,
-      "histograma": -0.7228
+      "macd": 1.7417,
+      "sinal": 2.6005,
+      "histograma": -0.8587
      },
-     "suporte": 36.06,
+     "suporte": 36.8,
      "resistencia": 57.21,
      "candles": [],
-     "cruzamentos": [],
+     "cruzamentos": [
+      {
+       "nome": "MME 9 × MMS 21 (curto prazo)",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      }
+     ],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
+      },
+      {
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -15917,22 +15828,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 5.29,
-     "tendencia": "lateral",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 4.84,
+     "tendencia": "baixa",
+     "vies": "baixa",
+     "pontuacao": -3,
      "medias": {
-      "mme9": 5.1748,
-      "mms21": 5.3148,
-      "mms50": 5.2562,
+      "mme9": 5.1079,
+      "mms21": 5.2505,
+      "mms50": 5.287,
       "mms200": null
      },
-     "ifr14": 49.7,
+     "ifr14": 46.3,
      "macd": {
-      "macd": -0.1147,
-      "sinal": -0.1224,
-      "histograma": 0.0077
+      "macd": -0.1346,
+      "sinal": -0.1248,
+      "histograma": -0.0098
      },
      "suporte": 4.08,
      "resistencia": 7.07,
@@ -15940,14 +15851,18 @@
      "cruzamentos": [
       {
        "nome": "MACD × linha de sinal",
-       "sinal": "alta",
-       "data": "2026-11-01"
+       "sinal": "baixa",
+       "data": "2026-12-01"
       }
      ],
      "sinais": [
       {
-       "texto": "MACD × linha de sinal para alta em 01/11/2026",
-       "sinal": "alta"
+       "texto": "Tendência de baixa: preço abaixo das médias de 21 e 50 meses",
+       "sinal": "baixa"
+      },
+      {
+       "texto": "MACD × linha de sinal para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -16188,41 +16103,35 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 45.5,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 40.32,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 48.1778,
-      "mms21": 49.2276,
-      "mms50": 37.797,
-      "mms200": 22.8213
+      "mme9": 46.6063,
+      "mms21": 49.2429,
+      "mms50": 38.1386,
+      "mms200": 22.9781
      },
-     "ifr14": 50.3,
+     "ifr14": 42.5,
      "macd": {
-      "macd": 2.6468,
-      "sinal": 4.0136,
-      "histograma": -1.3668
+      "macd": 1.8195,
+      "sinal": 3.5748,
+      "histograma": -1.7553
      },
-     "suporte": 38.43,
+     "suporte": 39.8,
      "resistencia": 57.21,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
       },
       {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
+       "texto": "Fechou abaixo da banda de Bollinger inferior (esticado)",
+       "sinal": "neutro"
       }
      ]
     }
@@ -16421,22 +16330,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 3.95,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 3.11,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -4,
      "medias": {
-      "mme9": 4.1005,
-      "mms21": 5.4357,
-      "mms50": 10.9234,
-      "mms200": 10.9638
+      "mme9": 3.9024,
+      "mms21": 5.2319,
+      "mms50": 10.6484,
+      "mms200": 10.9548
      },
-     "ifr14": 35.3,
+     "ifr14": 32.4,
      "macd": {
-      "macd": -2.1338,
-      "sinal": -2.2923,
-      "histograma": 0.1586
+      "macd": -2.0855,
+      "sinal": -2.251,
+      "histograma": 0.1655
      },
      "suporte": 2.16,
      "resistencia": 8.78,
@@ -16681,24 +16590,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 25.13,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 22.34,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 23.037,
-      "mms21": 23.609,
-      "mms50": 29.376,
-      "mms200": 26.0743
+      "mme9": 22.8976,
+      "mms21": 23.7505,
+      "mms50": 28.8066,
+      "mms200": 26.066
      },
-     "ifr14": 51.1,
+     "ifr14": 45.9,
      "macd": {
-      "macd": -1.3399,
-      "sinal": -1.7856,
-      "histograma": 0.4457
+      "macd": -1.3029,
+      "sinal": -1.689,
+      "histograma": 0.3861
      },
-     "suporte": 19.06,
+     "suporte": 19.41,
      "resistencia": 30,
      "candles": [],
      "cruzamentos": [],
@@ -17010,33 +16919,28 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 22.99,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 20.33,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": 0,
      "medias": {
-      "mme9": 23.5672,
-      "mms21": 26.1352,
-      "mms50": 22.2704,
-      "mms200": 17.6374
+      "mme9": 22.9197,
+      "mms21": 25.9652,
+      "mms50": 22.305,
+      "mms200": 17.6341
      },
-     "ifr14": 48.5,
+     "ifr14": 45.4,
      "macd": {
-      "macd": -0.1505,
-      "sinal": 0.8199,
-      "histograma": -0.9704
+      "macd": -0.4354,
+      "sinal": 0.5689,
+      "histograma": -1.0043
      },
      "suporte": 16.26,
      "resistencia": 39.06,
      "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "Segundo o InfoMoney (14/12), o Bradesco BBI reiterou compra para a Cyrela com alvo de R$ 27 e a manteve como preferida em média e alta renda, citando lucros mais resilientes, carteira de pedidos robusta e 50% de exposição ao MCMV; vê vendas do setor em queda de 23% em 10 meses, estoques de 14,2 meses e juros altos sem alívio até 2027. Itaú BBA (compra, R$ 33) e BTG (compra, R$ 40) também recomendam compra. A Brapi registra recompra de até 28,5 milhões de ações (13/11). No 3T26 (12/11), segundo o Diário do Grande ABC, a Cyrela teve lucro líquido de R$ 481 milhões (-21%), receita líquida de R$ 2,38 bilhões (+12%), margem bruta de 34,0%, lançamentos de R$ 2,86 bilhões (-16%) e vendas líquidas de R$ 2,12 bilhões (-14%). Segundo a brapi (14/12), o BBI cita ainda negociação a 0,8 vez o valor patrimonial, ROE de 17% e P/L 2027 de 4,1 vezes. Segundo a Exame (01/12), a empresa deve reduzir lançamentos de médio e alto padrão em 2027, por crédito imobiliário mais caro e custos de obra em alta, e acelerar na baixa renda; o CFO Miguel Mickelberg citou dívida líquida de cerca de 9% do patrimônio no 3T26 e retorno de caixa via recompras e dividendos. Segundo a Brapi (23/12), o Bradesco BBI cortou em 49% a projeção de lucro de 2027 da Plano & Plano e o Santander manteve a Cury como preferida do setor de construção.",
@@ -17298,31 +17202,37 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 25.13,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 22.94,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": -1,
      "medias": {
-      "mme9": 25.0494,
-      "mms21": 24.6471,
-      "mms50": 22.404,
+      "mme9": 24.6276,
+      "mms21": 24.8586,
+      "mms50": 22.4244,
       "mms200": null
      },
-     "ifr14": 52.6,
+     "ifr14": 47.6,
      "macd": {
-      "macd": 0.8964,
-      "sinal": 1.2618,
-      "histograma": -0.3654
+      "macd": 0.6638,
+      "sinal": 1.1422,
+      "histograma": -0.4784
      },
-     "suporte": 18.04,
+     "suporte": 18.5,
      "resistencia": 33.6,
      "candles": [],
-     "cruzamentos": [],
+     "cruzamentos": [
+      {
+       "nome": "MME 9 × MMS 21 (curto prazo)",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      }
+     ],
      "sinais": [
       {
-       "texto": "Tendência de alta: preço acima das médias de 21 e 50 meses",
-       "sinal": "alta"
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
+       "sinal": "baixa"
       }
      ]
     }
@@ -17607,49 +17517,28 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 28.86,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 26.75,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 30.2038,
-      "mms21": 31.6581,
-      "mms50": 23.4618,
+      "mme9": 29.5131,
+      "mms21": 31.7629,
+      "mms50": 23.7476,
       "mms200": null
      },
-     "ifr14": 50.2,
+     "ifr14": 47.5,
      "macd": {
-      "macd": 1.6256,
-      "sinal": 2.964,
-      "histograma": -1.3385
+      "macd": 1.2088,
+      "sinal": 2.613,
+      "histograma": -1.4042
      },
      "suporte": 19.6,
      "resistencia": 41.76,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
-     "cruzamentos": [
-      {
-       "nome": "MME 9 × MMS 21 (curto prazo)",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
-     "sinais": [
-      {
-       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/10/2026",
-       "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
-      }
-     ]
+     "candles": [],
+     "cruzamentos": [],
+     "sinais": []
     }
    },
    "resumo": "A Cury reportou no 3T26 lucro líquido recorde de R$ 313,9 milhões (+23%), receita de R$ 1,84 bilhão e ROE de 71%, com distratos de 15% das vendas brutas como ponto de atenção. As casas consultadas recomendam compra (BTG R$ 42, Itaú BBA R$ 44, BB Investimentos R$ 42, Genial R$ 46, Bradesco BBI R$ 44, Goldman R$ 43). Segundo a brapi (23/12/2026, a partir do InfoMoney), o Santander mantém a Cury como principal escolha do setor para 2027 e o Bradesco BBI cortou em 6% o lucro projetado de 2027 da empresa, o menor corte entre as construtoras de baixa renda. A Cury aprovou R$ 120 milhões em dividendos intercalares (R$ 0,3922 por ação, data-base 30/12, pagamento em 14/01/2027).",
@@ -17962,39 +17851,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 13.28,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 11.98,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 11.9857,
-      "mms21": 11.1529,
-      "mms50": 12.0362,
+      "mme9": 11.9845,
+      "mms21": 11.369,
+      "mms50": 11.9774,
       "mms200": null
      },
-     "ifr14": 56.1,
+     "ifr14": 51.2,
      "macd": {
-      "macd": 0.2049,
-      "sinal": -0.0004,
-      "histograma": 0.2054
+      "macd": 0.2003,
+      "sinal": 0.0397,
+      "histograma": 0.1606
      },
-     "suporte": 7.34,
+     "suporte": 8.7,
      "resistencia": 16.36,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "As fontes são majoritariamente neutras: seis de sete casas neutras (alvos de R$ 11,50 a R$ 17) e o BTG com compra (R$ 20,90, 27/11). Em 02/12 o Morgan Stanley manteve neutro com alvo de R$ 15, citando alavancagem perto de 6x dívida líquida/Ebitda, com queda esperada a 3,5x em 2029 (Brapi). No 3T26 a Auren teve lucro líquido de R$ 150,4 mi, Ebitda ajustado de R$ 1,19 bi e alavancagem de 4,7x. Não foram encontradas revisões nem notícias da empresa depois de 03/12, nem confirmação do início da operação comercial de Cajuína III.",
@@ -18254,24 +18132,24 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.66,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.96,
      "tendencia": "lateral",
      "vies": "baixa",
-     "pontuacao": -2,
+     "pontuacao": -3,
      "medias": {
-      "mme9": 20.0282,
-      "mms21": 19.5929,
-      "mms50": 21.1304,
-      "mms200": 16.3484
+      "mme9": 19.0146,
+      "mms21": 19.4524,
+      "mms50": 20.9494,
+      "mms200": 16.3322
      },
-     "ifr14": 37.2,
+     "ifr14": 33.2,
      "macd": {
-      "macd": -0.0987,
-      "sinal": 0.173,
-      "histograma": -0.2717
+      "macd": -0.5072,
+      "sinal": 0.037,
+      "histograma": -0.5442
      },
-     "suporte": 14.94,
+     "suporte": 14.67,
      "resistencia": 25.63,
      "candles": [
       {
@@ -18282,12 +18160,21 @@
      ],
      "cruzamentos": [
       {
+       "nome": "MME 9 × MMS 21 (curto prazo)",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      },
+      {
        "nome": "MACD × linha de sinal",
        "sinal": "baixa",
        "data": "2026-11-01"
       }
      ],
      "sinais": [
+      {
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
+       "sinal": "baixa"
+      },
       {
        "texto": "MACD × linha de sinal para baixa em 01/11/2026",
        "sinal": "baixa"
@@ -18508,43 +18395,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 12.16,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 8.96,
      "tendencia": "lateral",
      "vies": "neutro",
-     "pontuacao": 1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 7.6263,
-      "mms21": 8.0371,
-      "mms50": 14.8352,
+      "mme9": 7.893,
+      "mms21": 8.0034,
+      "mms50": 14.2181,
       "mms200": null
      },
-     "ifr14": 52.1,
+     "ifr14": 46.6,
      "macd": {
-      "macd": -2.941,
-      "sinal": -4.1851,
-      "histograma": 1.2442
+      "macd": -2.6218,
+      "sinal": -3.8725,
+      "histograma": 1.2507
      },
      "suporte": 3.76,
      "resistencia": 13.93,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Fechou acima da banda de Bollinger superior (esticado)",
-       "sinal": "neutro"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "Segundo a Brapi (17/12, com base no InfoMoney), a XP manteve neutro com alvo de R$ 10,50 para o fim de 2027 (cerca de 23% de potencial) e elevou o lucro previsto para 2027 em 21%, a R$ 561 mi, e para 2028 em 30%, a R$ 896 mi, citando o fechamento de cerca de 300 lojas da Casas Bahia (até R$ 1,4 bi de GMV adicional), a venda de estoque próprio em Amazon, Mercado Livre e Shopee e a parceria com a Meta; os riscos são economia estagnada, juros altos e endividamento das famílias. O Safra (07/12) elevou o alvo de R$ 6 para R$ 11 mantendo neutro, mas aponta fluxo de caixa livre negativo de R$ 630 mi em 12 meses, 79% do lucro de 2027 vindo de créditos tributários e múltiplo de 14 vezes o lucro de 2027, 40% acima do varejo. O Citi (01/12) elevou o alvo de R$ 6 para R$ 13 mantendo neutro/alto risco, após alta de mais de 127% da ação em novembro (fechamento de R$ 12,16 em 30/11). O Goldman (12/11) tem compra com alvo de R$ 11,50 e lucro de R$ 782 mi em 2027; o JPMorgan mantém venda e cita diluição teórica de 67% caso toda a emissão de até 1,55 bi de ações seja usada. O BB-BI teria elevado o alvo de R$ 9,60 para R$ 11,50 com neutro em 15/12 (visto só em resultado de busca; a página não abriu). Em 16/12 a Magalu disse mirar cerca de R$ 70 bi em vendas em 2027 (R$ 62 bi nos 12 meses até setembro, segundo o Valor), concentrando-se em casa e tecnologia. Em 22/12, segundo a Brapi (a partir do Brazil Journal e do Money Times), a Magalu alongou R$ 2 bi em debêntures com o Banco do Brasil para 2029-2030 (CDI + 1,95% ao ano, contra CDI + 1,75%); a dívida bruta era de cerca de R$ 4 bi em outubro e o caixa, de cerca de R$ 2 bi. Em 23/12 a Brapi informou que os acionistas aprovaram, com 82,75% dos votos, o fim da poison pill do estatuto; nenhuma das duas matérias traz recomendação de analista. Não achei revisão de casa posterior a 17/12. Atualização: segundo a Brapi (25/12), o 3T26 trouxe prejuízo líquido de R$ 10,7 mi (contra lucro de R$ 84,6 mi um ano antes), lucro ajustado de R$ 13,9 mi (-34,6%, abaixo dos R$ 31 mi estimados), Ebitda ajustado de R$ 710 mi (previsão de R$ 731 mi) e receita líquida de R$ 8,9 bi (-0,9%); a participação do digital nas vendas caiu de 68,6% para 64,2%. A mesma matéria cita o Itaú BBA com compra e alvo de R$ 16 para o fim de 2027 (data da revisão não informada). Segundo a Brapi (27/12), a ação fechou 2026 com retorno de 1,13% com dividendos, após cair 58,23% em 26/10, subir 127,29% em novembro e cair 26,3% em dezembro, a R$ 8,96.",
@@ -18787,41 +18659,41 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 4.72,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 4.06,
      "tendencia": "baixa",
-     "vies": "baixa",
-     "pontuacao": -2,
+     "vies": "neutro",
+     "pontuacao": -1,
      "medias": {
-      "mme9": 7.9326,
-      "mms21": 13.3705,
-      "mms50": 27.7046,
+      "mme9": 7.158,
+      "mms21": 12.08,
+      "mms50": 27.1344,
       "mms200": null
      },
-     "ifr14": 30.7,
+     "ifr14": 30.1,
      "macd": {
-      "macd": -7.1907,
-      "sinal": -7.1557,
-      "histograma": -0.035
+      "macd": -7.0912,
+      "sinal": -7.1428,
+      "histograma": 0.0516
      },
-     "suporte": 4.26,
+     "suporte": 3.71,
      "resistencia": 38.8,
-     "candles": [
+     "candles": [],
+     "cruzamentos": [
       {
-       "nome": "Doji",
-       "sinal": "neutro",
-       "descricao": "Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão."
+       "nome": "MACD × linha de sinal",
+       "sinal": "alta",
+       "data": "2026-12-01"
       }
      ],
-     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de baixa: preço abaixo das médias de 21 e 50 meses",
        "sinal": "baixa"
       },
       {
-       "texto": "Candle: Doji — Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão.",
-       "sinal": "neutro"
+       "texto": "MACD × linha de sinal para alta em 01/12/2026",
+       "sinal": "alta"
       }
      ]
     }
@@ -19010,22 +18882,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 1.99,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 1.71,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 2.308,
-      "mms21": 2.715,
-      "mms50": 2.3158,
+      "mme9": 2.1884,
+      "mms21": 2.706,
+      "mms50": 2.2901,
       "mms200": null
      },
-     "ifr14": 44.6,
+     "ifr14": 41.9,
      "macd": {
-      "macd": -0.0774,
-      "sinal": 0.0751,
-      "histograma": -0.1525
+      "macd": -0.1262,
+      "sinal": 0.0348,
+      "histograma": -0.1611
      },
      "suporte": 1.37,
      "resistencia": 4.75,
@@ -19248,43 +19120,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 10.17,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 3,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 9.38,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": 0,
      "medias": {
-      "mme9": 11.2869,
-      "mms21": 13.2633,
-      "mms50": 9.8709,
-      "mms200": 4.9114
+      "mme9": 10.9055,
+      "mms21": 13.2111,
+      "mms50": 9.9449,
+      "mms200": 4.9412
      },
-     "ifr14": 45.5,
+     "ifr14": 43.3,
      "macd": {
-      "macd": -0.009,
-      "sinal": 0.8714,
-      "histograma": -0.8804
+      "macd": -0.1926,
+      "sinal": 0.6586,
+      "histograma": -0.8512
      },
      "suporte": 7.79,
      "resistencia": 19.04,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "Segundo o Itaú BBA (18/11, via brapi), a Direcional manteve recomendação de compra com alvo cortado de R$ 18 para R$ 15, citando cancelamentos de 21% das vendas brutas no 3T26 (pressão da redução de crédito imobiliário da Caixa), corte de 11% na receita e de 22% no lucro projetados para 2027, ambiente mais difícil no Minha Casa, Minha Vida e margens pressionadas; as ações negociam a 4,7 vezes o lucro projetado de 2027, com dividend yield estimado em 6%. Em 02/12, segundo a brapi, o Bradesco BBI escolheu Cury e Direcional como destaques do setor, sem detalhar rating na página. Em 17/12, o conselho aprovou dividendos intermediários de R$ 259,4 milhões (R$ 0,50 por ação), com data-com em 28/12 e pagamento em 12/01/2027. Em 07/12, a empresa propôs assumir 30% da Pacaembu em acordo de R$ 532 milhões, sem desembolso de caixa (memorando não vinculante). Pelo memorando (Money Times/Reuters, 07/12), os acionistas da Pacaembu ficariam com 10,5% da Direcional. As ações subiram 6,74% na semana de 14 a 18/12 (Money Times, 19/12). Segundo a Brapi (23/12), o Bradesco BBI cortou em 49% a projeção de lucro de 2027 da Plano & Plano e o Santander manteve a Cury como preferida do setor de construção.",
@@ -19477,31 +19334,36 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 13.1,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 10.75,
      "tendencia": "baixa",
      "vies": "baixa",
-     "pontuacao": -3,
+     "pontuacao": -4,
      "medias": {
-      "mme9": 17.4931,
-      "mms21": 18.2443,
-      "mms50": 24.822,
+      "mme9": 16.1445,
+      "mms21": 17.6562,
+      "mms50": 24.1215,
       "mms200": null
      },
-     "ifr14": 37.9,
+     "ifr14": 35,
      "macd": {
-      "macd": -1.9885,
-      "sinal": -2.1391,
-      "histograma": 0.1505
+      "macd": -2.4077,
+      "sinal": -2.1928,
+      "histograma": -0.2149
      },
-     "suporte": 11.92,
-     "resistencia": 23.63,
+     "suporte": 10.1,
+     "resistencia": 22.28,
      "candles": [],
      "cruzamentos": [
       {
        "nome": "MME 9 × MMS 21 (curto prazo)",
        "sinal": "baixa",
        "data": "2026-11-01"
+      },
+      {
+       "nome": "MACD × linha de sinal",
+       "sinal": "baixa",
+       "data": "2026-12-01"
       }
      ],
      "sinais": [
@@ -19511,6 +19373,10 @@
       },
       {
        "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/11/2026",
+       "sinal": "baixa"
+      },
+      {
+       "texto": "MACD × linha de sinal para baixa em 01/12/2026",
        "sinal": "baixa"
       },
       {
@@ -19713,22 +19579,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 11.41,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 9.96,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -2,
      "medias": {
-      "mme9": 10.4077,
-      "mms21": 12.0929,
-      "mms50": 13.0952,
-      "mms200": 18.3659
+      "mme9": 10.3182,
+      "mms21": 12.0176,
+      "mms50": 12.9718,
+      "mms200": 18.3824
      },
-     "ifr14": 48.8,
+     "ifr14": 45.4,
      "macd": {
-      "macd": -1.1408,
-      "sinal": -1.1056,
-      "histograma": -0.0351
+      "macd": -1.1127,
+      "sinal": -1.1071,
+      "histograma": -0.0057
      },
      "suporte": 7.02,
      "resistencia": 17.8,
@@ -20039,22 +19905,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 5.21,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 4.57,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -3,
      "medias": {
-      "mme9": 6.5965,
-      "mms21": 6.2152,
-      "mms50": 6.8564,
-      "mms200": 9.2168
+      "mme9": 6.1912,
+      "mms21": 6.1624,
+      "mms50": 6.8032,
+      "mms200": 9.0994
      },
-     "ifr14": 43.2,
+     "ifr14": 40.8,
      "macd": {
-      "macd": -0.0854,
-      "sinal": -0.0214,
-      "histograma": -0.064
+      "macd": -0.2445,
+      "sinal": -0.0661,
+      "histograma": -0.1785
      },
      "suporte": 3.9,
      "resistencia": 12.18,
@@ -20351,39 +20217,28 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 3.74,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 3.11,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 4.8596,
-      "mms21": 6.1068,
-      "mms50": 5.4325,
-      "mms200": 3.4028
+      "mme9": 4.5097,
+      "mms21": 5.9899,
+      "mms50": 5.4511,
+      "mms200": 3.4105
      },
-     "ifr14": 35.1,
+     "ifr14": 32,
      "macd": {
-      "macd": -0.4701,
-      "sinal": -0.0432,
-      "histograma": -0.4269
+      "macd": -0.5984,
+      "sinal": -0.1543,
+      "histograma": -0.4442
      },
-     "suporte": 3.33,
+     "suporte": 2.98,
      "resistencia": 9.0182,
-     "candles": [
-      {
-       "nome": "Doji",
-       "sinal": "neutro",
-       "descricao": "Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
-     "sinais": [
-      {
-       "texto": "Candle: Doji — Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão.",
-       "sinal": "neutro"
-      }
-     ]
+     "sinais": []
     }
    },
    "resumo": "Segundo as fontes, a Marcopolo teve no 3T26 lucro de R$ 186,5 milhões (-43,4%), Ebitda de R$ 274,1 milhões (-34,7%) e produção 25% menor; as ações caem cerca de 49% em 2026 e a dívida líquida industrial é de R$ 341,1 milhões (0,3x o Ebitda). Em dezembro o Itaú BBA cortou o alvo para R$ 5 (vê recuperação da demanda só no 2º semestre de 2027), o Bradesco BBI rebaixou para neutra (R$ 4) e o JPMorgan rebaixou para venda. A lista de analistas do RI (15/12), reproduzida pelo Diário do Transporte (21/12), soma 5 compras, 4 neutras e 1 venda, com alvos de R$ 4 a R$ 7. A empresa aprovou dividendo de R$ 0,08 por ação (ex em 23/12; pagamento a partir de 06/01/2027).",
@@ -20655,41 +20510,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 4.01,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 2.97,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -2,
      "medias": {
-      "mme9": 5.4316,
-      "mms21": 7.2005,
-      "mms50": 10.8752,
-      "mms200": 13.7687
+      "mme9": 4.9393,
+      "mms21": 6.891,
+      "mms50": 10.689,
+      "mms200": 13.6046
      },
-     "ifr14": 34.1,
+     "ifr14": 31.5,
      "macd": {
-      "macd": -1.9834,
-      "sinal": -1.8826,
-      "histograma": -0.1008
+      "macd": -2.0704,
+      "sinal": -1.9202,
+      "histograma": -0.1503
      },
-     "suporte": 3.24,
+     "suporte": 2.46,
      "resistencia": 11.32,
-     "candles": [
-      {
-       "nome": "Doji",
-       "sinal": "neutro",
-       "descricao": "Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de baixa: preço abaixo das médias de 50 e 200 meses",
        "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Doji — Indecisão (abertura ≈ fechamento) depois de queda: pode anteceder reversão.",
-       "sinal": "neutro"
       }
      ]
     }
@@ -20899,31 +20744,41 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 18.21,
-     "tendencia": "alta",
-     "vies": "alta",
-     "pontuacao": 2,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 16.07,
+     "tendencia": "lateral",
+     "vies": "neutro",
+     "pontuacao": -1,
      "medias": {
-      "mme9": 25.8863,
-      "mms21": 25.6829,
-      "mms50": 16.9574,
-      "mms200": 12.1112
+      "mme9": 23.923,
+      "mms21": 25.791,
+      "mms50": 17.1595,
+      "mms200": 12.1667
      },
-     "ifr14": 43.6,
+     "ifr14": 41.4,
      "macd": {
-      "macd": 2.316,
-      "sinal": 3.7581,
-      "histograma": -1.4422
+      "macd": 1.3485,
+      "sinal": 3.2762,
+      "histograma": -1.9277
      },
-     "suporte": 13.1,
+     "suporte": 14.12,
      "resistencia": 37.94,
      "candles": [],
-     "cruzamentos": [],
+     "cruzamentos": [
+      {
+       "nome": "MME 9 × MMS 21 (curto prazo)",
+       "sinal": "baixa",
+       "data": "2026-12-01"
+      }
+     ],
      "sinais": [
       {
-       "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
-       "sinal": "alta"
+       "texto": "MME 9 × MMS 21 (curto prazo) para baixa em 01/12/2026",
+       "sinal": "baixa"
+      },
+      {
+       "texto": "Fechou abaixo da banda de Bollinger inferior (esticado)",
+       "sinal": "neutro"
       }
      ]
     }
@@ -21180,22 +21035,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 16.79,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 13.89,
      "tendencia": "baixa",
      "vies": "neutro",
      "pontuacao": -1,
      "medias": {
-      "mme9": 18.6867,
-      "mms21": 25.9076,
-      "mms50": 46.1568,
+      "mme9": 17.7273,
+      "mms21": 25.4024,
+      "mms50": 44.3446,
       "mms200": null
      },
-     "ifr14": 34.8,
+     "ifr14": 32.5,
      "macd": {
-      "macd": -8.3328,
-      "sinal": -8.548,
-      "histograma": 0.2152
+      "macd": -8.2328,
+      "sinal": -8.485,
+      "histograma": 0.2522
      },
      "suporte": 13.29,
      "resistencia": 45.66,
@@ -21564,41 +21419,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 5.82,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 4.73,
      "tendencia": "baixa",
-     "vies": "neutro",
-     "pontuacao": -1,
+     "vies": "baixa",
+     "pontuacao": -2,
      "medias": {
-      "mme9": 5.7497,
-      "mms21": 6.5786,
-      "mms50": 7.4088,
-      "mms200": 10.6793
+      "mme9": 5.5457,
+      "mms21": 6.5605,
+      "mms50": 7.2998,
+      "mms200": 10.647
      },
-     "ifr14": 46.7,
+     "ifr14": 43.1,
      "macd": {
-      "macd": -0.6632,
-      "sinal": -0.493,
-      "histograma": -0.1701
+      "macd": -0.7129,
+      "sinal": -0.537,
+      "histograma": -0.1759
      },
      "suporte": 3.85,
      "resistencia": 10.53,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de baixa: preço abaixo das médias de 50 e 200 meses",
        "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
       }
      ]
     }
@@ -21831,28 +21676,33 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 17.79,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 14.25,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 22.0077,
-      "mms21": 25.5467,
-      "mms50": 25.2936,
+      "mme9": 20.4561,
+      "mms21": 25.2781,
+      "mms50": 25.0424,
       "mms200": null
      },
-     "ifr14": 39.1,
+     "ifr14": 35.1,
      "macd": {
-      "macd": -1.5526,
-      "sinal": -0.4096,
-      "histograma": -1.143
+      "macd": -2.1245,
+      "sinal": -0.7526,
+      "histograma": -1.3719
      },
-     "suporte": 15.64,
+     "suporte": 13.78,
      "resistencia": 36.65,
      "candles": [],
      "cruzamentos": [],
-     "sinais": []
+     "sinais": [
+      {
+       "texto": "Fechou abaixo da banda de Bollinger inferior (esticado)",
+       "sinal": "neutro"
+      }
+     ]
     }
    },
    "resumo": "O Citi (30/11) manteve compra, cortou o alvo de R$ 30 para R$ 25 (fim de 2027) e voltou a classificar a ação como de alto risco, citando execução inconstante, vendas em mesmas lojas de 0% no 3T26 e projeção de 6,0% para 2027 (antes 7,9%), com ouro e prata em queda como ponto favorável de custo, segundo o BP Money. O BTG (02/12) está neutro com alvo de R$ 25 e o Morgan Stanley (04/12) manteve a Vivara entre as favoritas do varejo, com alvo de R$ 23 (antes R$ 31); o Itaú BBA manteve compra com alvo de R$ 33 após o 3T26. No 3T26 o lucro líquido caiu 22% (R$ 119,9 milhões, segundo a brapi) e a ação recuou cerca de 8% no dia. Não encontrei revisão de casa nova após 04/12. Segundo a brapi (página aberta em 22/12, itens até 04/12), o conselho aprovou recompra de até 10% das ações em circulação e o lucro do 3T26 caiu 22,2% (a brapi cita R$ 119,9 milhões; outra fonte citou R$ 114,8 milhões, números divergentes).",
@@ -22088,25 +21938,25 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 4.03,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 3.81,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -2,
      "medias": {
-      "mme9": 3.938,
-      "mms21": 4.9486,
-      "mms50": 6.8546,
-      "mms200": 8.8871
+      "mme9": 3.9124,
+      "mms21": 4.829,
+      "mms50": 6.6572,
+      "mms200": 8.8695
      },
-     "ifr14": 43.2,
+     "ifr14": 42.1,
      "macd": {
-      "macd": -0.9234,
-      "sinal": -0.8782,
-      "histograma": -0.0451
+      "macd": -0.8826,
+      "sinal": -0.8791,
+      "histograma": -0.0035
      },
      "suporte": 2.41,
-     "resistencia": 7.8,
+     "resistencia": 7.58,
      "candles": [],
      "cruzamentos": [],
      "sinais": [
@@ -22366,22 +22216,22 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 3.42,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 2.94,
      "tendencia": "baixa",
      "vies": "baixa",
      "pontuacao": -2,
      "medias": {
-      "mme9": 3.3758,
-      "mms21": 3.75,
-      "mms50": 7.1016,
+      "mme9": 3.2887,
+      "mms21": 3.681,
+      "mms50": 6.8411,
       "mms200": null
      },
-     "ifr14": 44.6,
+     "ifr14": 42.6,
      "macd": {
-      "macd": -0.9993,
-      "sinal": -1.1902,
-      "histograma": 0.1909
+      "macd": -0.9702,
+      "sinal": -1.1462,
+      "histograma": 0.176
      },
      "suporte": 2.19,
      "resistencia": 6.97,
@@ -22666,22 +22516,22 @@
      "sinais": []
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 9.17,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 7,
      "tendencia": "lateral",
      "vies": "neutro",
      "pontuacao": 0,
      "medias": {
-      "mme9": 9.8898,
-      "mms21": 12.9514,
-      "mms50": 9.5126,
+      "mme9": 9.3118,
+      "mms21": 12.779,
+      "mms50": 9.5922,
       "mms200": null
      },
-     "ifr14": 45.3,
+     "ifr14": 41,
      "macd": {
-      "macd": -0.6445,
-      "sinal": 0.2009,
-      "histograma": -0.8454
+      "macd": -0.869,
+      "sinal": -0.0131,
+      "histograma": -0.8559
      },
      "suporte": 6.31,
      "resistencia": 21.3,
@@ -22930,41 +22780,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 7.32,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 5.16,
      "tendencia": "baixa",
-     "vies": "neutro",
-     "pontuacao": -1,
+     "vies": "baixa",
+     "pontuacao": -2,
      "medias": {
-      "mme9": 9.8117,
-      "mms21": 20.1362,
-      "mms50": 43.1942,
+      "mme9": 8.8814,
+      "mms21": 18.8033,
+      "mms50": 40.9574,
       "mms200": null
      },
-     "ifr14": 32.3,
+     "ifr14": 31.1,
      "macd": {
-      "macd": -12.7161,
-      "sinal": -13.6198,
-      "histograma": 0.9037
+      "macd": -12.3297,
+      "sinal": -13.3618,
+      "histograma": 1.032
      },
      "suporte": 3.95,
      "resistencia": 44.85,
-     "candles": [
-      {
-       "nome": "Engolfo de alta",
-       "sinal": "alta",
-       "descricao": "Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda."
-      }
-     ],
+     "candles": [],
      "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de baixa: preço abaixo das médias de 21 e 50 meses",
        "sinal": "baixa"
-      },
-      {
-       "texto": "Candle: Engolfo de alta — Candle de alta engoliu o corpo do candle de baixa anterior, depois de queda.",
-       "sinal": "alta"
       }
      ]
     }
@@ -23144,26 +22984,32 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 354,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 345.67,
      "tendencia": "alta",
      "vies": "neutro",
-     "pontuacao": 1,
+     "pontuacao": 0,
      "medias": {
-      "mme9": 315.6,
-      "mms21": 269.7,
-      "mms50": 223.73,
-      "mms200": 93.8985
+      "mme9": 321.62,
+      "mms21": 275.58,
+      "mms50": 227.58,
+      "mms200": 95.5803
      },
-     "ifr14": 73.7,
+     "ifr14": 70.4,
      "macd": {
-      "macd": 33.6596,
-      "sinal": 26.8752,
-      "histograma": 6.7844
+      "macd": 34.3865,
+      "sinal": 28.3775,
+      "histograma": 6.009
      },
-     "suporte": 169.21,
+     "suporte": 193.25,
      "resistencia": 360.83,
-     "candles": [],
+     "candles": [
+      {
+       "nome": "Enforcado",
+       "sinal": "baixa",
+       "descricao": "Sombra inferior longa depois de alta: sinal de cansaço dos compradores."
+      }
+     ],
      "cruzamentos": [],
      "sinais": [
       {
@@ -23171,7 +23017,11 @@
        "sinal": "alta"
       },
       {
-       "texto": "IFR(14) em 74: sobrecomprado",
+       "texto": "IFR(14) em 70: sobrecomprado",
+       "sinal": "baixa"
+      },
+      {
+       "texto": "Candle: Enforcado — Sombra inferior longa depois de alta: sinal de cansaço dos compradores.",
        "sinal": "baixa"
       }
      ]
@@ -23443,41 +23293,31 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 152.55,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 141.83,
      "tendencia": "alta",
-     "vies": "neutro",
-     "pontuacao": 1,
+     "vies": "alta",
+     "pontuacao": 2,
      "medias": {
-      "mme9": 193.4,
-      "mms21": 179.79,
-      "mms50": 116.69,
-      "mms200": 32.9239
+      "mme9": 183.09,
+      "mms21": 181.39,
+      "mms50": 119.26,
+      "mms200": 33.6311
      },
-     "ifr14": 46.4,
+     "ifr14": 43.9,
      "macd": {
-      "macd": 22.5617,
-      "sinal": 27.6754,
-      "histograma": -5.1136
+      "macd": 16.9764,
+      "sinal": 25.5356,
+      "histograma": -8.5591
      },
-     "suporte": 86.62,
+     "suporte": 110.82,
      "resistencia": 243.37,
      "candles": [],
-     "cruzamentos": [
-      {
-       "nome": "MACD × linha de sinal",
-       "sinal": "baixa",
-       "data": "2026-10-01"
-      }
-     ],
+     "cruzamentos": [],
      "sinais": [
       {
        "texto": "Tendência de alta: preço acima das médias de 50 e 200 meses",
        "sinal": "alta"
-      },
-      {
-       "texto": "MACD × linha de sinal para baixa em 01/10/2026",
-       "sinal": "baixa"
       }
      ]
     }
@@ -23936,30 +23776,30 @@
      ]
     },
     "mensal": {
-     "data_ultimo_candle": "2026-11-01",
-     "fechamento": 487.2,
+     "data_ultimo_candle": "2026-12-01",
+     "fechamento": 466.63,
      "tendencia": "alta",
      "vies": "neutro",
      "pontuacao": 1,
      "medias": {
-      "mme9": 475.55,
-      "mms21": 461.82,
-      "mms50": 401.44,
-      "mms200": 174.91
+      "mme9": 473.77,
+      "mms21": 466.17,
+      "mms50": 406.13,
+      "mms200": 177.09
      },
-     "ifr14": 55.2,
+     "ifr14": 52.5,
      "macd": {
-      "macd": 22.1329,
-      "sinal": 19.3528,
-      "histograma": 2.7801
+      "macd": 20.261,
+      "sinal": 19.5344,
+      "histograma": 0.7265
      },
-     "suporte": 344.79,
+     "suporte": 349.2,
      "resistencia": 559.15,
      "candles": [
       {
-       "nome": "Engolfo de baixa",
+       "nome": "Enforcado",
        "sinal": "baixa",
-       "descricao": "Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta."
+       "descricao": "Sombra inferior longa depois de alta: sinal de cansaço dos compradores."
       }
      ],
      "cruzamentos": [],
@@ -23969,7 +23809,7 @@
        "sinal": "alta"
       },
       {
-       "texto": "Candle: Engolfo de baixa — Candle de baixa engoliu o corpo do candle de alta anterior, depois de alta.",
+       "texto": "Candle: Enforcado — Sombra inferior longa depois de alta: sinal de cansaço dos compradores.",
        "sinal": "baixa"
       }
      ]
