@@ -1,0 +1,2206 @@
+{
+ "data": "2026-12-29",
+ "gerado_em": "2026-12-29T07:01:39.084Z",
+ "materias": [
+  {
+   "id": "eco-estudo",
+   "secao": "economia",
+   "titulo": "Treinar diretores de escola direto, sem intermediários, melhorou a gestão no México, mas não as notas dos alunos",
+   "texto": "Treinar bem o diretor de escola basta para os alunos aprenderem mais? Um grande experimento no México sugere que não, pelo menos em dois anos.\n\nPesquisadores sortearam 1.198 escolas públicas de ensino fundamental. Em parte delas, os diretores receberam o curso direto de formadores profissionais. Nas outras, o curso chegou em cascata: os formadores treinaram outros multiplicadores, que então treinaram os diretores (o modelo \"treinar o treinador\"). O conteúdo foi o mesmo: como coletar dados sobre a leitura e a matemática básica dos alunos e usá-los para dar retorno aos professores sobre suas aulas.\n\nDepois de dois anos, as escolas treinadas diretamente tinham uma gestão um pouco melhor: 0,13 desvio-padrão a mais na medida de capacidade de gestão, em comparação com as escolas do modelo em cascata. Mas as notas dos alunos não mudaram de forma relevante. Os autores dizem que dá para descartar um efeito maior que 0,08 desvio-padrão nos testes.\n\nO que isso muda na prática? Governos costumam usar a cascata porque custa menos e alcança mais escolas. O estudo mostra que o formato direto melhora a gestão, mas que gestão melhor nem sempre vira aprendizado rápido. Quem decide onde investir em educação precisa medir o resultado nas salas de aula, e não só no treinamento.\n\nEste é um documento de trabalho, publicado em 26 de dezembro de 2026 no repositório arXiv, e ainda não foi revisado por outros pesquisadores.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista em uma escola pública de ensino fundamental no México: uma diretora e três professores, sentados em torno de uma mesa em uma sala simples, examinam folhas com resultados de leitura e matemática dos alunos enquanto conversam, luz natural da janela."
+   },
+   "fontes": [
+    {
+     "nome": "arXiv: Direct vs indirect management training: Experimental evidence from schools in Mexico",
+     "url": "https://arxiv.org/abs/2612.42747",
+     "data": "2026-12-26"
+    }
+   ],
+   "estudo": {
+    "onde": "arXiv (documento de trabalho)",
+    "publicado_em": "2026-12-26",
+    "revisado": false
+   },
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Treinamento direto x em cascata, após dois anos (1.198 escolas no México)",
+    "colunas": [
+     "O que se mediu",
+     "O que o estudo achou"
+    ],
+    "linhas": [
+     [
+      "Capacidade de gestão da escola",
+      "Melhor no treino direto: +0,13 desvio-padrão"
+     ],
+     [
+      "Notas dos alunos",
+      "Sem efeito relevante; descartado efeito maior que 0,08 desvio-padrão"
+     ]
+    ],
+    "nota": "Fonte: resumo do estudo no arXiv (2612.42747)."
+   }
+  },
+  {
+   "id": "fin-estudo",
+   "secao": "investimentos",
+   "titulo": "Um detalhe nos dados da bolsa pode inverter o resultado de um teste de estratégia, mostra estudo com contratos futuros dos EUA",
+   "texto": "Antes de usar uma estratégia de negociação, os fundos costumam simulá-la com dados do passado, o chamado *backtest*. Mas e se o simulador estiver errado?\n\nPesquisadores testaram isso com 95 pregões de dados detalhados, ordem por ordem, do contrato futuro E-mini S&P 500, negociado nos Estados Unidos. Eles estudaram estratégias de \"formador de mercado\" (*market-making*), que ficam o dia todo oferecendo compra e venda.\n\nO achado principal: uma convenção do feed de dados fez o simulador \"executar\" ordens que, na vida real, não teriam sido executadas. Essas execuções fantasmas eram raras, de 2% a 5%, mas muito favoráveis. Uma das estratégias passou de um prejuízo de US$ 2,3 mil por dia para um lucro de US$ 4,8 mil por dia só por causa disso. O simulador padrão de um programa de código aberto cometia o mesmo erro. Corrigido o problema, nenhuma estratégia passiva testada teve ganho bruto positivo.\n\nO estudo também mostra que a forma de simular a execução mexeu mais no resultado do que a diferença entre as estratégias.\n\nO que isso quer dizer? Um resultado bonito em simulação pode ser fruto de erro no teste, não de talento da estratégia. Resultado passado não garante o futuro, e isto não é recomendação de investimento.\n\nÉ um documento de trabalho, publicado em 26 de dezembro de 2026 no arXiv, ainda sem revisão por outros pesquisadores.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma analista financeira brasileira em um escritório moderno, sentada diante de dois monitores com gráficos de linhas e tabelas de dados, franzindo a testa enquanto compara os números, luz suave de fim de tarde."
+   },
+   "fontes": [
+    {
+     "nome": "arXiv: When Backtests Lie: Execution Assumptions in Learned Market Making",
+     "url": "https://arxiv.org/abs/2612.42444",
+     "data": "2026-12-26"
+    }
+   ],
+   "estudo": {
+    "onde": "arXiv (documento de trabalho)",
+    "publicado_em": "2026-12-26",
+    "revisado": false
+   },
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Resultado diário de uma mesma estratégia, conforme o simulador",
+    "colunas": [
+     "Simulador",
+     "Resultado por dia"
+    ],
+    "linhas": [
+     [
+      "Com execuções fantasmas",
+      "Lucro de US$ 4,8 mil"
+     ],
+     [
+      "Com a correção do erro",
+      "Prejuízo de US$ 2,3 mil"
+     ]
+    ],
+    "nota": "Fonte: resumo do estudo no arXiv (2612.42444). Dados do contrato futuro E-mini S&P 500, 95 pregões."
+   }
+  },
+  {
+   "id": "imposto-1",
+   "secao": "economia",
+   "titulo": "Governo quer avaliar R$ 547 bilhões em benefícios tributários e criar metas e prazos para cada um",
+   "texto": "O governo federal quer passar a medir se os benefícios tributários, aqueles descontos de imposto dados a empresas e outros contribuintes, estão dando resultado. A proposta está num relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento.\n\nEm 2024, esses benefícios representaram R$ 547 bilhões em renúncias fiscais, ou seja, dinheiro que o governo deixou de arrecadar, segundo a Receita Federal. O grupo encontrou falhas na gestão: dos 138 benefícios analisados, 83 (R$ 255,4 bilhões) estavam ligados a ministérios extintos na reorganização de 2023, e outros 39 (R$ 196,2 bilhões) não tinham órgão responsável definido.\n\nA ideia é tratar cada benefício como as demais políticas públicas: com objetivos, metas, prazos e responsáveis. Depois, avaliar os resultados para decidir se o benefício deve continuar, mudar ou acabar. A proposta servirá de base para um decreto que regulamenta a Lei Complementar 224/2025.\n\nEssa lei fixa um teto de 2% do Produto Interno Bruto (PIB) para certos incentivos. Segundo o relatório, o percentual chegou a 2,32% em 2026. Acima do teto, novas concessões, ampliações ou prorrogações precisam de medidas que compensem toda a perda de arrecadação. A lei também limita esses benefícios a cinco anos, com exceções para investimentos de longo prazo.\n\nA secretária de Política Econômica, Débora Freire, disse que a avaliação será gradual, conforme os prazos de cada benefício se encerrem.",
+   "fixada": false,
+   "tema": "impostos",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma reunião de trabalho em um escritório do governo em Brasília: servidores públicos brasileiros diversos em torno de uma mesa com relatórios impressos, calculadoras e laptops, analisando tabelas de números, luz natural de janela."
+   },
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "imposto-2",
+   "secao": "economia",
+   "titulo": "Mais de 80% das notas fiscais já trazem a CBS destacada, mesmo com a reforma tributária adiada para março",
+   "texto": "O adiamento da reforma tributária não fez as empresas deixarem de destacar a CBS (Contribuição sobre Bens e Serviços) nas notas fiscais. Pelo contrário: o percentual subiu.\n\nSegundo o Painel da Reforma Tributária, da Receita Federal, 80,3% de 6,03 bilhões de documentos fiscais dos últimos 30 dias, até a madrugada de domingo (27), trouxeram a CBS destacada. Em 4 de dezembro eram 75,2%, e em 17 de dezembro, 79,9%. Entre os 1,54 milhão de estabelecimentos que emitem notas, 57,2% destacam o tributo em todas elas, 22,7% em parte e 20% não destacam.\n\nO início da cobrança de CBS e IBS (Imposto sobre Bens e Serviços) foi adiado de 1º de janeiro para 1º de março de 2027, por acordo homologado pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF). O Imposto Seletivo, o \"imposto do pecado\", também começa em março.\n\nNa prática, as empresas continuam obrigadas a informar os tributos nas notas, mas não serão punidas por erros ou omissões até 28 de fevereiro. A Receita esclareceu que o destaque deve usar as alíquotas reais de CBS (10,4%) e de IBS (0,1%), com eventuais reduções. Em janeiro e fevereiro, esses valores serão deduzidos dos tributos atuais que serão substituídos.\n\nEm 2026, no primeiro ano de testes, quem destaca os novos tributos cobra a alíquota simbólica de 0,9% de CBS e 0,1% de IBS, também abatida dos tributos atuais.",
+   "fixada": false,
+   "tema": "impostos",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma empregada de uma loja de bairro brasileira, no balcão, emitindo uma nota fiscal em um computador com leitor de código de barras, prateleiras com produtos ao fundo, luz de loja."
+   },
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "imposto-3",
+   "secao": "economia",
+   "titulo": "Fazenda divulga primeira avaliação da tributação das compras internacionais: 97% das remessas já são declaradas",
+   "texto": "O Ministério da Fazenda divulgou nesta segunda-feira (28) a primeira versão do relatório que avalia os efeitos da tributação simplificada das remessas internacionais, as compras que o brasileiro faz em lojas de fora e recebe pelo correio. O relatório cumpre a Lei 15.502/2026.\n\nO documento reúne dados sobre o volume de encomendas, a arrecadação de impostos e os possíveis efeitos sobre emprego, preços e competitividade da economia brasileira.\n\nO principal número: em 2026, até 4 de dezembro, 97,35% das remessas internacionais foram declaradas no Remessa Conforme. Nesse programa, a Receita Federal recebe antes as informações sobre as mercadorias, o que melhora a fiscalização e agiliza a liberação das compras regulares. O relatório também registra que o volume de encomendas cresceu em 2026 e traz dados sobre a arrecadação federal e estadual.\n\nSobre emprego, preços e competitividade, a avaliação diz que o período disponível ainda é curto para tirar conclusões definitivas. Será preciso ampliar as séries históricas e aprofundar os estudos.\n\nO que vem agora: na segunda quinzena de fevereiro de 2027, a Fazenda fará um evento presencial e on-line com entidades representativas para debater os resultados. As próximas avaliações devem sair em intervalos de, no máximo, seis meses.\n\nO texto da Receita não detalha, neste comunicado, valores de alíquotas nem mudanças nas regras para o consumidor.",
+   "fixada": false,
+   "tema": "impostos",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um entregador dos Correios no Brasil entregando uma caixa de papelão pequena a uma mulher na porta de casa, luz do dia, rua residencial."
+   },
+   "fontes": [
+    {
+     "nome": "Receita Federal",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "bola-1",
+   "secao": "esportes",
+   "esporte": "mercado",
+   "time": "Grêmio",
+   "titulo": "Grêmio anuncia o atacante João Klauss, formado na base do clube, até 2028",
+   "texto": "O Grêmio anunciou nesta segunda-feira (28) a contratação do atacante João Klauss, de 29 anos, para a temporada de 2027. O jogador estava no Los Angeles Galaxy, dos Estados Unidos, e assinou contrato até dezembro de 2028.\n\nKlauss nasceu em Criciúma, em Santa Catarina, e passou pelas categorias de base do Grêmio, do sub-15 ao sub-19. Ele deixou o clube antes de estrear no time profissional. Agora, volta ao Tricolor gaúcho já como centroavante experiente, depois de atuar no futebol norte-americano.\n\nA chegada é oficial: foi comunicada pelo próprio clube, e não depende mais de exames ou de acerto de detalhes. Por isso entra aqui como movimentação efetivada do mercado da bola.\n\nO que muda na prática? O Grêmio ganha mais uma opção para o ataque na pré-temporada de 2027, e o torcedor reencontra um atleta que cresceu dentro do clube. A janela de transferências do futebol brasileiro abre em 4 de janeiro e vai até 2 de março de 2027, e os clubes da Série A seguem reforçando os elencos nesse período.\n\nNas fontes consultadas, não constam valores da operação.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Mãos de um homem assinando um contrato sobre uma mesa de madeira, ao lado de uma bola de futebol branca sem marcas e de um par de chuteiras pretas, luz natural de escritório, fotografia de fotojornalismo, sem rostos nem logotipos."
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva – Grêmio anuncia a contratação do atacante João Klauss para 2027",
+     "url": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-a-contratacao-do-atacante-joao-klauss-para-2027-confira/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Gazeta Esportiva – Mercado da Bola desta segunda-feira, 28 de dezembro",
+     "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembro/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Lance! – Mercado da bola: datas da janela de transferências",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-deste-sabado-27-12.html",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "bola-2",
+   "secao": "esportes",
+   "esporte": "mercado",
+   "time": "Bahia",
+   "titulo": "Bahia anuncia o zagueiro Wagner Leonardo, ex-Vitória e ex-Grêmio, como primeiro reforço de 2027",
+   "texto": "O Bahia anunciou nesta segunda-feira (28) o zagueiro Wagner Leonardo, de 27 anos, que estava no Grêmio. Ele assinou contrato até dezembro de 2028 e é o primeiro reforço do clube baiano para a próxima temporada.\n\nA contratação atende a um antigo desejo do técnico Rogério Ceni. Em janeiro de 2025, quando o Bahia já tentava levá-lo, o jogador publicou um vídeo com gols em clássicos Ba-Vi e a frase \"história não se vende\".\n\nWagner Leonardo é muito ligado ao maior rival do Bahia. Chegou ao Vitória em 2023 e logo virou referência, chegando a capitão. Participou da campanha do título da Série B de 2023 e do time campeão baiano de 2024. Foram 97 partidas, 11 gols e uma assistência pelo Vitória.\n\nEm fevereiro de 2025, foi vendido ao Grêmio por cerca de US$ 4,5 milhões (aproximadamente R$ 26 milhões na época), a maior venda da história do Vitória. No Grêmio, porém, não repetiu o protagonismo que tinha na Bahia.\n\nO defensor se apresenta em 3 de janeiro e viaja a Manchester, na Inglaterra, em 5 de janeiro, para parte da preparação de 2027. Depois do anúncio, o Bahia fez publicações em tom de provocação ao Vitória nas redes sociais, aproveitando o passado do jogador no rival.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Uma mala esportiva aberta sobre o banco de um vestiário, com chuteiras e uma camisa azul lisa dobrada, sem escudo nem marca, luz fria de vestiário, fotografia realista de fotojornalismo, sem pessoas."
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva – Bahia anuncia Wagner Leonardo, ex-Vitória, e provoca rival",
+     "url": "https://www.gazetaesportiva.com/times/bahia/bahia-anuncia-wagner-leonardo-ex-vitoria-e-provoca-rival/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Gazeta Esportiva – Mercado da Bola desta segunda-feira, 28 de dezembro",
+     "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembro/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "bola-3",
+   "secao": "esportes",
+   "esporte": "mercado",
+   "time": "Juventude",
+   "titulo": "Juventude contrata em definitivo o zagueiro Gabriel Pinheiro, que estava emprestado, até 2028",
+   "texto": "O Juventude anunciou nesta segunda-feira (28) a contratação em definitivo do zagueiro Gabriel Pinheiro, de 29 anos. Ele chegou ao clube gaúcho em janeiro, por empréstimo do Volta Redonda, e agora assinou contrato até dezembro de 2028.\n\nNa prática, o jogador deixa de ser \"emprestado\" e passa a pertencer ao Juventude. Isso dá ao clube mais segurança para planejar a defesa de 2027, sem depender de uma devolução ao time de origem.\n\nEm 2026, Gabriel Pinheiro disputou 36 partidas e marcou dois gols com a camisa alviverde. Ele fez parte do elenco que conquistou o acesso à Série A do Campeonato Brasileiro, e por isso continuará no clube para a disputa da elite nacional em 2027.\n\nO anúncio foi feito pelo próprio Juventude, nas redes sociais, com a frase de que o zagueiro \"segue no Ju\" até o fim de 2028. Valores da compra não foram informados.\n\nA janela de transferências no futebol brasileiro abre em 4 de janeiro de 2027.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Um par de luvas de goleiro e uma prancheta tática com esquema de defesa desenhado à mão sobre um banco de reservas de grama sintética verde, fim de tarde, fotografia realista de fotojornalismo, sem pessoas, sem logotipos nem texto."
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva – Mercado da Bola desta segunda-feira, 28 de dezembro",
+     "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembro/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "bola-4",
+   "secao": "esportes",
+   "esporte": "mercado",
+   "time": "Vila Nova",
+   "titulo": "Vila Nova anuncia o lateral-esquerdo Rafael, que estava na MLS, para a Série A de 2027",
+   "texto": "O Vila Nova anunciou nesta segunda-feira (28) a contratação do lateral-esquerdo Rafael, de 28 anos, para a temporada de 2027. O jogador estava no futebol dos Estados Unidos e vai reforçar o time que disputará a Série A do Campeonato Brasileiro.\n\nRafael foi revelado pelo Mirassol e já passou por vários clubes do país. Defendeu Chapecoense e Cruzeiro, e conquistou o título da Série B do Brasileiro em 2020 e 2022. Também vestiu as camisas de Ponte Preta e Coritiba, seu último clube no Brasil.\n\nDesde 2023, o lateral jogava na MLS (*Major League Soccer*, a liga profissional dos Estados Unidos). Foi titular por três temporadas no Orlando City, passou pelo Colorado Rapids e teve o St. Louis City como equipe mais recente. Ao todo, acumulou mais de 100 partidas na liga norte-americana.\n\nCom a chegada, o Vila Nova ganha um lateral-esquerdo com experiência em campeonatos de alto nível e títulos da Série B. Nas fontes consultadas, não constam o tempo de contrato nem valores.\n\nA janela de transferências do futebol brasileiro abre em 4 de janeiro de 2027.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Um par de chuteiras pretas e uma bandeira dos Estados Unidos dobrada ao lado de uma mala de viagem aberta sobre uma cama de hotel, luz da manhã entrando pela janela, fotografia realista de fotojornalismo, sem pessoas, sem logotipos."
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva – Vila Nova anuncia lateral que estava na MLS como reforço para a Série A",
+     "url": "https://www.gazetaesportiva.com/times/vila-nova-go/vila-nova-anuncia-lateral-que-estava-na-mls-como-reforco-para-a-serie-a/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Gazeta Esportiva – Mercado da Bola desta segunda-feira, 28 de dezembro",
+     "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembro/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "esp-1",
+   "secao": "esportes",
+   "esporte": "automobilismo",
+   "titulo": "Presidente da FIA defende teto salarial para pilotos da Fórmula 1: \"Voltarei a ser odiado\"",
+   "texto": "O presidente da FIA (Federação Internacional de Automobilismo), Mohammed Ben Sulayem, defendeu nesta segunda-feira (28) a criação de um limite para os ganhos dos pilotos da Fórmula 1. Ele falou no World Sports Summit, em Dubai, nos Emirados Árabes Unidos.\n\nSem citar nomes, o dirigente disse que alguns pilotos recebem mais de US$ 110 milhões (cerca de R$ 624 milhões). Em tom irônico, sugeriu trocar a palavra \"teto\" por \"mesada\", para que eles não fiquem chateados, e completou: \"Tenho certeza de que em breve voltarei a ser odiado\".\n\nBen Sulayem não explicou como a regra funcionaria nem se o tema já está em discussão formal na entidade. Hoje, desde 2021, a Fórmula 1 tem um teto de gastos para as equipes, mas os salários dos pilotos não entram nessa conta. A ideia já enfrentou resistência: em 2022, Max Verstappen a chamou de \"completamente errada\".\n\nO dirigente também criticou outros custos. Segundo ele, uma única equipe, que não citou, gastou US$ 2 bilhões em pesquisa e desenvolvimento de motores em três anos. Disse ainda que a transmissão de um carro pode custar 9 milhões de euros e que alguns combustíveis sustentáveis chegam a quase 500 euros por litro.\n\nNa tabela, veja como terminou a classificação dos pilotos em 2026.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Mecânicos com macacões sem marca trabalhando em um carro de corrida de Fórmula 1 sem pintura de patrocinadores dentro de uma garagem iluminada, vista lateral, fotografia realista de fotojornalismo, rostos não identificáveis, sem logotipos nem texto."
+   },
+   "fontes": [
+    {
+     "nome": "Exame – Presidente da FIA sugere teto salarial para pilotos da Fórmula 1",
+     "url": "https://exame.com/esporte/presidente-da-fia-sugere-teto-salarial-para-pilotos-da-formula-1-voltarei-a-ser-odiado/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Tribuna do Sertão – Presidente da FIA defende teto salarial para pilotos da Fórmula 1",
+     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/28/1054081-presidente-da-fia-defende-teto-salarial-para-pilotos-da-formula-1-em-breve-voltarei-a-ser-odiado",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Fórmula 1 – Classificação de pilotos de 2026",
+     "url": "https://www.formula1.com/en/results/2026/drivers",
+     "data": "2026-12-29"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Classificação final da Fórmula 1 em 2026",
+    "colunas": [
+     "Pos.",
+     "Piloto",
+     "Equipe",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Kimi Antonelli",
+      "Mercedes",
+      "Itália",
+      "442"
+     ],
+     [
+      "2",
+      "Max Verstappen",
+      "Red Bull Racing",
+      "Países Baixos",
+      "341"
+     ],
+     [
+      "3",
+      "George Russell",
+      "Mercedes",
+      "Reino Unido",
+      "294"
+     ],
+     [
+      "4",
+      "Lando Norris",
+      "McLaren",
+      "Reino Unido",
+      "284"
+     ],
+     [
+      "5",
+      "Lewis Hamilton",
+      "Ferrari",
+      "Reino Unido",
+      "283"
+     ],
+     [
+      "6",
+      "Charles Leclerc",
+      "Ferrari",
+      "Mônaco",
+      "262"
+     ],
+     [
+      "7",
+      "Oscar Piastri",
+      "McLaren",
+      "Austrália",
+      "200"
+     ],
+     [
+      "8",
+      "Isack Hadjar",
+      "Red Bull Racing",
+      "França",
+      "130"
+     ],
+     [
+      "9",
+      "Liam Lawson",
+      "Racing Bulls",
+      "Nova Zelândia",
+      "91"
+     ],
+     [
+      "10",
+      "Pierre Gasly",
+      "Alpine",
+      "França",
+      "54"
+     ]
+    ],
+    "nota": "Fonte: formula1.com (classificação de pilotos de 2026), consultada em 29/12/2026."
+   }
+  },
+  {
+   "id": "esp-2",
+   "secao": "esportes",
+   "esporte": "tenis",
+   "titulo": "Musetti vence Alcaraz em Riad e vai à final do Six Kings Slam",
+   "texto": "O italiano Lorenzo Musetti derrotou o espanhol Carlos Alcaraz por 6/4 e 7/5 nesta segunda-feira (28) e garantiu vaga na final do Six Kings Slam, torneio de exibição disputado em Riad, na Arábia Saudita. Musetti, número 27 do mundo, joga o evento pela primeira vez. Alcaraz é o terceiro colocado do ranking da ATP (Associação dos Tenistas Profissionais).\n\nO resultado tem peso para o italiano. Como é uma exibição, o jogo não conta para as estatísticas oficiais, mas Musetti voltou a vencer Alcaraz pela primeira vez desde a final do ATP 500 de Hamburgo, em 2022. Nos sete duelos seguintes, o espanhol tinha levado a melhor, quatro deles só em 2025.\n\nMusetti fez quatro *aces* (saques que o rival não toca), não cometeu dupla falta e não enfrentou nenhum *break point* (chance de quebra de serviço). Alcaraz venceu apenas 48% dos pontos com o segundo saque.\n\nNa estreia, Musetti já havia superado Daniil Medvedev. A final será na quarta-feira (30), contra o vencedor de Alexander Zverev x Novak Djokovic. Alcaraz se despede sem vencer nenhuma partida pela primeira vez no evento.\n\nVeja na tabela o ranking atual da ATP.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Musetti_Lorenzo.jpg",
+    "legenda": "O tenista italiano Lorenzo Musetti, em foto de arquivo de 2024.",
+    "credito": "AnnaVie / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "TenisBrasil – Musetti derrota Alcaraz após quatro anos e decide o Six Kings Slam",
+     "url": "https://tenisbrasil.uol.com.br/musetti-derrota-alcaraz-apos-quatro-anos-e-decide-o-six-kings-slam.html",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "ATP Tour – Ranking de simples",
+     "url": "https://www.atptour.com/en/rankings/singles",
+     "data": "2026-12-28"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Ranking da ATP (masculino) em 28 de dezembro de 2026",
+    "colunas": [
+     "Pos.",
+     "Tenista",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Alexander Zverev",
+      "Alemanha",
+      "10.350"
+     ],
+     [
+      "2",
+      "Jannik Sinner",
+      "Itália",
+      "7.950"
+     ],
+     [
+      "3",
+      "Carlos Alcaraz",
+      "Espanha",
+      "7.600"
+     ],
+     [
+      "4",
+      "Ben Shelton",
+      "Estados Unidos",
+      "5.570"
+     ],
+     [
+      "5",
+      "Daniil Medvedev",
+      "Rússia",
+      "4.220"
+     ],
+     [
+      "6",
+      "Arthur Fils",
+      "França",
+      "3.825"
+     ],
+     [
+      "7",
+      "Flavio Cobolli",
+      "Itália",
+      "3.680"
+     ],
+     [
+      "8",
+      "Frances Tiafoe",
+      "Estados Unidos",
+      "3.590"
+     ],
+     [
+      "9",
+      "Taylor Fritz",
+      "Estados Unidos",
+      "3.300"
+     ],
+     [
+      "10",
+      "Rafael Jodar",
+      "Espanha",
+      "3.234"
+     ]
+    ],
+    "nota": "Fonte: atptour.com, ranking de simples de 28/12/2026 (países de origem acrescentados pela redação)."
+   }
+  },
+  {
+   "id": "esp-3",
+   "secao": "esportes",
+   "esporte": "basquete",
+   "titulo": "Nuggets dispensam DeMar DeRozan depois de 26 jogos pelo clube na NBA",
+   "texto": "O Denver Nuggets anunciou nesta segunda-feira (28) a dispensa do ala-armador DeMar DeRozan, de 37 anos, e encerrou a passagem do jogador pela equipe da NBA (a liga profissional de basquete dos Estados Unidos). A decisão foi publicada no site do clube e confirmada em reportagem da agência Associated Press.\n\nPor Denver, DeRozan disputou 26 partidas. Segundo o balanço divulgado pela franquia, ele teve médias de 9,8 pontos, 2,3 rebotes e 2,2 assistências em cerca de 20,7 minutos por jogo.\n\nA carreira dele é longa. Ele soma 18 temporadas na NBA e seis participações no Jogo das Estrelas. Antes dos Nuggets, passou por Toronto Raptors, San Antonio Spurs, Chicago Bulls e Sacramento Kings. São 1.290 jogos de temporada regular, 1.252 deles como titular, com médias de 20,9 pontos, 4,3 rebotes e 4,1 assistências.\n\nO comunicado confirma o desligamento, mas não informa um novo clube. Até a divulgação do texto, não havia anúncio de outra contratação. Na NBA, jogador dispensado pode ser contratado por outra equipe, caso algum clube se interesse e o jogador aceite.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/DeMar_DeRozan_2022.jpg",
+    "legenda": "O ala-armador DeMar DeRozan, em foto de arquivo de 2022.",
+    "credito": "Erik Drost / Wikimedia Commons (CC BY 2.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Tribuna do Sertão – Denver Nuggets dispensam DeMar DeRozan após 26 jogos pelo clube na NBA",
+     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/29/1054941-denver-nuggets-dispensam-demar-derozan-apos-26-jogos-pelo-clube-na-nba",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "esp-4",
+   "secao": "esportes",
+   "esporte": "volei",
+   "titulo": "Gabi Guimarães e Julia Bergmann entram no top 10 das melhores jogadoras de vôlei de 2026",
+   "texto": "Duas brasileiras aparecem na lista das dez melhores jogadoras de vôlei do mundo em 2026: a ponteira Gabi Guimarães, de 32 anos, em sexto lugar, e Julia Bergmann, de 25, em oitavo. A lista foi publicada pela Volleyball World, plataforma de mídia da FIVB (Federação Internacional de Voleibol), e divulgada ao longo da semana nas redes sociais.\n\nAtenção a um detalhe: a seleção foi feita pela equipe de conteúdo da plataforma e não é um ranking oficial de desempenho da FIVB.\n\nGabi volta ao top 10 depois de ter ficado em segundo lugar em 2024 e 2025. Em 2026, venceu o Campeonato Italiano e a Copa da Itália com o Conegliano, foi eleita a melhor ponteira da liga italiana e a melhor jogadora da Copa. Perdeu parte da Liga das Nações por uma lesão nas costas, mas voltou para o Sul-Americano, vencido pelo Brasil sem derrotas, e foi a melhor jogadora do torneio.\n\nJulia Bergmann entra pela primeira vez na lista. Ela ajudou o Brasil a chegar à final da Liga das Nações, em que a seleção ficou com o vice, e fez 235 pontos no torneio. Depois de três temporadas na Turquia, passou a jogar pelo Scandicci, na Itália.\n\nA turca Melissa Vargas lidera, seguida da compatriota Zehra Güneş e da sérvia Tijana Bošković.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Ginásio de vôlei visto da arquibancada, com a rede, bolas brancas e azuis espalhadas pela quadra de piso de madeira e luz de refletores, sem jogadoras, sem logotipos nem texto, fotografia realista de fotojornalismo."
+   },
+   "fontes": [
+    {
+     "nome": "Jornal Correio – Duas brasileiras entram no top 10 de melhores jogadoras de vôlei do mundo em 2026",
+     "url": "https://www.correio24horas.com.br/esportes/duas-brasileiras-entram-no-top-10-de-melhores-jogadoras-de-volei-do-mundo-em-2026-1226",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "esp-5",
+   "secao": "esportes",
+   "esporte": "lutas",
+   "titulo": "Bia Mesquita, invicta no UFC, mira o cinturão do peso-galo em 2027",
+   "texto": "A brasileira Bia Mesquita, de 35 anos, quer fechar 2027 como campeã do peso-galo feminino do UFC (*Ultimate Fighting Championship*, a maior organização de MMA, as artes marciais mistas). \"Quero fechar 2027 com o título\", disse ela em entrevista publicada nesta segunda-feira (28) pelo site brasileiro da organização.\n\nBia tem 9 vitórias e nenhuma derrota no MMA, está entre as dez melhores da categoria e treina na American Top Team, na Flórida. Em 2026 lutou três vezes e venceu as três por finalização, todas no primeiro round: Montse Rendon, em março; Melissa Mullins, em Las Vegas; e Macy Chiasson, no UFC 334, em 14 de novembro, com um mata-leão.\n\nCom isso, chegou a quatro finalizações na história do peso-galo feminino do UFC, número que supera o de Ronda Rousey, e é a única mulher da organização com três vitórias na temporada.\n\nAinda não há adversária confirmada. Bia disse que aguarda o contrato. Entre os nomes que citou estão Julianna Peña, pelo desafio técnico, e Ailin Perez, pelo interesse do público; Joselyne Edwards aparece como possível rival depois. O plano é lutar cerca de três vezes em 2027: a primeira em março, outra por volta de julho, e a disputa de cinturão no fim do ano.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Um par de luvas de MMA vermelhas apoiado na lona de um ringue octogonal vazio, com a grade ao fundo desfocada, luz de arena, fotografia realista de fotojornalismo, sem pessoas, sem logotipos nem texto."
+   },
+   "fontes": [
+    {
+     "nome": "UFC Brasil – Bia Mesquita celebra ascensão meteórica e mira cinturão",
+     "url": "https://www.ufc.com.br/news/bia-mesquita-celebra-ascensao-meteorica-mira-cinturao-quero-fechar-2027-com-titulo",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "esp-6",
+   "secao": "esportes",
+   "esporte": "americano",
+   "titulo": "Lions vencem os Giants por 17 a 10 na noite de segunda-feira da NFL",
+   "texto": "O Detroit Lions venceu o New York Giants por 17 a 10, em casa, no Ford Field, na noite desta segunda-feira (28), pela NFL (a liga profissional de futebol americano dos Estados Unidos). Os Lions foram a 11 vitórias e 3 derrotas e ocupam o segundo lugar da divisão Norte da conferência Nacional, atrás do Chicago, que tem 12 vitórias e 3 derrotas. Os Giants, líderes da divisão Leste, ficaram com 8 vitórias, 5 derrotas e 1 empate.\n\nO jogo foi decidido no ataque dos Lions e em uma defesa que forçou dois *turnovers* (perdas de bola). O running back Jahmyr Gibbs marcou dois *touchdowns* no segundo período: um passe de 4 jardas de Jared Goff e uma corrida de 20 jardas. Gibbs correu 25 vezes para 94 jardas. Goff acertou 24 de 32 passes, para 275 jardas, e Amon-Ra St. Brown recebeu 104 jardas em cinco recepções.\n\nNo quarto período, os Giants reagiram: o *quarterback* J.J. McCarthy lançou um passe de 40 jardas para Isaiah Likely, e Ben Sauls ainda converteu um *field goal* de 44 jardas. Mas o chute de 37 jardas de Jake Bates, aos 3min10s do fim, selou a vitória dos donos da casa.\n\nOs Giants converteram só 1 das 12 tentativas de terceira descida.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Campo de futebol americano à noite, visto do nível da grama, com a bola oval marrom sobre a linha de jardas e refletores acesos ao fundo, sem jogadores, sem logotipos nem texto, fotografia realista de fotojornalismo."
+   },
+   "fontes": [
+    {
+     "nome": "Placar – NFL: Detroit Lions vence New York Giants com dois touchdowns de Jahmyr Gibbs",
+     "url": "https://placar.com.br/esportes-americanos/nfl-detroit-lions-vence-new-york-giants-com-dois-touchdowns-de-jahmyr-gibbs/",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "esp-7",
+   "secao": "esportes",
+   "esporte": "outros",
+   "titulo": "Odermatt vence a descida de Bormio, e Lucas Pinheiro Braathen segue na ponta da Copa do Mundo de esqui",
+   "texto": "O suíço Marco Odermatt venceu nesta segunda-feira (28) a prova de descida (*downhill*) da Copa do Mundo de esqui alpino em Bormio, na Itália, com o tempo de 1min53s24. O canadense Cameron Alexander ficou em segundo, a 0s33, e o suíço Alexis Monney em terceiro, a 0s50.\n\nFoi a terceira vitória de Odermatt na temporada 2026/27 e a 57ª da carreira na Copa do Mundo. Ele precisava ganhar para manter vivas as chances de levar o Globo de Cristal, troféu dado ao campeão geral da temporada. Segundo o suíço, a vitória foi importante, e ele arriscou na pista.\n\nO brasileiro Lucas Pinheiro Braathen, campeão olímpico de slalom gigante, não disputa a descida, porque é especialista em slalom e slalom gigante. Mesmo assim, é o líder da classificação geral, com 796 pontos contra 624 de Odermatt: uma vantagem de 172 pontos.\n\nA próxima prova masculina em Bormio é o *super-G* (supergigante), nesta terça-feira (29).",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Pista de descida de esqui alpino coberta de neve sob céu azul nas montanhas dos Alpes italianos, com redes de proteção laranja ao lado e um esquiador distante em posição aerodinâmica, rosto não identificável, sem logotipos nem texto, fotografia realista de fotojornalismo."
+   },
+   "fontes": [
+    {
+     "nome": "Folha de Pernambuco – Odermatt vence downhill de Bormio e encosta em Lucas Pinheiro Braathen",
+     "url": "https://www.folhape.com.br/esportes/odermatt-vence-downhill-de-bormio-e-encosta-em-lucas-pinheiro-braathen/531846/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Olimpíada Todo Dia – Odermatt vence em Bormio e diminui diferença para Lucas",
+     "url": "https://www.olimpiadatododia.com.br/esportes-de-inverno/esportes-de-neve/787833-marco-odermatt-vitoria-bormio-classificacao-lucas-braathen/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "esp-8",
+   "secao": "esportes",
+   "esporte": "atletismo",
+   "titulo": "São Silvestre antecipa a largada por causa do calor; elite masculina sai às 6h10",
+   "texto": "A organização da 101ª Corrida Internacional de São Silvestre antecipou os horários de largada da prova, marcada para quinta-feira (31), em São Paulo. A mudança foi feita depois de um pedido da CBAt (Confederação Brasileira de Atletismo), que sugeriu largar duas horas mais cedo por causa da onda de calor. A organização disse que quer reduzir a exposição dos corredores ao calor e proteger a saúde e a segurança de todos.\n\nNa terça-feira (29), dez estados, entre eles São Paulo, e o Distrito Federal estavam sob alerta vermelho de calor do Inmet (Instituto Nacional de Meteorologia).\n\nOs novos horários são:\n\n- 5h50: cadeirantes\n- 6h: elite feminina\n- 6h10: elite masculina\n- 6h13: pelotão *premium* e atletas com deficiência\n- 6h15 e 6h25: pelotão azul (números pares e ímpares)\n- 6h40 e 6h50: pelotão verde\n- 7h10 e 7h25: pelotão vermelho\n\nA primeira largada, a dos cadeirantes, passou das 7h25 para as 5h50, cerca de uma hora e meia mais cedo, ou seja, um pouco menos do que a CBAt havia pedido. Quem vai correr deve conferir o novo horário do seu pelotão e se hidratar bem nos dias anteriores.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Corredores amadores de costas em uma avenida larga de São Paulo ao amanhecer, com prédios ao fundo e céu alaranjado, vestindo camisetas de cores variadas sem marcas, luz suave, fotografia realista de fotojornalismo, sem textos nem logotipos."
+   },
+   "fontes": [
+    {
+     "nome": "Agência Brasil – São Silvestre antecipa largada por causa do calor; veja novos horários",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "esp-9",
+   "secao": "esportes",
+   "esporte": "surfe",
+   "titulo": "Medina fecha 2026 com a volta por cima: da cirurgia no peitoral ao quarto título mundial em Pipeline",
+   "texto": "O brasileiro Gabriel Medina fechou 2026 como tetracampeão mundial da WSL (*World Surf League*, a liga mundial de surfe), e uma reportagem do Lance! publicada nesta segunda-feira (28) refaz o caminho até o título.\n\nEm janeiro de 2025, Medina sofreu uma lesão no músculo peitoral maior durante um treino, passou por cirurgia e ficou afastado o ano todo. Voltou ao Championship Tour (CT, a elite do circuito) em 2026 e começou bem: terceiro lugar em Bells Beach e vice-campeão em Margaret River.\n\nDepois veio uma fase irregular: nono lugar na Gold Coast e em Raglan, terceiro em El Salvador e 17º em Saquarema, Teahupo'o e Trestles. A reação veio no fim do ano, com dois vices seguidos, em Fiji e em Portugal, e a vitória nas Filipinas, sobre o australiano Jack Robinson, a 18ª da carreira em etapas do CT.\n\nA decisão foi em Pipeline, no Havaí. Medina chegou como líder virtual do ranking, dependendo só dele, e confirmou o título nas quartas de final contra o australiano Ethan Ewing.\n\nNa tabela, o ranking masculino após a 12ª etapa do circuito, a última da temporada. Os 22 primeiros garantem vaga no CT de 2027, e quatro brasileiros estão entre os seis primeiros.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Um surfista de costas, com prancha sem marcas debaixo do braço, caminhando na areia de uma praia do Havaí ao fim da tarde, com ondas grandes quebrando ao fundo, luz dourada, rosto não identificável, sem logotipos nem texto, fotografia realista de fotojornalismo."
+   },
+   "fontes": [
+    {
+     "nome": "Lance! – Gabriel Medina vive ano de volta por cima e tetracampeonato mundial",
+     "url": "https://www.lance.com.br/mais-esportes/gabriel-medina-vive-ano-de-volta-por-cima-e-tetracampeonato-mundial.html",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "World Surf League – Ranking masculino do Championship Tour 2026",
+     "url": "https://www.worldsurfleague.com/athletes/tour/mct?year=2026",
+     "data": "2026-12-29"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Ranking da WSL (masculino) após a última etapa de 2026",
+    "colunas": [
+     "Pos.",
+     "Surfista",
+     "País",
+     "Pontos"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Gabriel Medina",
+      "Brasil",
+      "61.335"
+     ],
+     [
+      "2",
+      "Leonardo Fioravanti",
+      "Itália",
+      "57.515"
+     ],
+     [
+      "3",
+      "Griffin Colapinto",
+      "Estados Unidos",
+      "56.895"
+     ],
+     [
+      "4",
+      "Yago Dora",
+      "Brasil",
+      "56.610"
+     ],
+     [
+      "5",
+      "Italo Ferreira",
+      "Brasil",
+      "53.130"
+     ],
+     [
+      "6",
+      "Miguel Pupo",
+      "Brasil",
+      "49.885"
+     ],
+     [
+      "7",
+      "Ethan Ewing",
+      "Austrália",
+      "47.840"
+     ],
+     [
+      "8",
+      "Kanoa Igarashi",
+      "Japão",
+      "41.635"
+     ],
+     [
+      "9",
+      "Jack Robinson",
+      "Austrália",
+      "39.580"
+     ],
+     [
+      "10",
+      "George Pittar",
+      "Austrália",
+      "34.690"
+     ]
+    ],
+    "nota": "Fonte: worldsurfleague.com, ranking do Championship Tour após o Evento 12 (19/12/2026), consultado em 29/12/2026."
+   }
+  },
+  {
+   "id": "esp-10",
+   "secao": "esportes",
+   "esporte": "futebol",
+   "pessoa": "falecimento",
+   "titulo": "Morre Bobby Kerr, capitão do Sunderland campeão da Copa da Inglaterra de 1973, aos 79 anos",
+   "resumo": "O escocês Bobby Kerr, ídolo do Sunderland, morreu aos 79 anos. O clube confirmou a morte nesta segunda-feira (28).",
+   "texto": "O ex-meio-campista escocês Bobby Kerr, uma das maiores lendas do Sunderland, morreu aos 79 anos. A morte foi confirmada pelo próprio clube inglês nesta segunda-feira (28). Nas reportagens consultadas, a causa não foi informada.\n\nKerr chegou ao Sunderland em 1963, aos 15 anos, e fez 433 jogos pelo clube. Ele ficou eternizado como capitão do time que, na temporada 1972/73, ainda na segunda divisão inglesa, venceu o poderoso Leeds United por 1 a 0 na final da Copa da Inglaterra (*FA Cup*, o mais antigo torneio de futebol do país), no estádio de Wembley, em Londres. A conquista é considerada uma das maiores zebras da história da competição. Ele também fez parte do elenco que levou o Sunderland de volta à primeira divisão, em 1976.\n\nO diretor-executivo do clube, Kyril Louis-Dreyfus, homenageou o ex-jogador. Segundo as reportagens, ele elogiou a liderança de Kerr em Wembley, em 1973, e disse que o orgulho do ex-jogador pelo clube e pela cidade vai durar por gerações.\n\nO Sunderland fica no nordeste da Inglaterra e joga no Estádio da Luz (*Stadium of Light*). Os detalhes do velório e das homenagens não foram divulgados nas reportagens consultadas.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sunderland_stadium_of_light.jpg/1280px-Sunderland_stadium_of_light.jpg",
+    "legenda": "O Estádio da Luz, casa do Sunderland, em foto de 2023. A imagem é ilustrativa e não mostra o ex-jogador.",
+    "credito": "Arne Müseler / Wikimedia Commons (CC BY-SA 3.0 DE)"
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva – Morre o ex-jogador escocês Bobby Kerr, lenda do Sunderland",
+     "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/morre-o-ex-jogador-escoces-bobby-kerr-lenda-do-sunderland/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "O Tempo – Morre Bobby Kerr, lenda do futebol inglês, aos 79 anos",
+     "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/28/morre-bobby-kerr-lenda-do-futebol-ingles-aos-79-anos",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "filme-prime-1",
+   "secao": "filmes",
+   "titulo": "Mad Max: Estrada da Fúria: uma perseguição de ação quase sem pausa, no Prime Video",
+   "texto": "Mad Max: Estrada da Fúria (2015) é um filme de ação e ficção científica que está no catálogo do Prime Video no Brasil. Vale a pena para quem quer duas horas de adrenalina sem enrolação.\n\nA história se passa num deserto depois do fim do mundo. Max Rockatansky, vivido por Tom Hardy, acaba preso por um tirano chamado Immortan Joe. Ele se junta à Imperatriz Furiosa, interpretada por Charlize Theron, que tenta fugir com um caminhão-tanque. O resto do filme é uma grande perseguição pelo deserto.\n\nO diretor, George Miller, apostou em muita ação e pouca conversa. A trama é simples, e é por isso que o filme prende: você entende tudo só pelo que vê na tela.\n\nO filme teve 10 indicações ao Oscar e venceu 6 estatuetas, todas de áreas técnicas: edição de som, mixagem de som, direção de arte, maquiagem e penteados, figurino e edição.\n\nPara quem é: fãs de ação e de ficção científica. Atenção: tem cenas de violência, então não é para as crianças.",
+   "filme": {
+    "titulo_original": "Mad Max: Fury Road",
+    "titulo": "Mad Max: Estrada da Fúria",
+    "ano": 2015,
+    "tipo": "filme",
+    "servico": "Prime Video"
+   }
+  },
+  {
+   "id": "filme-prime-2",
+   "secao": "filmes",
+   "titulo": "Fallout: a série sobre uma jovem que sai do abrigo nuclear e encara o deserto, no Prime Video",
+   "texto": "Fallout é uma série de ficção científica com humor ácido, que estreou em 2024 e está no Prime Video. Ela é baseada na série de *videogames* de mesmo nome, da Bethesda Softworks, mas quem nunca jogou entende tudo sem problema.\n\nEm 2296, depois de uma guerra nuclear, parte da humanidade vive em abrigos subterrâneos. Lucy MacLean, vivida por Ella Purnell, sempre morou num deles. Quando o pai desaparece, ela sobe à superfície para procurá-lo e encontra um mundo devastado. No caminho, cruza com um jovem aprendiz da Irmandade do Aço e com um caçador de recompensas de passado misterioso, conhecido como o Ghoul, papel de Walton Goggins.\n\nA série mistura aventura, violência exagerada e piadas, num tom que lembra uma sátira da vida em abrigos e da corrida por poder depois do apocalipse. Os criadores são Graham Wagner e Geneva Robertson-Dworet, e Jonathan Nolan e Lisa Joy participam como produtores executivos.\n\nPara quem é: quem gosta de ficção científica e de histórias de sobrevivência. Atenção: tem cenas fortes, indicada para adultos.",
+   "filme": {
+    "titulo_original": "Fallout",
+    "titulo": "Fallout",
+    "ano": 2024,
+    "tipo": "serie",
+    "servico": "Prime Video"
+   }
+  },
+  {
+   "id": "filme-netflix-1",
+   "secao": "filmes",
+   "titulo": "Roma: o drama em preto e branco de Alfonso Cuarón sobre uma empregada doméstica no México, na Netflix",
+   "texto": "Roma (2018) é um drama que está na Netflix. É um filme calmo, bonito e emocionante, em preto e branco, falado em espanhol e mixteca (língua indígena mexicana), com legendas em português.\n\nA história se passa na Cidade do México, em 1970 e 1971. Cleo, vivida por Yalitza Aparicio, é a empregada doméstica de uma família de classe média. Enquanto o casamento dos patrões desmorona, ela enfrenta os próprios problemas. O diretor Alfonso Cuarón também escreveu, produziu e fotografou o filme, que é semi-autobiográfico: inspira-se na infância dele.\n\nO filme ganhou o Leão de Ouro no Festival de Veneza, em 2018, e teve 10 indicações ao Oscar de 2019. Venceu três: melhor diretor, melhor filme estrangeiro e melhor fotografia.\n\nPara quem é: quem gosta de histórias do dia a dia contadas com delicadeza e sem pressa. Quem procura ação deve escolher outro título. Vale ver numa tela grande e com o som alto, porque o cuidado com imagem e som é parte da graça.",
+   "filme": {
+    "titulo_original": "Roma",
+    "titulo": "Roma",
+    "ano": 2018,
+    "tipo": "filme",
+    "servico": "Netflix"
+   }
+  },
+  {
+   "id": "filme-netflix-2",
+   "secao": "filmes",
+   "titulo": "Ozark: um planejador financeiro e uma família presa num esquema de lavagem de dinheiro, na Netflix",
+   "texto": "Ozark é uma série de crime e suspense que estreou na Netflix em 2017, tem quatro temporadas e está no catálogo brasileiro.\n\nMarty Byrde, vivido por Jason Bateman, é um planejador financeiro de um subúrbio de Chicago. Quando um esquema de lavagem de dinheiro dá errado, ele fica devendo a um traficante mexicano. Para tentar salvar a família, muda com a mulher, Wendy (Laura Linney), e os dois filhos para uma região de lagos nos montes Ozark, no estado do Missouri, nos Estados Unidos. Lá, precisa lavar milhões de dólares e lidar com criminosos locais.\n\nA série foi criada por Bill Dubuque e é conhecida pelo clima tenso e pelas imagens escuras. A atriz Julia Garner, que faz a jovem Ruth Langmore, venceu o Emmy de atriz coadjuvante em série dramática.\n\nPara quem é: quem gosta de histórias de crime em que cada decisão errada piora tudo. Atenção: tem violência e linguagem pesada, então é série para adultos. Por ter quatro temporadas, rende uma boa maratona de fim de ano.",
+   "filme": {
+    "titulo_original": "Ozark",
+    "titulo": "Ozark",
+    "ano": 2017,
+    "tipo": "serie",
+    "servico": "Netflix"
+   }
+  },
+  {
+   "id": "filme-disney-1",
+   "secao": "filmes",
+   "titulo": "Procurando Nemo: a aventura de um peixe-palhaço superprotetor, no Disney+",
+   "texto": "Procurando Nemo (2003) é uma animação da Pixar que está no Disney+. É diversão para a família inteira e comove adultos também.\n\nMarlin é um peixe-palhaço que perdeu quase toda a família e vive superprotegendo o filho, Nemo. Quando o menino é capturado por um mergulhador, Marlin atravessa o oceano para resgatá-lo. No caminho, conta com a ajuda de Dory, uma peixe-cirurgião divertida e esquecida. Na dublagem brasileira, Marlin tem a voz de Júlio Chaves, e Dory, a de Maíra Góes.\n\nO filme é dirigido por Andrew Stanton, com codireção de Lee Unkrich, e venceu o Oscar de melhor animação. Fala de medo, confiança e de aprender a deixar os filhos crescerem.\n\nPara quem é: crianças e famílias. É uma boa pedida para assistir junto, nas férias, e depois conversar sobre o que cada um sente ao ver o pai e o filho se reencontrarem.",
+   "filme": {
+    "titulo_original": "Finding Nemo",
+    "titulo": "Procurando Nemo",
+    "ano": 2003,
+    "tipo": "filme",
+    "servico": "Disney+"
+   }
+  },
+  {
+   "id": "filme-disney-2",
+   "secao": "filmes",
+   "titulo": "Bluey: a série australiana de cachorrinhos que encanta crianças e pais, no Disney+",
+   "texto": "Bluey é uma série de animação infantil da Austrália que estreou em 2018 e está no Disney+. Cada episódio dura cerca de 7 minutos, o que ajuda quando se quer algo curto para ver com as crianças.\n\nA personagem é Bluey, uma cadelinha da raça boiadeiro-australiano, cheia de energia e curiosidade. Ela mora com os pais, Bandit e Chilli, e com a irmã mais nova, Bingo. Quase todo episódio parte de uma brincadeira de faz de conta, que os pais topam fazer, mesmo cansados. No meio da diversão, aparecem temas como frustração, amizade, perda e paciência.\n\nA série foi criada por Joe Brumm e já ganhou três prêmios Logie (o principal prêmio da televisão australiana) de melhor programa infantil, um Emmy Internacional Kids, em 2019, e um prêmio Peabody, em 2024. Tem três temporadas, com mais de 150 episódios.\n\nPara quem é: crianças pequenas, mas muitos adultos dizem que se divertem tanto quanto elas. Dica: escolha um episódio, brinque junto e veja como a série inspira novas brincadeiras em casa.",
+   "filme": {
+    "titulo_original": "Bluey",
+    "titulo": "Bluey",
+    "ano": 2018,
+    "tipo": "serie",
+    "servico": "Disney+"
+   }
+  },
+  {
+   "id": "filme-globoplay-1",
+   "secao": "filmes",
+   "titulo": "O Palhaço: Selton Mello conta a crise de um artista de circo no interior de Minas, no Globoplay",
+   "texto": "O Palhaço (2011) é uma comédia dramática brasileira, dirigida e estrelada por Selton Mello, que está no Globoplay. É um filme doce, de humor leve e muita sensibilidade.\n\nA história se passa no interior de Minas Gerais, nos anos 1970. Benjamin, que no picadeiro é o palhaço Pangaré, trabalha no Circo Esperança. De repente, ele sente que perdeu a graça e que talvez a vida não seja só aquilo. Resolve sair em busca de um sonho e de si mesmo. No elenco estão ainda Paulo José, Teuda Bara, Fabiana Karla e Larissa Manoela.\n\nO filme foi muito premiado no Brasil. No Grande Otelo de 2012 teve 13 indicações e venceu 11, entre elas melhor filme, melhor direção e melhor ator, para Selton Mello. O Brasil o indicou ao Oscar de filme estrangeiro, mas ele não chegou à lista final.\n\nPara quem é: quem gosta de cinema brasileiro e de histórias sobre quem se sente perdido na vida. Serve para ver em família.",
+   "filme": {
+    "titulo_original": "O Palhaço",
+    "titulo": "O Palhaço",
+    "ano": 2011,
+    "tipo": "filme",
+    "servico": "Globoplay"
+   }
+  },
+  {
+   "id": "filme-globoplay-2",
+   "secao": "filmes",
+   "titulo": "Justiça: série mostra como quatro histórias se cruzam a partir de prisões na mesma noite, no Globoplay",
+   "texto": "Justiça é uma série dramática brasileira que estreou em 2016 na TV Globo e está no Globoplay. Foi criada por Manuela Dias, com direção-geral de José Luiz Villamarim.\n\nA trama acompanha quatro histórias independentes, todas ligadas a prisões feitas na mesma noite. Cada uma mostra pessoas diferentes diante de uma pergunta difícil: o que é justiça? Aos poucos, os destinos se tocam, e o espectador vê como uma decisão tomada num dia pode mudar a vida de muita gente. A primeira temporada tem Débora Bloch, Marina Ruy Barbosa, Jesuíta Barbosa, Adriana Esteves e Camila Márdila. A segunda, que estreou em 2024 já direto no Globoplay, traz Alice Wegmann, Murilo Benício, Nanda Costa, Paolla Oliveira e Juan Paiva.\n\nA série tem duas temporadas, com temas como culpa, vingança e perdão, e é conhecida pelo tom sério e pela atuação do elenco.\n\nPara quem é: adultos que gostam de dramas bem escritos e de histórias que fazem pensar. Tem assuntos pesados, então não é indicada para crianças.",
+   "filme": {
+    "titulo_original": "Justiça",
+    "titulo": "Justiça",
+    "ano": 2016,
+    "tipo": "serie",
+    "servico": "Globoplay"
+   }
+  },
+  {
+   "id": "morte-filmes-1",
+   "secao": "filmes",
+   "pessoa": "falecimento",
+   "titulo": "Morre Terri White, atriz e cantora de teatro musical, aos 78 anos",
+   "resumo": "Veterana da Broadway, Terri White participou de espetáculos como \"Barnum\", \"Finian's Rainbow\", \"Chicago\" e \"Follies\". A causa da morte não foi informada.",
+   "texto": "A atriz e cantora americana Terri White, veterana da Broadway (o circuito de teatro da cidade de Nova York), morreu aos 78 anos. A notícia foi publicada na segunda-feira (28) pelo site BroadwayWorld. A causa e a data exata da morte não foram informadas.\n\nTerri White mudou-se para Nova York nos anos 1960, primeiro como dançarina e depois como cantora. Ganhou um prêmio Obie, tradicional no teatro fora da Broadway, pela peça *The Club*, dirigida por Tommy Tune. Nos palcos, fez parte do elenco original de \"Barnum\", em 1980, em que cantava \"Thank God I'm Old\", e de \"Welcome to the Club\", em 1989. Foi substituta de Nell Carter em \"Ain't Misbehavin'\", em 1978, e voltou ao espetáculo na montagem de 1988.\n\nEm 2009 e 2010, interpretou Dottie em \"Finian's Rainbow\", na Broadway, o que lhe rendeu indicações aos prêmios Drama Desk e Outer Critics Circle. Em 2010, entrou para o elenco de \"Chicago\" no papel da carcereira Mama Morton. Seu último trabalho na Broadway foi como Stella Deems em \"Follies\", entre 2011 e 2012, quando liderava a canção \"Who's That Woman?\".\n\nTambém apareceu no cinema, em \"Boys on the Side\", e na televisão, em \"Law & Order: Criminal Intent\". Gravou discos solo, como \"The Lady's Got to Sing\" e \"Upon Request\".\n\nEm 2011, casou-se no palco do teatro St. James, ao fim de uma apresentação de \"Hair\", com a joalheira Donna Barnett, numa cerimônia com outros dois casais, quando Nova York legalizou o casamento entre pessoas do mesmo sexo.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/St_James_Theatre_-_Frozen_%2848296062327%29.jpg",
+    "legenda": "Fachada do teatro St. James, em Nova York, em 2019, onde Terri White se casou em 2011 (foto de arquivo, sem relação com a data da morte)",
+    "credito": "Ajay Suresh / Wikimedia Commons (CC BY 2.0)"
+   },
+   "fontes": [
+    {
+     "nome": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Broadway-Veteran-Terri-White-Has-Died-at-Age-78-20261228",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "morte-musica-1",
+   "secao": "musica",
+   "pessoa": "falecimento",
+   "titulo": "Morre Luiz Alves, baixista do Som Imaginário que tocou com Milton Nascimento e Chico Buarque, aos 82 anos",
+   "resumo": "Contrabaixista do Som Imaginário e músico requisitado por nomes como Milton Nascimento, Chico Buarque e Gal Costa, Luiz Alves morreu no Rio, por complicações de um AVC.",
+   "texto": "O contrabaixista e compositor Luiz Alves, nome importante da música popular brasileira, morreu no domingo (27), no Rio de Janeiro, aos 82 anos. Segundo o g1, ele estava internado desde 15 de dezembro no Hospital Miguel Couto, por complicações de um AVC (acidente vascular cerebral). A morte foi comunicada na noite de domingo pela filha dele, a cantora Sanny Alves, nas redes sociais.\n\nLuiz Carlos Carvalho Alves nasceu no Rio em 5 de outubro de 1944. Filho de um violonista, aprendeu as primeiras lições de música com o pai e com um tio baterista. Começou tocando violão em bailes, aos 15 anos, e depois passou para o baixo nas boates do Rio. Foi nesse circuito que conheceu o baterista Robertinho Silva, com quem fundou o grupo Som Imaginário, na virada de 1969 para 1970. A banda nasceu para acompanhar Milton Nascimento num show e gravou três álbuns entre 1970 e 1973, misturando rock, folk, jazz e MPB (música popular brasileira).\n\nLuiz Alves foi muito requisitado e tocou com Chico Buarque, Gal Costa, Egberto Gismonti, João Bosco, João Donato, Marcos Valle, Maria Bethânia, Nana Caymmi e, principalmente, Milton Nascimento. Entre outros trabalhos, tocou nos discos \"Clube da Esquina\" e \"Milagre dos Peixes\". Também lançou álbuns próprios, como \"Mar Azul\", de 2008.\n\nO velório e o enterro estavam marcados para as 14h da segunda-feira (28), no Cemitério São João Batista, na Zona Sul do Rio. O baixista Alberto Continentino lamentou a perda e o chamou de \"um dos baixistas mais importantes do Brasil\".",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2011_Joergensmann_Freedom_Trio_plus_Dell_Foto_HW_%2838%29.JPG",
+    "legenda": "Contrabaixista em apresentação na Alemanha, em 2011 (foto ilustrativa: não é Luiz Alves)",
+    "credito": "Herbert Weisrock / Wikimedia Commons (CC BY 3.0)"
+   },
+   "fontes": [
+    {
+     "nome": "g1 (blog do Mauro Ferreira)",
+     "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/28/luiz-alves-baixista-virtuoso-do-grupo-som-imaginario-deixa-marca-forte-na-mpb-ao-morrer-no-rio-aos-82-anos.ghtml",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Wikipédia: Luiz Alves (músico)",
+     "url": "https://pt.wikipedia.org/wiki/Luiz_Alves_(m%C3%BAsico)",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "morte-musica-2",
+   "secao": "musica",
+   "pessoa": "falecimento",
+   "titulo": "Morre Bella Davidovich, pianista soviético-americana premiada no Concurso Chopin, aos 98 anos",
+   "resumo": "A pianista, que dividiu o primeiro lugar no Concurso Chopin de 1949 e emigrou da União Soviética para os EUA em 1978, morreu em Nova York.",
+   "texto": "A pianista Bella Davidovich, nascida na União Soviética e naturalizada americana, morreu aos 98 anos, em Nova York. A morte, ocorrida no domingo (27), foi anunciada pelo filho, o violinista e maestro Dmitry Sitkovetsky. Segundo o site australiano Limelight, ela morreu em paz, enquanto dormia.\n\nNascida em Baku, no Azerbaijão, em 16 de julho de 1928, Bella começou a tocar piano aos 6 anos e, aos 9, já se apresentava como solista num concerto de Beethoven. A família mudou-se para Moscou em 1939, para que ela estudasse com o professor Konstantin Igumnov, e depois ela foi aluna de Yakov Flier no Conservatório de Moscou.\n\nEm 1949, aos 21 anos, dividiu o primeiro lugar no Concurso Internacional de Piano Chopin, em Varsóvia, com a polonesa Halina Czerny-Stefańska. A vitória lançou sua carreira. Tocou 28 temporadas seguidas com a Orquestra Filarmônica de Leningrado e deu aulas no Conservatório de Moscou.\n\nEm 1978, emigrou para os Estados Unidos, depois de as autoridades soviéticas cancelarem suas apresentações no exterior. Estreou no Carnegie Hall, em Nova York, em 1979, e passou a tocar com orquestras como a Filarmônica de Nova York e a Orquestra da Filadélfia. Deu aulas na Juilliard School, uma das mais conhecidas escolas de música do mundo, a partir de 1982. Suas gravações dos concertos de Chopin, com a Orquestra Sinfônica de Londres, sob regência de Neville Marriner, são lembradas pela clareza e pelo som cantado.\n\nEm 1988, voltou à União Soviética pela primeira vez desde a emigração e se apresentou em Moscou com o filho. Deixa Dmitry e a neta, a soprano Julia Sitkovetsky.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bella_Davidovich_1966.jpg",
+    "legenda": "Bella Davidovich no aeroporto de Schiphol, na Holanda, em janeiro de 1966 (foto de arquivo)",
+    "credito": "Joop van Bilsen / Anefo (Arquivo Nacional dos Países Baixos) / Wikimedia Commons (CC BY-SA 3.0 NL)"
+   },
+   "fontes": [
+    {
+     "nome": "Limelight",
+     "url": "https://limelight-arts.com.au/news/vale-bella-davidovich-pianist/",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Pizzicato",
+     "url": "https://www.pizzicato.lu/pianist-bella-davidovich-dies-at-age-98/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "guerras-lista",
+   "secao": "guerras",
+   "titulo": "Guerras em andamento no mundo",
+   "texto": "Nesta terça-feira (29), a novidade entre as guerras militares é o ataque dos Estados Unidos a Cuba: caças bombardearam o porto de Havana na madrugada de segunda (28), Cuba rompeu relações com os americanos, e o Conselho de Segurança da ONU (Organização das Nações Unidas) se reúne hoje. No Oriente Médio, o Irã diz que mais navios pegaram fogo em Ormuz, e o total de mortos em Gaza chegou a 75 mil, segundo o Ministério da Saúde local. Na Ucrânia, Putin confirmou que um míssil russo entrou na Finlândia. A lista abaixo reúne guerras militares, guerras civis e insurgências, sem o crime organizado, e vem de páginas abertas hoje, sobretudo da Al Jazeera. Toque numa guerra para ver a situação.",
+   "fixada": true,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Fast-attack_craft_approaching_an_internationally_flagged_merchant_vessel.jpg",
+    "legenda": "Lanchas de ataque iranianas se aproximam de um navio mercante, em imagem de vigilância da Marinha dos EUA de 2023 (arquivo; não é de hoje).",
+    "credito": "NAVCENT Public Affairs / Wikimedia Commons (domínio público)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera: ataque dos EUA a Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Irã e Ormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Gaza",
+     "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Ucrânia e Finlândia",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Líbano",
+     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Iêmen",
+     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Al Jazeera: Sudão",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Wikipédia: List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "data": "2026-12-27"
+    }
+   ],
+   "guerras": [
+    {
+     "nome": "Guerra dos EUA e de Israel contra o Irã",
+     "regiao": "Oriente Médio",
+     "inicio": "28 de fevereiro de 2026",
+     "paises": [
+      "USA",
+      "ISR",
+      "IRN",
+      "KWT",
+      "IRQ",
+      "YEM",
+      "ARE"
+     ],
+     "lat": 27,
+     "lon": 55,
+     "situacao": "Sem trégua. Em 29/12, o Irã disse que mais navios pegaram fogo no Estreito de Ormuz, e o chanceler Abbas Araghchi chamou os EUA de ameaça à paz. Em 28/12, Donald Trump disse que os EUA têm \"controle total\" de Ormuz.",
+     "lados": [
+      {
+       "nome": "EUA, Israel e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Irã e aliados",
+       "mortos": "3.753 mortos no Irã nos ataques, segundo autoridades iranianas (Al Jazeera)"
+      }
+     ],
+     "nota_mortos": "Autoridades iranianas dizem que os ataques de 28 de fevereiro em diante mataram 3.753 pessoas no Irã (Al Jazeera). Ao menos 27 marítimos morreram desde o início da guerra, segundo a Al Jazeera, sem separar os lados. Não há estimativa confiável para os demais.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+     },
+     "tipo": "militar"
+    },
+    {
+     "nome": "Guerra de Gaza",
+     "regiao": "Oriente Médio",
+     "inicio": "7 de outubro de 2023",
+     "paises": [
+      "ISR",
+      "PSE"
+     ],
+     "lat": 31.4,
+     "lon": 34.4,
+     "situacao": "Cessar-fogo de outubro de 2025 frágil. Em 28/12, o Ministério da Saúde de Gaza disse que o total de mortos desde outubro de 2023 chegou a 75 mil. Geradores de dois hospitais pararam, e uma tempestade era esperada até quarta (30).",
+     "lados": [
+      {
+       "nome": "Gaza (palestinos)",
+       "mortos": "75 mil desde outubro de 2023 (Ministério da Saúde de Gaza, via Al Jazeera, 28/12)"
+      },
+      {
+       "nome": "Israel",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Número do Ministério da Saúde de Gaza, reportado pela Al Jazeera em 28/12; não separa civis e combatentes. Os ataques do dia foram relatados pela agência Anadolu, pela agência Wafa e pela própria Al Jazeera.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+     },
+     "tipo": "militar"
+    },
+    {
+     "nome": "Guerra Israel–Hezbollah no Líbano",
+     "regiao": "Oriente Médio",
+     "inicio": "2 de março de 2026",
+     "paises": [
+      "LBN",
+      "ISR"
+     ],
+     "lat": 33.3,
+     "lon": 35.5,
+     "situacao": "Cessar-fogo de junho sob pressão. Em 27/12, Israel matou o chefe militar do Hezbollah e bombardeou o vale do Bekaa. Três explosões em Beirute na madrugada de 28/12 têm causa em disputa: um deputado do Hezbollah fala em incêndio químico, e Israel nega ataque.",
+     "lados": [
+      {
+       "nome": "Líbano e Hezbollah",
+       "mortos": "4.362 no total, segundo a Wikipédia; o Hezbollah fala em cerca de 10 mil em menos de dois anos"
+      },
+      {
+       "nome": "Israel",
+       "mortos": "41 soldados, segundo a Wikipédia"
+      }
+     ],
+     "nota_mortos": "A Wikipédia (infobox, sem data) soma 4.362 mortos no Líbano e 41 soldados israelenses mortos, e avisa que os dados podem estar desatualizados. O número de 10 mil mortos e 30 mil feridos é do líder do Hezbollah, Naim Qassem, e cobre menos de dois anos de ataques israelenses; a Al Jazeera não informa a fonte dele.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+     },
+     "tipo": "militar"
+    },
+    {
+     "nome": "Ataque dos EUA a Cuba",
+     "tipo": "militar",
+     "regiao": "Caribe",
+     "inicio": "28 de dezembro de 2026",
+     "paises": [
+      "USA",
+      "CUB"
+     ],
+     "lat": 23.1,
+     "lon": -82.35,
+     "situacao": "Em 28/12, caças americanos bombardearam um estaleiro e instalações militares no porto de Havana. Cuba disse que uma pessoa ficou ferida, rompeu relações com os EUA e pediu a ONU. Trump diz que \"não terminamos\" se as conversas falharem.",
+     "lados": [
+      {
+       "nome": "Estados Unidos",
+       "mortos": null
+      },
+      {
+       "nome": "Cuba",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Nenhuma morte foi informada. O presidente cubano, Miguel Díaz-Canel, disse que uma pessoa ficou ferida (Al Jazeera). A versão dos EUA, de que o local fabricava *drones* de ataque, é negada por Cuba.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+     }
+    },
+    {
+     "nome": "Guerra civil no Iêmen",
+     "regiao": "Oriente Médio",
+     "inicio": "setembro de 2014",
+     "paises": [
+      "YEM",
+      "SAU"
+     ],
+     "lat": 15.5,
+     "lon": 47.5,
+     "situacao": "A trégua de quatro anos caiu em julho. Em 28/12, o governo reconhecido disse que o general Hamdi Shukri, que comandava tropas contra os houthis, foi morto em Taiz; os houthis disseram ter feito uma operação \"precisa\". Combates seguem em Taiz.",
+     "lados": [
+      {
+       "nome": "Governo reconhecido e coalizão liderada pela Arábia Saudita",
+       "mortos": null
+      },
+      {
+       "nome": "Houthis",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 13.876 mortes em 2026, sem separar os lados. O governo reconhecido disse que ao menos dois civis morreram e cinco ficaram feridos em bombardeio houthi em Taiz; a mídia ligada aos houthis fala em um morto e seis feridos num ataque aéreo. As afirmações dos dois lados não foram verificadas de forma independente.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Guerra na Ucrânia",
+     "regiao": "Europa",
+     "inicio": "24 de fevereiro de 2022",
+     "paises": [
+      "UKR",
+      "RUS"
+     ],
+     "lat": 48.5,
+     "lon": 35,
+     "situacao": "Sem trégua. Em 28/12, ataques russos mataram ao menos 8 pessoas, e Putin confirmou que um míssil russo entrou na Finlândia. Kiev avisa de novo ataque em massa nesta semana. Pausas de 48 horas estão previstas de 31/12 a 2/1 e de 6 a 8/1.",
+     "lados": [
+      {
+       "nome": "Rússia",
+       "mortos": null
+      },
+      {
+       "nome": "Ucrânia",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Sem estimativa confiável por lado nas páginas abertas. A lista da Wikipédia aponta 56.251 mortes em 2026, sem separar os lados. Os balanços do dia são de autoridades regionais ucranianas, citadas pela Al Jazeera; a Rússia diz ter derrubado 198 *drones* ucranianos na noite anterior.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+     },
+     "tipo": "militar"
+    },
+    {
+     "nome": "Guerra civil no Sudão",
+     "regiao": "África",
+     "inicio": "15 de abril de 2023",
+     "paises": [
+      "SDN",
+      "TCD",
+      "SSD",
+      "ETH"
+     ],
+     "lat": 15.5,
+     "lon": 30,
+     "situacao": "Sem cessar-fogo. Choques do Exército com as RSF perto de Gallabat, na fronteira com a Etiópia, fecharam a passagem; cerca de 3.550 pessoas fugiram em dois dias. Em 27/12, o Conselho de Segurança e Defesa do Sudão declarou a Etiópia \"Estado agressor\"; Adis Abeba nega.",
+     "lados": [
+      {
+       "nome": "Exército sudanês (SAF)",
+       "mortos": null
+      },
+      {
+       "nome": "Forças de Apoio Rápido (RSF)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Estimativas de ajuda humanitária citam mais de 200 mil mortos desde abril de 2023 (Al Jazeera, 25/12); a AFP fala em dezenas de milhares. A lista da Wikipédia aponta 14.518 mortes em 2026, sem separar os lados. O número de deslocados é da OIM (Organização Internacional para as Migrações), via agência Anadolu.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Leste da República Democrática do Congo (M23)",
+     "regiao": "África",
+     "inicio": "27 de março de 2022",
+     "paises": [
+      "COD",
+      "RWA"
+     ],
+     "lat": -1.7,
+     "lon": 29.2,
+     "situacao": "Em 19 de dezembro, o Conselho de Segurança da ONU renovou por um ano a missão de paz, até 20 de dezembro de 2027, e pediu que o M23, grupo apoiado por Ruanda, pare a ofensiva nos Kivus. Há mais de 100 grupos armados no leste.",
+     "lados": [
+      {
+       "nome": "Governo do Congo",
+       "mortos": null
+      },
+      {
+       "nome": "Rebeldes (M23/AFC e FRN, de Kabila)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 4.510 mortes em 2026 nos conflitos congoleses, sem separar os lados. Os mortos do ebola (mais de 6 mil desde maio, segundo a OMS em 9 de dezembro) não são da guerra. Ruanda é acusada de apoiar o M23.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Guerra civil na Somália",
+     "regiao": "África",
+     "inicio": "31 de janeiro de 2009",
+     "paises": [
+      "SOM"
+     ],
+     "lat": 5,
+     "lon": 46,
+     "situacao": "Em Baidoa, forças de um ex-líder do estado Sudoeste tomaram a cidade nesta semana, com pelo menos 40 mortos. Em 12 de dezembro, uma aeronave militar caiu e matou 13.",
+     "lados": [
+      {
+       "nome": "Governo e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Al-Shabaab",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 7.616 mortes em 2026, sem separar os lados. Fontes militares e médicas falam em até 100 mortos em Baidoa desde domingo; os balanços variam.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Guerra no Tigré e na Etiópia",
+     "regiao": "África",
+     "inicio": "23 de setembro de 2026",
+     "paises": [
+      "ETH",
+      "ERI"
+     ],
+     "lat": 13.5,
+     "lon": 39.5,
+     "situacao": "Forças federais e aliadas entraram em Mekelle, capital do Tigré, em 4 de outubro; rebeldes prometem seguir lutando. Em 14 de novembro, a Etiópia culpou Egito e Eritreia por ataques no Tigré.",
+     "lados": [
+      {
+       "nome": "Governo da Etiópia",
+       "mortos": null
+      },
+      {
+       "nome": "Rebeldes tigrinos, com apoio da Eritreia segundo a Etiópia",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Não há estimativa confiável de mortos por lado nas páginas abertas. A lista da Wikipédia aponta 7.293 mortes em 2026 nos conflitos etíopes. A OMS (Organização Mundial da Saúde) alertou, em 2 de novembro, que a violência no norte empurra o sistema de saúde ao colapso.",
+     "fonte": {
+      "nome": "Al Jazeera: Etiópia",
+      "url": "https://www.aljazeera.com/where/ethiopia/"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Insurgência islamista no Sahel (Mali, Burkina Faso, Níger)",
+     "regiao": "África",
+     "inicio": "16 de janeiro de 2012",
+     "paises": [
+      "MLI",
+      "BFA",
+      "NER"
+     ],
+     "lat": 15,
+     "lon": -1,
+     "situacao": "Governos e aliados enfrentam grupos islamistas. Em 16 de dezembro, o Exército do Mali disse ter resgatado 18 chineses sequestrados em áreas de mineração no sul do país.",
+     "lados": [
+      {
+       "nome": "Governos e aliados",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos islamistas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 23.528 mortes em 2026 nos conflitos islamistas do Magreb e do Sahel, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines"
+     },
+     "tipo": "insurgencia"
+    },
+    {
+     "nome": "Guerra civil em Mianmar",
+     "regiao": "Ásia",
+     "inicio": "1º de fevereiro de 2021",
+     "paises": [
+      "MMR"
+     ],
+     "lat": 21,
+     "lon": 96,
+     "situacao": "Junta militar contra forças de resistência e grupos étnicos. Ataques aéreos de 26 a 28 de novembro mataram mais de 70 pessoas, entre elas crianças, em Shan, Rakhine e Magway.",
+     "lados": [
+      {
+       "nome": "Junta militar",
+       "mortos": null
+      },
+      {
+       "nome": "Forças de resistência e grupos étnicos",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia aponta 10.451 mortes em 2026, sem separar os lados.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
+     },
+     "tipo": "civil"
+    },
+    {
+     "nome": "Guerra entre Afeganistão e Paquistão",
+     "regiao": "Ásia",
+     "inicio": "21 de fevereiro de 2026",
+     "paises": [
+      "AFG",
+      "PAK"
+     ],
+     "lat": 33,
+     "lon": 69.5,
+     "situacao": "Em 23 de dezembro, ataques aéreos paquistaneses atingiram Paktika, no Afeganistão, e Cabul disse ter respondido no Waziristão do Norte. Em 24 de dezembro, um atentado suicida num funeral no noroeste do Paquistão matou ao menos 27; o TTP nega autoria.",
+     "lados": [
+      {
+       "nome": "Paquistão",
+       "mortos": null
+      },
+      {
+       "nome": "Afeganistão (Talibã)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Os números divergem: o Talibã fala em 12 mortos em Paktika, a ONU (Unama) em 8 civis e o Paquistão diz ter matado 19 combatentes. A Unama contou antes 358 civis afegãos mortos; a Wikipédia cita 730 civis paquistaneses mortos até 22 de outubro de 2026. O balanço de 27 mortos no funeral é da porta-voz do governo provincial.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+     },
+     "tipo": "militar"
+    },
+    {
+     "nome": "Insurgência separatista no Baluchistão (Paquistão)",
+     "regiao": "Ásia",
+     "inicio": "1948",
+     "paises": [
+      "PAK"
+     ],
+     "lat": 28.5,
+     "lon": 65,
+     "situacao": "Em 16 de dezembro, separatistas atacaram a Estrada Costeira perto de Pasni: dez civis e um soldado mortos, segundo o Exército, que diz ter matado seis atacantes. A Frente de Libertação do Baluchistão assumiu um ataque a sede da Marinha. O Paquistão culpa a Índia, que nega.",
+     "lados": [
+      {
+       "nome": "Governo do Paquistão",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos separatistas (BLF e BLA)",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Sem estimativa confiável por lado. A Wikipédia estima 2.365 mortes em 2026 nas insurgências no Paquistão. O balanço do ataque é do ministro do Interior; a Barrick Mining relata contagem diferente (oito mortos entre empregados e terceirizados).",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+     },
+     "tipo": "insurgencia"
+    },
+    {
+     "nome": "Conflitos civis na Nigéria",
+     "regiao": "África",
+     "inicio": "1998",
+     "paises": [
+      "NGA",
+      "TCD",
+      "NER"
+     ],
+     "lat": 9.1,
+     "lon": 8.7,
+     "situacao": "Violência em curso. Em 24/12, o Chade disse que 56 soldados morreram em ataque do Boko Haram no Lago Chade, perto do Níger; o Exército diz ter matado mais de 200 combatentes. Em dezembro, ataques em Plateau (Nigéria) mataram ao menos 98.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos armados e islamistas",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 3.650 mortes em 2026, segundo a Wikipédia (antes dos ataques de Plateau). Os balanços do ataque no Chade são do Exército chadiano; o de Plateau é de um líder comunitário citado pela Al Jazeera.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+     },
+     "tipo": "insurgencia"
+    },
+    {
+     "nome": "Conflito armado na Colômbia",
+     "regiao": "América do Sul",
+     "inicio": "1964",
+     "paises": [
+      "COL"
+     ],
+     "lat": 4.6,
+     "lon": -74.1,
+     "situacao": "Em 9 de dezembro, o presidente Abelardo de la Espriella disse que um drone mirou seu helicóptero em Pasto: uma mulher morreu e outra pessoa ficou gravemente ferida. Ele prometeu endurecer o combate aos grupos armados.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Grupos armados ilegais",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 1.966 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+     },
+     "tipo": "insurgencia"
+    },
+    {
+     "nome": "Conflitos em Camarões",
+     "regiao": "África",
+     "inicio": "2012",
+     "paises": [
+      "CMR"
+     ],
+     "lat": 5.9,
+     "lon": 10.5,
+     "situacao": "Conflito armado em curso, sem fato novo confirmado hoje. A Wikipédia estima 1.853 mortes em 2026.",
+     "lados": [
+      {
+       "nome": "Governo e forças de segurança",
+       "mortos": null
+      },
+      {
+       "nome": "Separatistas e grupos armados",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "Só há estimativa total, sem divisão por lado: 1.853 mortes em 2026, segundo a Wikipédia.",
+     "fonte": {
+      "nome": "Wikipédia: List of ongoing armed conflicts",
+      "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+     },
+     "tipo": "insurgencia"
+    },
+    {
+     "nome": "Conflito no sul da Síria (Israel e Síria)",
+     "regiao": "Oriente Médio",
+     "inicio": "dezembro de 2024",
+     "paises": [
+      "SYR",
+      "ISR"
+     ],
+     "lat": 33.1,
+     "lon": 35.9,
+     "situacao": "Tropas israelenses seguem no sul da Síria. Um ataque israelense matou quatro soldados de paz do Nepal da ONU; em 17 de dezembro, o Conselho de Segurança ouviu pedidos de retirada. Israel diz que foi um tiro de artilharia disparado por engano.",
+     "lados": [
+      {
+       "nome": "Israel",
+       "mortos": null
+      },
+      {
+       "nome": "Síria",
+       "mortos": null
+      }
+     ],
+     "nota_mortos": "A lista da Wikipédia reúne esse conflito em \"consequências e transbordamento da guerra civil síria\", com 1.881 mortes em 2026, sem separar os lados. Os quatro soldados de paz mortos são os citados pela Al Jazeera. A data de início é aproximada e vem da queda do governo sírio anterior; não está nas páginas abertas.",
+     "fonte": {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+     },
+     "tipo": "militar"
+    }
+   ]
+  },
+  {
+   "id": "guerras-1",
+   "secao": "guerras",
+   "tipo_guerra": "militar",
+   "fixada": false,
+   "titulo": "EUA bombardeiam o porto de Havana; Cuba rompe relações diplomáticas e pede reunião de emergência na ONU",
+   "texto": "Caças dos Estados Unidos bombardearam um estaleiro e instalações militares no porto de Havana, capital de Cuba, na madrugada de segunda-feira (28). O presidente americano, Donald Trump, falou em \"ataque de precisão\" e disse que o local servia para montar, guardar e testar *drones* de ataque que seriam uma \"ameaça direta\" aos EUA. Ele contou à Fox News que os caças largaram 32 bombas, e o secretário de Defesa, Pete Hegseth, citou caças F-35.\n\nCuba nega ter armas para atacar território americano. O chanceler Bruno Rodríguez disse que o local não guardava \"armas ofensivas\". O presidente cubano, Miguel Díaz-Canel, afirmou que uma pessoa ficou ferida e que bombeiros apagaram um pequeno incêndio. Nenhuma morte foi informada. Cuba rompeu as relações diplomáticas com os EUA e pediu reuniões de emergência do Conselho de Segurança e da Assembleia Geral da ONU (Organização das Nações Unidas). O Conselho se reúne nesta terça (29), a pedido de China e Rússia.\n\nTrump admitiu que não havia indício explícito de ataque iminente e avisou: se as conversas com Havana não forem bem, \"não terminamos\". O secretário-geral da ONU, António Guterres, chamou o ataque de violação do direito internacional. O governo Trump rejeita as críticas de especialistas e de parlamentares que dizem que a ação foi ilegal. Companhias aéreas suspenderam voos para a ilha.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Early_Morning_in_Havana_Harbour.jpg",
+    "legenda": "Baía de Havana ao amanhecer, em foto de 2017 (arquivo; não mostra o ataque de hoje).",
+    "credito": "CosmicKanan / Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera: o que se sabe do ataque",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Al Jazeera: resposta de Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Al Jazeera: discurso de Trump",
+     "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "Al Jazeera: especialistas sobre a legalidade",
+     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "CNN Brasil: reunião do Conselho de Segurança",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-ataques-dos-eua-contra-cuba-sao-inaceitaveis-e-defende-reuniao-do-conselho-de-seguranca-da-onu/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "guerras-2",
+   "secao": "guerras",
+   "tipo_guerra": "militar",
+   "fixada": false,
+   "titulo": "Ataques russos matam ao menos 8 na Ucrânia; Putin confirma que míssil russo entrou na Finlândia",
+   "texto": "Ataques russos mataram ao menos oito pessoas na Ucrânia nesta segunda-feira (28), segundo autoridades regionais citadas pela Al Jazeera. Na região de Kharkiv, a promotoria disse que um *drone* a jato atingiu dois carros civis em Barvinkove e matou quatro pessoas. Um ataque aéreo a uma casa em Zaporíjia matou três, e outro, a uma estrutura de transporte em Jitomir, matou uma.\n\nDo lado russo, o Ministério da Defesa disse ter derrubado 198 *drones* ucranianos durante a noite. Autoridades locais relataram nove feridos em ataques ucranianos em Rostov-no-Don e Nevinnomyssk, e o governador de Smolensk disse que uma fábrica foi danificada.\n\nO presidente ucraniano, Volodymyr Zelensky, disse que a inteligência indica um \"novo ataque massivo\" nesta semana. O Estado-Maior ucraniano afirma que ele poderia ter até 70 mísseis. Rússia e Ucrânia se acusam de violar a pausa de 48 horas do Natal. Novas pausas estão previstas de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro.\n\nEm outra frente, o presidente russo, Vladimir Putin, confirmou ao presidente finlandês, Alexander Stubb, que um míssil de cruzeiro russo entrou na Finlândia na semana passada. Ele falou em falha técnica \"não intencional\". Caças finlandeses o derrubaram numa área de floresta, perto de um depósito de munição. Stubb disse não haver motivo para achar que foi ato deliberado.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kyiv_after_Russian_missile_strike%2C_2023-03-09_%2802%29.jpg",
+    "legenda": "Rua de Kiev após ataque de mísseis russos em 9 de março de 2023 (arquivo; não é de hoje).",
+    "credito": "Polícia Nacional da Ucrânia / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera: ataques russos e míssil na Finlândia",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "guerras-3",
+   "secao": "guerras",
+   "tipo_guerra": "militar",
+   "fixada": false,
+   "titulo": "Mortos na guerra de Gaza chegam a 75 mil, diz o Ministério da Saúde local; geradores de dois hospitais param",
+   "texto": "O número de palestinos mortos na guerra de Israel em Gaza, que começou em outubro de 2023, chegou a 75 mil, segundo o Ministério da Saúde de Gaza. A informação é da Al Jazeera, de segunda-feira (28). O ministério é o órgão de saúde do território, e esse tipo de balanço costuma ser usado pela ONU (Organização das Nações Unidas) e pela imprensa, com a ressalva de que a contagem é local.\n\nOs ataques continuaram no dia. A agência Anadolu relatou que tiros do Exército israelense mataram um homem em as-Sudaniya, no norte de Gaza. A agência palestina Wafa disse que uma mulher foi morta a tiros em Khan Yunis. Um ataque aéreo a uma casa no campo de refugiados de Nuseirat deixou feridos, segundo a Al Jazeera.\n\nA saúde também preocupa. Os geradores do Hospital Mártires de Al-Aqsa, em Deir el-Balah, e do Complexo Médico Nasser, em Khan Yunis, pararam. O Nasser atende mais de 900 mil pessoas e, segundo relatos, ficou sem óleo para o gerador principal. O Ministério da Saúde pediu que a comunidade internacional pressione Israel a deixar entrar geradores, peças e combustível.\n\nUma tempestade era esperada em Gaza a partir da tarde de segunda, com duração até a noite de quarta (30). O comitê de emergência de inverno elevou o nível de alerta, mas a Al Jazeera diz que os recursos são muito limitados.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bombed_buildings_on_Al_Thawra_Street_in_the_Gaza_Strip.jpg",
+    "legenda": "Prédios bombardeados na rua Al Thawra, em Gaza, em foto de fevereiro de 2025 (arquivo; não é de hoje).",
+    "credito": "Hla.bashbash / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera: Gaza chega a 75 mil mortos",
+     "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "gov-1",
+   "secao": "presidente",
+   "fixada": false,
+   "titulo": "Lula chama de \"inaceitáveis\" os ataques dos EUA a Cuba e pede reunião urgente do Conselho de Segurança da ONU",
+   "texto": "O presidente Luiz Inácio Lula da Silva (PT) classificou como \"inaceitáveis\" os ataques dos Estados Unidos a Cuba, na madrugada de segunda-feira (28). Em carta aberta aos países que integram o Conselho de Segurança da ONU (Organização das Nações Unidas), ele disse que os ataques afrontam a preservação da América Latina e do Caribe como \"zona de paz\" e pediu uma reunião urgente do Conselho. Segundo a CNN Brasil, a reunião foi marcada para esta terça (29), às 10h (horário de Nova York), a pedido de China e Rússia.\n\nNa carta, Lula afirmou que \"a verdadeira ameaça\" à paz e à segurança é o unilateralismo, ou seja, um país agir por conta própria, sem aval do conjunto das nações. Criticou também a \"paralisia\" do Conselho, que atribuiu em parte ao uso abusivo do veto, e disse que a ONU vive \"a pior crise de liderança de sua história\".\n\nO Itamaraty, o ministério das Relações Exteriores, publicou nota em que \"condena nos mais veementes termos\" os ataques, chamados de \"flagrante violação do direito internacional e da Carta das Nações Unidas\". Brasil, México e Canadá divulgaram carta conjunta pedindo moderação e diplomacia, com prioridade para proteger civis cubanos e garantir ajuda humanitária. O ministro da Saúde, Alexandre Padilha, disse que o Brasil dará apoio humanitário a Cuba se for pedido. O presidente da Câmara, Hugo Motta, chamou os ataques de \"injustificados e condenáveis\".",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg",
+    "legenda": "Sala do Conselho de Segurança da ONU, em Nova York, onde a reunião sobre Cuba está marcada (foto de 2024, de arquivo).",
+    "credito": "Jdforrester / Wikimedia Commons (CC BY 4.0)"
+   },
+   "fontes": [
+    {
+     "nome": "CNN Brasil: Lula diz que ataques são inaceitáveis",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-ataques-dos-eua-contra-cuba-sao-inaceitaveis-e-defende-reuniao-do-conselho-de-seguranca-da-onu/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "CNN Brasil: carta ao Conselho e nota do Itamaraty",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "CNN Brasil: Brasil, México e Canadá",
+     "url": "https://www.cnnbrasil.com.br/politica/brasil-mexico-e-canada-se-unem-em-apelo-por-moderacao-e-uso-da-diplomacia-apos-ataques-dos-eua-a-cuba/",
+     "data": "2026-12-28"
+    },
+    {
+     "nome": "CNN Brasil: política (28/12)",
+     "url": "https://www.cnnbrasil.com.br/politica/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "gov-china",
+   "secao": "presidente",
+   "fixada": false,
+   "titulo": "Brasil e China: soja brasileira tem 54% das exportações mundiais, e três quartos vão à China; volta americana preocupa",
+   "texto": "O Brasil forneceu cerca de 54% da soja exportada no mundo em 2025, contra cerca de 30% dos Estados Unidos, segundo um relatório de 2026 do FMI (Fundo Monetário Internacional) citado pela CNN Brasil. A China ficou com mais ou menos três quartos da soja brasileira vendida ao exterior. É o maior mercado do grão do país.\n\nA disputa comercial entre americanos e chineses ajudou o Brasil. Na briga de 2018, a fatia brasileira nas compras chinesas subiu de cerca de 50% para 75%. Agora, EUA e China estenderam por seis meses, até 10 de julho de 2027, a trégua comercial acertada em 23 de dezembro. A China também se comprometeu, em acordos anteriores, a comprar ao menos 25 milhões de toneladas de soja americana por ano de 2026 a 2028. Se os americanos recuperarem espaço, os exportadores brasileiros terão mais concorrência. A reportagem lembra que as promessas \"não significam uma recuperação automática do comércio\".\n\nOs números mais recentes mostram um ano de estabilidade. Segundo a agência Reuters, as importações chinesas de soja brasileira caíram 35% em novembro na comparação com um ano antes, para 3,79 milhões de toneladas. De janeiro a novembro, os embarques do Brasil à China ficaram em 76,27 milhões de toneladas, 0,5% a menos que em 2025. As compras de soja americana pela China, no mesmo período, caíram 23%.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Soybean.USDA.jpg",
+    "legenda": "Planta de soja com vagens (foto de arquivo do Departamento de Agricultura dos EUA).",
+    "credito": "USDA / Wikimedia Commons (domínio público)"
+   },
+   "fontes": [
+    {
+     "nome": "CNN Brasil: agronegócio no centro da estratégia de Trump com a China",
+     "url": "https://www.cnnbrasil.com.br/blogs/andressa-simao/agro/agronegocio-esta-no-centro-da-estrategia-de-trump-para-se-aproximar-da-china/",
+     "data": "2026-12-27"
+    },
+    {
+     "nome": "CNN Brasil (Reuters): importações chinesas de soja do Brasil caíram em novembro",
+     "url": "https://cnnbrasil.com.br/agro/importacoes-chinesas-de-soja-3",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "gov-eua",
+   "secao": "presidente",
+   "fixada": false,
+   "titulo": "Brasil e EUA: empresários querem evitar que a crise por Cuba atrapalhe a negociação das tarifas americanas",
+   "texto": "Empresários brasileiros veem os ataques dos Estados Unidos a Cuba como mais um ponto de atrito com Washington e pedem cuidado para que a crise não contamine as conversas sobre o \"tarifaço\", as tarifas de importação que o presidente americano, Donald Trump, impôs a produtos do Brasil. A informação é do colunista Daniel Rittner, da CNN Brasil, em texto de segunda-feira (28).\n\nUma liderança empresarial ouvida pela reportagem, que não é identificada, vê uma brecha para melhorar a relação: o Brasil deu em dezembro o *agrément*, a aprovação formal exigida pela diplomacia, ao nome de Daniel Perez como novo embaixador americano em Brasília. Segundo o texto, o Departamento de Estado se comprometeu a normalizar o visto da representante brasileira em Washington, Maria Luiza Viotti.\n\nOutra fonte, também sem nome, lembra que a inflação anual americana está perto de 4%, o dobro da meta de 2%, o que pressiona o governo Trump e poderia favorecer um alívio nas tarifas. Ainda há esperança de tirar alguns produtos da lista e de reverter medidas como a sobretaxa de 10% sobre aviões da Embraer, o que exigiria negociar com o USTR (Escritório do Representante de Comércio dos EUA).\n\nO presidente da Abimaq (associação da indústria de máquinas), José Velloso, disse que os dois países têm interesses econômicos \"muito relevantes e complementares\" e que \"o momento exige pragmatismo dos dois lados\". A mesma fonte avisa que a retórica de soberania de Lula pode aumentar a animosidade com Trump.",
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Wider%C3%B8e%2C_LN-WEA%2C_Embraer_E190-E2_%40_HEL.jpg",
+    "legenda": "Jato Embraer E190-E2 pousando no aeroporto de Helsinque, em 2018 (foto de arquivo).",
+    "credito": "Valentin Hintikka / Wikimedia Commons (CC BY 2.0)"
+   },
+   "fontes": [
+    {
+     "nome": "CNN Brasil: setor privado prevê mais animosidade entre Brasil e EUA",
+     "url": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/setor-privado-preve-mais-animosidade-entre-brasil-e-eua-mas-pede-cautela-para-evitar-piora-das-relacoes-comerciais/",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "pets-1",
+   "secao": "pets",
+   "titulo": "Segunda rodada de radioterapia em cães e gatos com tumor: ajuda alguns, mas traz riscos e faltam dados, diz revisão",
+   "texto": "Quando o tumor de um cão ou de um gato volta no mesmo lugar, o veterinário pode pensar em repetir a radioterapia. Uma revisão que reuniu 44 relatos publicados mostra que essa segunda rodada pode trazer benefício a alguns animais, mas que as provas ainda são fracas.\n\nO trabalho procurou em cinco bases de dados todos os registros de cães e gatos que passaram por um segundo tratamento ou mais com radiação. O que mais chamou atenção é o tamanho dos relatos: nos que traziam o número de animais tratados de novo, a mediana foi de apenas dois bichos, e 19 relatos descreviam um animal só.\n\nNum dos grupos maiores, 5 de 11 cães tiveram benefício clínico depois da segunda rodada, mas 8 de 11 tiveram efeitos adversos. Outros problemas descritos foram cegueira tardia grave em 2 de 9 cães e fístulas (aberturas anormais nos tecidos) de grau 3 em 2 de 11 gatos.\n\nOutro ponto: cinco relatos tentaram somar a dose de radiação das duas rodadas, mas nenhum apresentou um número final dessa soma. Sem isso, não dá para saber qual é o limite que os tecidos saudáveis aguentam.\n\nNa prática, a revisão diz que repetir a radioterapia pode dar mais controle do tumor ou alívio em animais bem escolhidos, mas não permite calcular o efeito médio nem o melhor intervalo entre as sessões. Cada caso precisa ser decidido com o veterinário oncologista, pesando benefício e risco.\n\nOs autores pedem que os próximos relatos tragam um conjunto mínimo de informações, como o tratamento anterior, a dose acumulada e os efeitos colaterais, para que a ciência consiga responder melhor.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista em clínica veterinária: uma veterinária brasileira de jaleco acaricia um cão labrador de pelagem clara deitado numa maca, ao lado de um aparelho de radioterapia grande e branco, luz suave de consultório, expressão tranquila do animal"
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Veterinary and Comparative Oncology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43146742/",
+     "data": "2026-12-07"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Segunda radioterapia em um grupo de 11 cães",
+    "itens": [
+     {
+      "rotulo": "Cães com benefício clínico",
+      "valor": 5,
+      "texto": "5 de 11"
+     },
+     {
+      "rotulo": "Cães com efeitos adversos",
+      "valor": 8,
+      "texto": "8 de 11"
+     }
+    ],
+    "nota": "Dados de uma das séries descritas na revisão publicada na Veterinary and Comparative Oncology (PubMed 43146742)"
+   }
+  },
+  {
+   "id": "pets-2",
+   "secao": "pets",
+   "titulo": "Cotonete no olho do cão pode ajudar a achar leishmaniose, mas deixa passar cerca de 1 em cada 4 doentes, mostra revisão",
+   "texto": "Descobrir se um cão tem leishmaniose visceral, doença transmitida por um mosquito e que também pode atingir pessoas, nem sempre é simples. Uma revisão com 17 estudos avaliou um teste menos incômodo: passar um cotonete na conjuntiva (a parte rosada do olho) e procurar o material genético do parasita pelo exame de PCR (reação em cadeia da polimerase).\n\nO trabalho, feito por pesquisadores de universidades da Paraíba, reuniu estudos de PubMed, Web of Science, SciELO e LILACS. Os números juntos mostram que o teste acerta bem quando dá resultado positivo: a especificidade, que mede a capacidade de não apontar doença em cão sadio, foi de 95,5%. Já a sensibilidade, que mede quantos cães doentes o teste encontra, foi de 77,8%. Em outras palavras, cerca de 1 em cada 4 cães infectados passou despercebido.\n\nOs resultados foram melhores quando o laboratório usou um tipo de protocolo que procura o DNA do parasita no cinetoplasto (uma estrutura da célula dele) e quando os dois olhos do cão foram coletados.\n\nNa prática, o exame é prometedor porque é rápido e menos invasivo do que a coleta de sangue ou de medula. Mas os próprios autores dizem que ainda faltam estudos padronizados antes de usá-lo como substituto dos testes já estabelecidos. Um resultado negativo, portanto, não afasta a doença se o cão tiver sinais como emagrecimento, queda de pelo ou feridas na pele.\n\nQuem mora em área onde a leishmaniose existe deve conversar com o veterinário sobre qual exame fazer, sobre o uso de coleira e sobre a prevenção.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista em consultório veterinário no Brasil: um veterinário de luvas encosta com delicadeza um cotonete longo no canto do olho de um cão vira-lata caramelo sentado na mesa, com a tutora segurando o animal, luz natural de janela"
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Parasite Epidemiology and Control)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43032693/",
+     "data": "2026-11-05"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Desempenho do PCR com cotonete no olho do cão",
+    "itens": [
+     {
+      "rotulo": "Sensibilidade (acha os doentes)",
+      "valor": 77.8,
+      "texto": "77,8%"
+     },
+     {
+      "rotulo": "Especificidade (descarta os sadios)",
+      "valor": 95.5,
+      "texto": "95,5%"
+     }
+    ],
+    "nota": "Estimativas reunidas de 17 estudos, PubMed 43032693"
+   }
+  },
+  {
+   "id": "beleza-fem",
+   "secao": "moda",
+   "publico": "feminino",
+   "titulo": "Beleza feminina: creme com chá verde melhorou a firmeza do rosto em estudos, mas as provas ainda são poucas",
+   "texto": "Meu conselho de hoje é para quem gosta de cuidar da pele com ingredientes de origem natural: o chá verde. Uma pesquisa publicada neste ano reuniu estudos sobre o extrato de chá verde passado no rosto, em creme ou sérum, para ver se ele ajuda contra o envelhecimento da pele.\n\nDas 481 pesquisas encontradas, sete tinham o desenho certo e entraram na análise. Em todas as cinco que mediram a elasticidade da pele, houve algum grau de melhora depois do uso. Em quatro das cinco que olharam para as rugas, as linhas finas diminuíram. Também apareceram sinais de pele mais uniforme, com melhor textura, brilho, firmeza e densidade.\n\nO ingrediente que interessa aqui é a *EGCG* (epigalocatequina galato), um antioxidante do chá verde. Quanto à irritação, os resultados ficaram divididos: algumas pessoas tiveram vermelhidão ou ressecamento, outras não.\n\nEu veria isso com carinho, mas sem exagero. Os autores dizem que o chá verde tem potencial, só que os estudos são poucos e bem diferentes entre si. Ou seja, é um bom coadjuvante da rotina, não uma solução mágica.\n\nNa hora de escolher, procure o extrato de chá verde na lista de ingredientes de um hidratante ou sérum e faça um teste numa pequena área antes de passar no rosto todo. Mantenha o protetor solar de todo dia, que continua sendo o cuidado mais forte contra o envelhecimento.\n\nSe a pele for sensível ou tiver alguma doença, vale conversar com um dermatologista antes de incluir um produto novo.",
+   "pecas": [
+    {
+     "nome": "Sérum facial com extrato de chá verde",
+     "busca": "sérum facial chá verde antioxidante"
+    },
+    {
+     "nome": "Creme hidratante facial com chá verde",
+     "busca": "creme hidratante facial chá verde"
+    },
+    {
+     "nome": "Protetor solar facial fator 50",
+     "busca": "protetor solar facial fps 50 feminino"
+    },
+    {
+     "nome": "Gel de limpeza facial suave",
+     "busca": "sabonete facial gel suave pele sensível"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de estúdio com fundo liso bege claro e luz suave: uma mulher brasileira adulta de uns 35 anos, vista de frente, aplica com a ponta dos dedos um creme claro na bochecha, sorriso discreto, ao lado de uma bancada com folhas de chá verde e um pote de creme sem marca"
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (Journal of Cosmetic Dermatology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43047052/",
+     "data": "2026-08-28"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "O que os estudos viram com o chá verde no rosto",
+    "colunas": [
+     "Aspecto da pele",
+     "O que a pesquisa achou"
+    ],
+    "linhas": [
+     [
+      "Elasticidade",
+      "Melhora em 5 de 5 estudos que mediram"
+     ],
+     [
+      "Rugas finas",
+      "Diminuíram em 4 de 5 estudos"
+     ],
+     [
+      "Textura, brilho e firmeza",
+      "Também melhoraram em alguns estudos"
+     ],
+     [
+      "Irritação (vermelhidão, ressecamento)",
+      "Resultados divididos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "beleza-masc",
+   "secao": "moda",
+   "publico": "masculino",
+   "titulo": "Beleza masculina: hidratante com ceramidas melhorou mãos ressecadas em uma semana, em estudo pequeno",
+   "texto": "Mão seca, rachada, que arde: quem lava muito as mãos no trabalho conhece. Um estudo mostra o que um hidratante com ceramidas pode fazer. Conselho direto: vale o teste.\n\nCeramidas são gorduras que a própria pele tem e que ajudam a manter a barreira que segura a água. O produto testado era uma emulsão (um creme leve) com ceramidas.\n\nOs participantes eram 35 enfermeiras e enfermeiros de centro cirúrgico, que higienizam as mãos o dia todo. Um grupo de 18 passou o produto duas vezes ao dia por sete dias. O outro, com 17, seguiu a rotina de sempre, sem o creme.\n\nA perda de água pela pele diminuiu no grupo do creme já no primeiro dia e continuou menor que no outro grupo. A hidratação subiu e a nota de ressecamento melhorou. No grupo sem o creme, quase nada mudou.\n\nCuidados na leitura: foi pouco tempo, com poucas pessoas e em um único hospital. O estudo não separa os resultados por sexo e vale para as pessoas estudadas.\n\nNa prática, para o homem que lava as mãos o dia todo, trabalha com água, álcool em gel ou luvas, a regra é simples: passe um hidratante com ceramidas depois de lavar e no fim do dia. Escolha um produto sem perfume forte e de absorção rápida, para não atrapalhar o trabalho.\n\nSe a pele rachar, sangrar ou coçar muito, procure um dermatologista.",
+   "pecas": [
+    {
+     "nome": "Hidratante para mãos com ceramidas",
+     "busca": "hidratante mãos ceramidas"
+    },
+    {
+     "nome": "Creme hidratante corporal com ceramidas",
+     "busca": "creme hidratante ceramidas pele seca"
+    },
+    {
+     "nome": "Sabonete líquido suave para mãos",
+     "busca": "sabonete líquido mãos suave pele seca"
+    },
+    {
+     "nome": "Protetor solar para as mãos",
+     "busca": "protetor solar fps 50 corpo toque seco"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de estúdio com fundo liso cinza claro e luz de estúdio: um homem brasileiro adulto, de pé e visto de frente, camiseta cinza, passa creme hidratante nas costas das mãos, expressão tranquila, um pote de creme sem marca numa bancada baixa"
+   },
+   "fontes": [
+    {
+     "nome": "PubMed (AORN Journal)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42949579/",
+     "data": "2026-11-01"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Mãos de 35 profissionais de centro cirúrgico, após 7 dias",
+    "colunas": [
+     "Medida",
+     "Grupo que usou o creme (18)",
+     "Grupo sem o creme (17)"
+    ],
+    "linhas": [
+     [
+      "Perda de água pela pele",
+      "Menor desde o 1º dia",
+      "Sem queda parecida"
+     ],
+     [
+      "Hidratação da pele",
+      "Aumentou",
+      "Pouca mudança"
+     ],
+     [
+      "Nota de ressecamento",
+      "Melhorou",
+      "Pouca mudança"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saude-1",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Idosos com perda de músculo ganham força com exercícios de resistência e treinos variados, mostra análise de 38 estudos",
+   "texto": "Com a idade, os músculos tendem a perder massa e força. Quando a perda é grande, o nome é sarcopenia, e ela aumenta o risco de quedas e de perda de autonomia. Qual exercício ajuda mais? Uma revisão publicada na revista Frontiers in Public Health tentou responder.\n\nOs pesquisadores reuniram 38 estudos com sorteio, que somam 1.904 pessoas com 60 anos ou mais e sarcopenia. Compararam sete tipos de atividade física entre si e com o cuidado habitual, sem exercício específico.\n\nO resultado: os treinos que misturam várias modalidades (por exemplo, força, equilíbrio e exercício aeróbico) e o treino de resistência (musculação, elásticos, o próprio peso do corpo) foram associados a mais força muscular do que o cuidado habitual. O treino misto ficou em primeiro lugar no ranking estatístico, com 88 pontos de 100, mas os autores dizem que isso não prova que ele seja melhor do que o treino de resistência.\n\nNa prática, a mensagem é que mexer o corpo com carga, de forma orientada, é melhor do que não fazer nada, e que não há um \"exercício campeão\" já comprovado. A confiança nos resultados foi considerada muito baixa, porque os estudos são diferentes entre si.\n\nAntes de começar, converse com o médico e procure um profissional de educação física que adapte o treino às suas condições.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma aula de exercícios em um centro comunitário no Brasil: um grupo de idosos de diferentes etnias, com roupas esportivas, faz agachamentos apoiados em cadeiras e levanta faixas elásticas, com um instrutor jovem orientando, luz natural entrando pelas janelas."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43247782/",
+     "data": "2026-12-11"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "O que a análise reuniu e achou",
+    "colunas": [
+     "Item",
+     "O que o estudo achou"
+    ],
+    "linhas": [
+     [
+      "Estudos com sorteio",
+      "38"
+     ],
+     [
+      "Pessoas (60 anos ou mais, com sarcopenia)",
+      "1.904"
+     ],
+     [
+      "Tipos de exercício comparados",
+      "7"
+     ],
+     [
+      "Treino misto (várias modalidades)",
+      "1º no ranking, 88 de 100 pontos"
+     ],
+     [
+      "Confiança nas provas",
+      "Muito baixa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saude-2",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Produtos naturais e bactérias do intestino: revisão de 12 estudos vê pistas para o envelhecimento, mas ainda sem base para recomendar",
+   "texto": "Cresce o interesse em uma ideia: cuidar das bactérias que vivem no intestino, a chamada microbiota, poderia ajudar o cérebro e frear sinais do envelhecimento. É o que os cientistas chamam de eixo cérebro-intestino. Uma revisão publicada na revista Frontiers in Microbiology foi ver o que já existe de pesquisa em pessoas.\n\nOs autores reuniram 12 estudos com seres humanos que testaram produtos naturais e mediram efeitos na microbiota e em resultados ligados ao envelhecimento.\n\nO que apareceu: as intervenções de origem microbiana, ou seja, feitas com micro-organismos, deram mudanças mais parecidas de um estudo para outro. Em três ensaios, por exemplo, aumentou a presença de um grupo de bactérias chamado Faecalibacterium. Já os produtos de origem vegetal tiveram efeitos bem variados.\n\nOs próprios pesquisadores concluem que as provas atuais não bastam para indicar um produto específico. Eles pedem estudos maiores, mais longos e com métodos padronizados.\n\nNa prática, o recado é de cautela: não existe ainda um suplemento natural com prova de que melhore o envelhecimento por esse caminho. Alimentação variada, com fibras, continua sendo a base para cuidar do intestino. Se pensa em tomar probióticos ou outros suplementos, converse antes com o médico ou com um nutricionista.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma mulher idosa brasileira sorrindo em uma cozinha iluminada pela luz da manhã, montando um prato com legumes, frutas e iogurte natural sobre a bancada de madeira."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43247346/",
+     "data": "2026-12-11"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "Do produto natural ao envelhecimento: o que a revisão encontrou",
+    "itens": [
+     {
+      "rotulo": "Produto natural testado em pessoas",
+      "texto": "12 estudos reunidos na revisão"
+     },
+     {
+      "rotulo": "Mudança nas bactérias do intestino",
+      "texto": "mais consistente com produtos de origem microbiana"
+     },
+     {
+      "rotulo": "Efeito no envelhecimento",
+      "texto": "ainda sem provas suficientes para recomendar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "saude-3",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Dietas mediterrânea, DASH e MIND: boas para envelhecer bem, mas sem prova de que evitem a demência, diz revisão de 33 estudos",
+   "texto": "Comer como no Mediterrâneo protege a memória? Uma revisão publicada na revista Frontiers in Nutrition reuniu 33 estudos sobre três padrões de alimentação e a função do cérebro em adultos: a dieta mediterrânea, a DASH (sigla em inglês de Abordagens Dietéticas para Parar a Hipertensão, criada para controlar a pressão) e a MIND, que mistura as duas com foco na saúde do cérebro.\n\nEntre os 33 trabalhos, 26 acompanharam grupos de pessoas ao longo do tempo e 7 foram estudos com sorteio. Nos de acompanhamento, os resultados variaram conforme o que se media. Quem seguiu a dieta DASH por muito tempo teve menos chance de declínio cognitivo (perda de memória e de raciocínio) mais tarde na vida.\n\nJá o maior estudo com sorteio sobre a dieta MIND não achou benefício extra para a cognição em geral em comparação com um grupo que também recebeu orientação para comer bem.\n\nA conclusão dos autores: esses padrões combinam com as orientações de envelhecimento saudável, mas ainda não podem ser vendidos como forma comprovada de prevenir a demência.\n\nNa prática, comer mais verduras, legumes, frutas, grãos integrais, peixes e azeite, e menos ultraprocessados, faz bem ao coração e ao corpo todo, sem prometer milagres para a memória. Para um plano alimentar sob medida, procure um nutricionista.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de um casal de idosos brasileiros preparando juntos uma salada colorida com tomate, folhas, grão-de-bico e azeite em uma mesa de cozinha com luz natural."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43246725/",
+     "data": "2026-12-11"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Tipos de estudo reunidos na revisão",
+    "itens": [
+     {
+      "rotulo": "Estudos de acompanhamento",
+      "valor": 26,
+      "texto": "26"
+     },
+     {
+      "rotulo": "Estudos com sorteio",
+      "valor": 7,
+      "texto": "7"
+     }
+    ],
+    "nota": "Revisão sistemática publicada em Frontiers in Nutrition (PubMed 43246725): 33 trabalhos no total."
+   }
+  },
+  {
+   "id": "saude-4",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Estatinas depois dos 70 anos: análise de cinco estudos vê menos eventos cardiovasculares, mas sem prova de efeito na vida mais longa",
+   "texto": "Quem tem mais de 70 anos e nunca teve infarto nem AVC (acidente vascular cerebral) deve tomar estatina, o remédio mais usado para baixar o colesterol? A pergunta é antiga, porque a maioria das pesquisas incluiu poucos idosos. Uma revisão publicada na revista Frontiers in Endocrinology juntou os dados disponíveis.\n\nOs pesquisadores reuniram oito relatos de cinco ensaios com sorteio, com pessoas de 70 anos ou mais sem doença cardiovascular já estabelecida. O grupo que usou estatina teve menos eventos cardiovasculares graves (como infarto e AVC), com certeza considerada moderada.\n\nMas o efeito sobre a mortalidade, a demência, a memória e a capacidade física não ficou estabelecido: os dados não permitem dizer que o remédio ajude nesses pontos. Os autores também apontam que, em um dos ensaios, a atorvastatina esteve ligada a mais problemas musculares, do fígado e das vias biliares, e relacionados ao diabetes.\n\nO que isso muda na prática? A decisão de usar ou não o remédio nessa idade é individual e pesa o risco de cada pessoa, o uso de outros remédios e o que ela espera da saúde. Não comece nem pare nenhum medicamento por conta própria: converse com o médico, que pode avaliar o seu caso.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma consulta em um consultório no Brasil: um médico de meia-idade conversa com um casal de idosos, mostrando exames em uma prancheta, luz suave de fim de tarde."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43246689/",
+     "data": "2026-12-11"
+    }
+   ],
+   "grafico": {
+    "tipo": "tabela",
+    "titulo": "Estatinas em pessoas com 70 anos ou mais, sem doença cardiovascular",
+    "colunas": [
+     "Ponto avaliado",
+     "O que a análise achou"
+    ],
+    "linhas": [
+     [
+      "Eventos cardiovasculares graves",
+      "Menos eventos com estatina (certeza moderada)"
+     ],
+     [
+      "Mortalidade",
+      "Efeito não estabelecido"
+     ],
+     [
+      "Demência e memória",
+      "Efeito não estabelecido"
+     ],
+     [
+      "Capacidade física",
+      "Efeito não estabelecido"
+     ],
+     [
+      "Atorvastatina, em um ensaio",
+      "Mais problemas musculares, do fígado e relacionados ao diabetes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saude-5",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Poluição, ruído e luz em excesso podem acelerar o envelhecimento do corpo, propõe revisão sobre o ambiente em que vivemos",
+   "texto": "Envelhecemos conforme o que herdamos e como vivemos, e o ambiente também conta. Uma revisão publicada na revista Immunological Reviews reuniu o que se sabe sobre o exposoma, nome dado ao conjunto de tudo o que nos expõe ao longo da vida: poluentes do ar e da água, produtos químicos, mas também poluição luminosa e sonora.\n\nOs autores descrevem como essas exposições se ligam a doenças da idade. Entre os caminhos apontados estão a senescência celular (células que deixam de se dividir, mas permanecem no corpo e liberam substâncias que prejudicam o tecido vizinho) e a inflamação crônica de baixo grau que costuma aumentar com os anos, chamada de *inflammaging*.\n\nA revisão também cita pesquisas que relacionam a exposição a poluentes à idade biológica medida por \"relógios do envelhecimento\", exames que estimam, pelo DNA, o quanto o corpo envelheceu em comparação com a idade do documento.\n\nOs pesquisadores admitem que ainda falta saber como as exposições agem juntas, e pedem estudos maiores e mais detalhados.\n\nNa prática, a revisão não diz que um hábito isolado resolva. Mas reforça que políticas de ar limpo, cidades menos barulhentas e menos fumaça em casa podem ser parte de envelhecer com saúde. Em caso de dúvida sobre sua exposição no trabalho ou em casa, fale com o médico.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma rua movimentada de uma grande cidade brasileira no fim da tarde, com trânsito e névoa de poluição, e um senhor idoso de máscara caminhando na calçada ao lado de árvores."
+   },
+   "fontes": [
+    {
+     "nome": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245360/",
+     "data": "2026-12-28"
+    }
+   ],
+   "grafico": {
+    "tipo": "fluxo",
+    "titulo": "Do ambiente ao envelhecimento, segundo a revisão",
+    "itens": [
+     {
+      "rotulo": "Exposição ao ambiente",
+      "texto": "poluentes, poluição luminosa e sonora"
+     },
+     {
+      "rotulo": "Células senescentes e inflamação crônica",
+      "texto": "chamada de inflammaging"
+     },
+     {
+      "rotulo": "Idade biológica mais avançada e doenças da idade",
+      "texto": "relação observada nos relógios do envelhecimento"
+     }
+    ]
+   }
+  },
+  {
+   "id": "saude-gov-1",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Ministério da Saúde prevê 953 cidades em alerta de calor até o Ano Novo e dá dicas para idosos, crianças e grávidas",
+   "texto": "O Ministério da Saúde avisou, na segunda-feira (28), que o número de municípios em alerta de calor deve subir de 483 para 953 até 31 de dezembro, alta de 97%. Dos 953, 10 estarão em nível extremo, 721 em nível grave e 222 em nível baixo. O Sudeste concentrava 65% dos alertas graves no dia 28.\n\nO calor extremo, disse o ministro Alexandre Padilha, é um problema de saúde pública, e não só desconforto. Os grupos que pedem mais cuidado são idosos (principalmente acamados), bebês, crianças, grávidas, mulheres que amamentam e quem trabalha ao ar livre.\n\nAs orientações do ministério incluem:\n\n- beber água ao longo do dia, mesmo sem sede, salvo orientação médica em contrário;\n- usar roupas leves e claras, ficar em locais frescos e evitar sair nas horas mais quentes;\n- nunca deixar crianças ou animais sozinhos dentro de carros;\n- cuidar de idosos que moram sozinhos, com visitas ou telefonemas.\n\nQuem tem tontura, dor de cabeça, náusea ou fraqueza deve ir a um lugar fresco, se hidratar e procurar uma unidade de saúde se os sintomas continuarem. Confusão, convulsão ou desmaio podem indicar insolação, uma emergência: ligue para o SAMU (Serviço de Atendimento Móvel de Urgência), pelo 192.\n\nAlguns remédios, como diuréticos, aumentam a perda de líquidos. Nunca pare nem mude a dose por conta própria: converse com o médico.\n\nO Painel de Calor Extremo, do ministério, mostra a situação de todos os 5.570 municípios.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma praça brasileira em dia de calor forte: uma agente comunitária de saúde de colete conversa com uma senhora idosa sentada à sombra de uma árvore, ambas com garrafas de água, céu limpo e luz dura de meio-dia."
+   },
+   "fontes": [
+    {
+     "nome": "Ministério da Saúde",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "saude-gov-2",
+   "secao": "longevidade",
+   "fixada": false,
+   "titulo": "Selos do Ministério da Saúde sobre doação de medula óssea ganham medalha de ouro em prêmio de design",
+   "texto": "Os selos postais do Ministério da Saúde sobre a doação de medula óssea ganharam a medalha de ouro na categoria Promocional do 11º Prêmio Bornancini de Design, edição de 2026. O prêmio é concedido a cada dois anos e é descrito como o principal do meio do design no Rio Grande do Sul.\n\nA série, chamada \"Doe Medula Óssea\", é a primeira do Brasil dedicada só a esse tema. Foram impressos 72 mil selos, 24 mil de cada um de três desenhos. Eles são vendidos na loja virtual dos Correios e nas agências, e entraram em circulação em 19 de agosto.\n\nCada selo conta uma ideia: uma bandeira do Brasil, que lembra a diversidade genética da população; um globo com o Brasil em destaque, que remete ao alcance internacional do Redome (Registro Brasileiro de Doadores Voluntários de Medula Óssea); e um abraço, que simboliza o vínculo entre doadores e pacientes. Uma fita de DNA atravessa as três peças, em referência à compatibilidade necessária nos transplantes.\n\nA iniciativa é do ministério, por meio do Inca (Instituto Nacional de Câncer) e do Redome. A arte é da agência Fábrica de Ideias Brasileiras, com a designer Nataly Camargo. A médica do Redome Danielli Oliveira disse que ver a ação reconhecida é muito gratificante e que os selos ajudam a conscientizar sobre a importância de doar para salvar vidas.",
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Fotografia realista de uma mesa com uma cartela de selos postais coloridos, uma lupa e uma mão segurando um selo com pinça, ao lado de envelopes, luz suave de estúdio."
+   },
+   "fontes": [
+    {
+     "nome": "Ministério da Saúde",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/selos-postais-do-ministerio-da-saude-sobre-doacao-de-medula-ossea-ganham-premio-nacional",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "turismo-1",
+   "secao": "turismo",
+   "titulo": "Roma, Itália, no inverno: Coliseu, Museus do Vaticano e Panteão em 4 dias",
+   "pais": "Itália",
+   "texto": "Roma, a capital da Itália, reúne ruínas de quase 2 mil anos, igrejas e praças em poucos quilômetros, e dá para ver o essencial a pé em quatro dias. Pelo Kayak, novembro é o mês mais barato para voar de São Paulo a Roma e julho, o mais caro.\n\nO que fazer:\n\nO símbolo da cidade é o **Coliseu**. A obra começou sob o imperador Vespasiano, por volta dos anos 70 a 72, e foi concluída em 80 por Tito. Estimativas modernas falam em cerca de 50 mil espectadores. O ingresso do parque arqueológico custa 18 euros, vale 24 horas e inclui também o **Fórum Romano** e o **Palatino**. Você reserva um horário para o Coliseu, onde esse bilhete dá 75 minutos de visita.\n\n![Coliseu, em Roma (foto: Nicholas Hartmann / Wikimedia Commons, CC BY-SA 4.0)](https://upload.wikimedia.org/wikipedia/commons/1/10/Rome_Colosseum_exterior_1.jpg)\n\nOs **Museus do Vaticano** guardam séculos de arte e terminam na Capela Sistina. O ingresso inteiro custa 20 euros, e passa a 22 euros em 1º de janeiro de 2027. Comprar online, no site oficial, soma 5 euros de taxa. A **Basílica de São Pedro** fica ao lado e fecha o passeio.\n\n![Escadaria em espiral dos Museus do Vaticano (foto: Wilfredo Rodríguez / Wikimedia Commons, CC0)](https://upload.wikimedia.org/wikipedia/commons/1/14/Circular_staircase_of_the_Vatican_Museums_02.jpg)\n\nO **Panteão** foi concluído sob o imperador Adriano, provavelmente por volta de 126. Sua cúpula de concreto tem 43 metros de diâmetro e 43 de altura. Desde o ano 609 funciona como igreja católica, e abre todos os dias, das 9h às 19h, com última entrada às 18h30.\n\n![Fachada do Panteão, em Roma (foto: Nicholas Hartmann / Wikimedia Commons, CC BY-SA 4.0)](https://upload.wikimedia.org/wikipedia/commons/0/08/Rome_Pantheon_facade.jpg)\n\nPerto dali ficam a **Piazza Navona** e a **Fontana di Trevi**, boas para caminhar sem pressa e sem pagar ingresso.\n\nRoteiro sugerido (por adulto, sem a passagem):\n\n- Dia 1: **Coliseu**, **Fórum Romano** e **Palatino**. Cerca de R$ 573, com o ingresso.\n- Dia 2: **Museus do Vaticano** e **Basílica de São Pedro**. Cerca de R$ 573, com o ingresso.\n- Dia 3: **Panteão** e **Piazza Navona**. Cerca de R$ 440.\n- Dia 4: **Fontana di Trevi** e volta para casa. Cerca de R$ 246.\n\nTotal estimado do roteiro: cerca de R$ 1.832 por adulto, com hospedagem, comida, os dois ingressos e o transporte local. A passagem aérea, o seguro e o chip ficam à parte; o quadro \"Quanto custa ir\" soma tudo.\n\nSão estimativas, e os preços mudam com a data. Cotações usadas: 1 euro = R$ 6,06; 1 dólar = R$ 5,68. A hospedagem usa R$ 218 por pessoa por noite, a média de *hostels* em Roma no Momondo, por 3 noites. A comida soma duas refeições simples (16 euros cada) e um *cappuccino* (1,71 euro) por dia, pelo Numbeo. O transporte soma dois bilhetes de 1,50 euro por dia e uma bandeirada de táxi (4 euros) na chegada e na volta. Os ingressos usam 18 euros do Coliseu e 22 euros do Vaticano, o valor de 2027, sem as taxas de reserva online. Não achamos o preço do Panteão, que fica fora da conta.",
+   "fixada": false,
+   "imagem": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Colosseum_of_Rome_and_Roman_forum.jpg",
+    "legenda": "O Coliseu e o Fórum Romano, em Roma, Itália",
+    "credito": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC0)"
+   },
+   "custos": {
+    "saida": "São Paulo",
+    "dias": 4,
+    "itens": {
+     "passagem": {
+      "valor": 5687,
+      "nota": "ida e volta, classe econômica; média de 12 meses do Kayak (menor preço recente: R$ 4.320; novembro é o mês mais barato)"
+     },
+     "hospedagem": {
+      "valor": 654,
+      "nota": "3 noites em hostel, R$ 218 por pessoa por noite (média do Momondo)"
+     },
+     "alimentacao": {
+      "valor": 816,
+      "nota": "4 dias com 2 refeições simples (16 euros) e 1 cappuccino (1,71 euro) por dia (Numbeo, 25/12/2026), a 1 euro = R$ 6,06"
+     },
+     "passeios": {
+      "valor": 242,
+      "nota": "Coliseu, Fórum e Palatino (18 euros) e Museus do Vaticano (22 euros em 2027), sem taxas de reserva; Panteão sem preço confirmado"
+     },
+     "transporte": {
+      "valor": 120,
+      "nota": "8 bilhetes de 1,50 euro e 2 bandeiradas de táxi de 4 euros (Numbeo), a 1 euro = R$ 6,06"
+     },
+     "seguro": {
+      "valor": 29.8,
+      "nota": "plano mais barato para 4 dias na Europa, cobertura de 30 mil euros (Smart 30 Europa, Intermac, via passagens.dev)"
+     },
+     "chip": {
+      "valor": 107,
+      "nota": "*eSIM* Holafly Itália de 5 dias com dados ilimitados, US$ 18,90 (via Mala de Aventuras), a US$ 1 = R$ 5,68"
+     }
+    }
+   },
+   "fontes": [
+    {
+     "nome": "Kayak: voos São Paulo–Roma",
+     "url": "https://www.kayak.com.br/voos/Sao-Paulo-SAO/Roma-ROM",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Momondo: hotéis em Roma",
+     "url": "https://www.momondo.com.br/hoteis/roma",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Numbeo: custo de vida em Roma",
+     "url": "https://www.numbeo.com/cost-of-living/in/Rome",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Parque Arqueológico do Coliseu: ingresso Coliseu, Fórum e Palatino",
+     "url": "https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Museus do Vaticano: preços e ingressos",
+     "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Wikipédia: Panteão de Roma",
+     "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Passagens.dev: seguro viagem Europa",
+     "url": "https://passagens.dev/seguro-viagem/europa",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Mala de Aventuras: eSIM Itália",
+     "url": "https://www.maladeaventuras.com/esim-italia/",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Wise: cotação EUR–BRL",
+     "url": "https://www.wise.com/br/currency-converter/eur-to-brl-rate",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Wise: cotação USD–BRL",
+     "url": "https://www.wise.com/br/currency-converter/usd-to-brl-rate",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "moda-fem",
+   "secao": "moda",
+   "publico": "feminino",
+   "titulo": "Moda feminina: calça ampla de linho cor de areia, camisa branca e mule caramelo para o calor de fim de ano",
+   "texto": "O calor de fim de ano pede peça solta, e eu apostaria na calça ampla de linho cor de areia. Ela cai fluida, não gruda no corpo e deixa o movimento fazer o charme.\n\nAs tendências de verão para 2027 apontam o linho e o algodão em calças amplas e alfaiataria leve, com tons neutros como creme, areia e branco. É uma base fácil, e o linho respira bem quando o dia esquenta.\n\nPor cima, uma camisa de algodão fino branca, com os dois primeiros botões abertos e a barra por dentro. A cintura fica marcada, o decote aparece só um pouco, e o look ganha um toque sensual sem esforço.\n\nNos pés, mule de couro caramelo, que alonga a perna e combina com a areia. Para fechar, um cinto fino da mesma cor e uma bolsa pequena de ombro.\n\nMeu conselho: deixe o tecido trabalhar. Quando a calça é boa, você não precisa de muito mais para se sentir poderosa e confortável.",
+   "fixada": false,
+   "pecas": [
+    {
+     "nome": "Calça ampla de linho cor de areia",
+     "busca": "calça pantalona linho areia feminina"
+    },
+    {
+     "nome": "Camisa de algodão fino branca",
+     "busca": "camisa algodão branca feminina"
+    },
+    {
+     "nome": "Mule de couro caramelo",
+     "busca": "mule couro caramelo feminina"
+    },
+    {
+     "nome": "Bolsa pequena de ombro",
+     "busca": "bolsa ombro pequena feminina caramelo"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Estúdio fotográfico com fundo liso bege-claro e luz suave de estúdio. Uma mulher de pé, de corpo inteiro dos pés à cabeça, vestindo calça ampla de linho cor de areia com cintura alta, camisa de algodão fino branca com os dois primeiros botões abertos e por dentro da calça, cinto fino caramelo, mule de couro caramelo e bolsa pequena de ombro. Pose natural e elegante, olhando para a câmera."
+   },
+   "fontes": [
+    {
+     "nome": "Sphaira: moda verão 2027, o que usar no calor brasileiro",
+     "url": "https://www.sphaira.com.br/post/moda-verao-2027-o-que-usar",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "moda-masc",
+   "secao": "moda",
+   "publico": "masculino",
+   "titulo": "Moda masculina: polo azul-marinho, calça chino bege e tênis branco para o calor de fim de ano",
+   "texto": "Para o calor de fim de ano, eu vou no simples: polo azul-marinho, calça chino bege e tênis branco. Conforto, caimento e ocasião resolvidos.\n\nA polo é a peça principal. Escolha de algodão em malha piquê, uma trama com relevo que respira bem. O colarinho é plano, a manga tem punho e a barra mais longa atrás evita que ela saia da calça. Prefira o corte regular, que não aperta o braço nem o peito.\n\nA calça chino bege tem corte reto, na altura do tornozelo. É um tecido de algodão resistente, que aguenta a rotina e combina com tudo. O azul-marinho com bege-areia é uma dupla sóbria, e os dois tons aparecem entre as cores da estação para 2027.\n\nO tênis branco liso fecha o conjunto. Use com meias invisíveis. Um cinto de couro marrom e um relógio simples completam.\n\nO look serve para trabalho informal, almoço de domingo e passeio. Não exige ajuste e não chama atenção. Quem veste bem no dia a dia não precisa de muito mais do que três peças certas.",
+   "fixada": false,
+   "pecas": [
+    {
+     "nome": "Polo azul-marinho de algodão piquê",
+     "busca": "camisa polo azul marinho piquê masculina"
+    },
+    {
+     "nome": "Calça chino bege de corte reto",
+     "busca": "calça chino bege masculina corte reto"
+    },
+    {
+     "nome": "Tênis branco liso",
+     "busca": "tênis branco liso masculino couro"
+    },
+    {
+     "nome": "Cinto de couro marrom",
+     "busca": "cinto couro marrom masculino"
+    }
+   ],
+   "imagem": {
+    "tipo": "ia",
+    "cena": "Estúdio fotográfico com fundo liso cinza-claro e luz de estúdio. Um homem de pé, de corpo inteiro dos pés à cabeça, firme, pés afastados na largura dos ombros, expressão tranquila e confiante, vestindo polo azul-marinho de algodão piquê com colarinho plano, calça chino bege de corte reto na altura do tornozelo, cinto de couro marrom, relógio simples e tênis branco liso."
+   },
+   "fontes": [
+    {
+     "nome": "Wikipédia: Camisa polo",
+     "url": "https://en.wikipedia.org/wiki/Polo_shirt",
+     "data": "2026-12-29"
+    },
+    {
+     "nome": "Lysa: moda masculina 2027, tendências do verão",
+     "url": "https://lysa.tech/blog/moda-masculina-2027",
+     "data": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}
