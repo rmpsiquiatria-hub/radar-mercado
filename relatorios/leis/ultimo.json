@@ -1,407 +1,488 @@
 {
- "data": "2026-12-28",
- "gerado_em": "2026-12-29T08:08:34.420Z",
+ "data": "2026-12-29",
+ "gerado_em": "2026-12-30T08:08:47.277Z",
  "resumo": {
-  "federal": "O destaque do dia é a decisão do Ministério da Saúde de incluir no SUS o rituximabe para um tipo de linfoma, os remédios que evitam rejeição em transplantes e o alentuzumabe para transplante de intestino. Também saíram os preços mínimos da uva para 2027, a agenda de tributos de janeiro e um prazo extra para estrangeiros regularizarem a situação migratória.",
-  "estadual": "O governo do RS publicou oito decretos que mudam o regulamento do ICMS, entre eles a tributação única dos combustíveis a partir de março de 2027 e a isenção de um remédio contra infarto e AVC. Saíram ainda a política de escola em tempo integral e novos valores de repasse para manutenção das escolas.",
-  "municipal": "Não foi possível ler o Diário Oficial de Lajeado neste dia (a fonte retornou erro HTTP 403). Os atos de Lajeado não foram analisados."
+  "federal": "Sobressaiu a Lei 15.601, que cria o contrato de primeiro emprego (INSS patronal de 10%, FGTS reduzido), junto com a Lei 15.600 (renda de safra fora do cálculo de benefícios) e leis de saúde sobre o cordão de girassol e a assistência a queimados. Também saíram a LC 240 (Fust), a Lei 15.599 (AFRMM) e a IN RFB 2.357 sobre contribuições previdenciárias. Muitas leis do dia foram promulgadas após derrubada de veto.",
+  "estadual": "O governador publicou 13 decretos, a maioria mudando o regulamento do ICMS (barras de apoio para deficientes, PISEG e Pró-Hospitais), além da regulamentação da desvinculação de receitas e dos comitês de bacia. O DETRAN/RS passou a controlar conferências dos CRVAs e autorizou um emolumento.",
+  "municipal": "A fonte de Lajeado falhou (HTTP 403), então não foi possível conferir publicações da prefeitura neste dia."
  },
  "destaques": [
   {
-   "id": "dou-752693071",
+   "id": "dou-753054869",
+   "relevancia": "alta",
+   "area": "fazenda",
+   "temas": [
+    "trabalho",
+    "tributos",
+    "previdência"
+   ],
+   "o_que_muda": "Cria o contrato de primeiro emprego para jovens de 18 a 29 anos sem vínculo formal anterior: prazo determinado de 6 a 24 meses, limite de 10% dos empregados da empresa, FGTS reduzido (2%, 4% ou 6% conforme o porte) e contribuição patronal ao INSS de 10% em vez de 20% (não vale para MEI e Simples Nacional). A contribuição patronal diminui para as empresas que usarem esse contrato.",
+   "quem_afeta": "Jovens procurando o primeiro emprego e empresas que contratam, exceto MEI e optantes do Simples.",
+   "vigencia": "Na publicação (28/12/2026). Lei promulgada após derrubada do veto.",
+   "imposto": {
+    "tributo": "Contribuição patronal ao INSS (contrato de primeiro emprego)",
+    "antes": "20% sobre a folha (regra geral, art. 22, I, Lei 8.212/91)",
+    "depois": "10% sobre a folha dos contratados nessa modalidade",
+    "variacao_pct": -50,
+    "obs": "Queda de 10 pontos percentuais. Valor anterior confirmado em pesquisa na internet (blog Convenia e modeloinicial.com.br, art. 22 da Lei 8.212/91) e pelo próprio texto, que diz \"em substituição\" ao inciso I do art. 22. O FGTS cai de 8% (valor geral, não confirmado na pesquisa) para 2% (microempresa), 4% (pequena empresa/entidades sem fins lucrativos) ou 6% (demais)."
+   },
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.601, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753070495",
+   "relevancia": "alta",
+   "area": "outros",
+   "temas": [
+    "trabalho",
+    "benefícios sociais"
+   ],
+   "o_que_muda": "A renda do contrato de safra (trabalho rural temporário) deixa de contar no cálculo da renda familiar para manter benefícios como o Bolsa Família. Os dados do contrato de safra passam a ser registrados em campo próprio do eSocial.",
+   "quem_afeta": "Trabalhadores rurais de safra e famílias que recebem benefícios sociais; empregadores rurais.",
+   "vigencia": "Na publicação. Lei promulgada após derrubada do veto. Empregador fica dispensado de informar no eSocial para esse fim até a regulamentação do campo.",
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.600, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.600-de-28-de-dezembro-de-2026-753070495",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753054819",
+   "relevancia": "alta",
+   "area": "saude",
+   "temas": [
+    "saúde",
+    "SUS",
+    "pessoa com deficiência"
+   ],
+   "o_que_muda": "O SUS passa a ter de distribuir o cordão de fita com girassóis, que identifica pessoas com deficiências ocultas.",
+   "quem_afeta": "Pessoas com deficiências ocultas, famílias e serviços do SUS.",
+   "vigencia": "Na publicação. Lei promulgada após derrubada do veto.",
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.602, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.602-de-28-de-dezembro-de-2026-753054819",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753064825",
    "relevancia": "alta",
    "area": "saude",
    "temas": [
     "saúde",
     "SUS"
    ],
-   "o_que_muda": "O SUS passa a oferecer o rituximabe para o tratamento de resgate de pacientes com linfoma difuso de grandes células B.",
-   "quem_afeta": "Pacientes com esse linfoma e serviços de oncologia do SUS.",
-   "vigencia": "Na publicação; o SUS tem até 180 dias para oferecer o remédio.",
+   "o_que_muda": "Garante a quem sofreu queimaduras assistência integral pelo SUS, inclusive o tratamento das sequelas, e meios de reabilitação física, estética, psíquica, educacional e profissional.",
+   "quem_afeta": "Vítimas de queimaduras, médicos e serviços de saúde do SUS.",
+   "vigencia": "30 dias após a publicação (cerca de 27/01/2027).",
    "esfera": "federal",
-   "titulo": "PORTARIA SCTIE/MS Nº 83, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Saúde / Secretaria de Ciência, Tecnologia e Inovação em Saúde",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-83-de-23-de-dezembro-de-2026-752693071",
+   "titulo": "LEI Nº 15.615, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.615-de-28-de-dezembro-de-2026-753064825",
    "fonte": "DOU"
   },
   {
-   "id": "dou-752685499",
+   "id": "rs-1521004",
    "relevancia": "alta",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "SUS",
-    "transplantes"
-   ],
-   "o_que_muda": "O SUS incorpora sete imunossupressores (tacrolimo, ciclosporina, sirolimo, everolimo, micofenolato de mofetila, micofenolato de sódio e azatioprina) para manter os pacientes transplantados de órgãos sólidos.",
-   "quem_afeta": "Pacientes transplantados, médicos e serviços de transplante.",
-   "vigencia": "Na publicação; até 180 dias para oferta no SUS.",
-   "esfera": "federal",
-   "titulo": "PORTARIA SCTIE/MS Nº 84, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Saúde / Secretaria de Ciência, Tecnologia e Inovação em Saúde",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-84-de-23-de-dezembro-de-2026-752685499",
-   "fonte": "DOU"
-  },
-  {
-   "id": "dou-752677873",
-   "relevancia": "alta",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "SUS",
-    "transplantes"
-   ],
-   "o_que_muda": "O SUS incorpora o alentuzumabe na indução de transplante de intestino e multivisceral. Para coração, pulmão, fígado, pâncreas e rim a incorporação foi negada.",
-   "quem_afeta": "Equipes de transplante e pacientes de transplante de intestino.",
-   "vigencia": "Na publicação; até 180 dias para oferta no SUS.",
-   "esfera": "federal",
-   "titulo": "PORTARIA SCTIE/MS Nº 85, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Saúde / Secretaria de Ciência, Tecnologia e Inovação em Saúde",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-85-de-23-de-dezembro-de-2026-752677873",
-   "fonte": "DOU"
-  },
-  {
-   "id": "rs-1520133",
-   "relevancia": "alta",
-   "area": "fazenda",
-   "temas": [
-    "tributos",
-    "combustíveis"
-   ],
-   "o_que_muda": "O RS passa a cobrar o ICMS de diesel, biodiesel, GLP, gasolina e etanol anidro de uma só vez, na origem (refinaria ou importador), em vez de em cada etapa. O decreto não muda a alíquota.",
-   "quem_afeta": "Distribuidoras, postos, refinarias e importadores de combustíveis.",
-   "vigencia": "Publicado em 24/12/2026; vale a partir de 1º/03/2027.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.158, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520133",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520131",
-   "relevancia": "alta",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "tributos"
-   ],
-   "o_que_muda": "A tenecteplase (remédio usado em infarto e AVC) entra na lista de remédios isentos de ICMS no RS, nas concentrações de 25, 40 e 50 mg. O imposto sobre esse remédio deixa de existir.",
-   "quem_afeta": "Hospitais, distribuidores e pacientes que usam o remédio.",
-   "vigencia": "Efeitos a partir de 1º/01/2027.",
-   "imposto": {
-    "tributo": "ICMS sobre tenecteplase (25, 40 e 50 mg)",
-    "antes": "não encontrado",
-    "depois": "isento (0%)",
-    "obs": "O valor anterior não foi pesquisado/confirmado; o decreto só inclui o remédio na lista de isenção (Convênio ICMS 136/26). Variação não calculada."
-   },
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.156, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520131",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "dou-752673219",
-   "relevancia": "media",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "enfermagem",
-    "tributos"
-   ],
-   "o_que_muda": "O Coren do Pará reajustou em 3,98% (INPC) as anuidades de 2027: enfermeiro R$ 426,34, técnico R$ 303,00, auxiliar R$ 253,24. Há desconto de 20% para pagar até 31/01/2027. A Decisão 205 reajusta do mesmo modo as taxas de serviços.",
-   "quem_afeta": "Profissionais de enfermagem inscritos no Coren-PA (não vale para o RS).",
-   "vigencia": "Exercício de 2027; vencimento em 31/05/2027.",
-   "imposto": {
-    "tributo": "Anuidade do Coren-PA, enfermeiro",
-    "antes": "R$ 410,02 (não confirmado)",
-    "depois": "R$ 426,34",
-    "variacao_pct": 3.98,
-    "obs": "Valor anterior calculado a partir de R$ 390,31 em 2025 (Decisão Coren-PA 582/2024, achada na busca) mais 5,05% de INPC (Resolução Cofen 790/2025); bate com o reajuste de 3,98% do texto. Não confirmado em fonte oficial de 2026."
-   },
-   "esfera": "federal",
-   "titulo": "DECISÃO COREN/PA Nº 204, de 18 de Outubro de 2026",
-   "orgao": "Entidades de Fiscalização do Exercício das Profissões Liberais / Conselho Regional de Enfermagem do Pará",
-   "tipo": "Decisão",
-   "url": "https://www.in.gov.br/web/dou/-/decisao-coren/pa-n-204-de-18-de-outubro-de-2026-752673219",
-   "fonte": "DOU"
-  },
-  {
-   "id": "dou-752676284",
-   "relevancia": "media",
    "area": "outros",
    "temas": [
-    "agricultura",
-    "preços"
+    "trânsito",
+    "taxas"
    ],
-   "o_que_muda": "Fixa o preço mínimo da uva industrial em R$ 1,80/kg e do suco de uva integral tinto a granel em R$ 4,50/litro, safra 2027, nas regiões Sul, Sudeste e Nordeste.",
-   "quem_afeta": "Produtores de uva e vinícolas, em especial da Serra Gaúcha.",
-   "vigencia": "Sete dias úteis após a publicação; preços valem de 1º/01 a 31/12/2027.",
-   "esfera": "federal",
-   "titulo": "PORTARIA MAPA Nº 996, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Agricultura e Pecuária / Gabinete do Ministro",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-mapa-n-996-de-23-de-dezembro-de-2026-752676284",
-   "fonte": "DOU"
+   "o_que_muda": "O DETRAN/RS cria um sistema de controle das conferências feitas pelos Centros de Registro de Veículos (CRVAs) e autoriza cobrar o emolumento de autenticação de originalidade dos documentos, limitado a 5 autenticações por processo.",
+   "quem_afeta": "Quem registra ou transfere veículos no RS (incluindo Lajeado) e os CRVAs.",
+   "vigencia": "Na publicação; CRVAs têm 60 dias para implantar a ferramenta.",
+   "esfera": "estadual",
+   "titulo": "PORTARIA DETRAN/RS Nº 617, DE 29 DE DEZEMBRO DE 2026",
+   "orgao": "Gabinete da Diretora-Geral",
+   "tipo": "Portarias",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1521004",
+   "fonte": "DOE-RS"
   },
   {
-   "id": "dou-752693811",
+   "id": "dou-753052844",
    "relevancia": "media",
    "area": "fazenda",
    "temas": [
-    "tributos"
+    "finanças públicas",
+    "telecomunicações"
    ],
-   "o_que_muda": "Divulga as datas de pagamento de tributos e entrega de declarações à Receita Federal em janeiro de 2027.",
-   "quem_afeta": "Contribuintes, empresas e MEI.",
-   "vigencia": "Janeiro de 2027.",
+   "o_que_muda": "Os gastos do Fust (fundo de universalização das telecomunicações) deixam de poder ser contingenciados pela Lei de Responsabilidade Fiscal, e pelo menos 50% da receita do fundo deve ser usada em uma das modalidades previstas na Lei do Fust.",
+   "quem_afeta": "Governo federal, operadoras e áreas sem conexão de internet.",
+   "vigencia": "Lei Complementar de 04/12/2026, promulgada após derrubada do veto e publicada em 29/12/2026.",
    "esfera": "federal",
-   "titulo": "ATO DECLARATÓRIO EXECUTIVO COrat Nº 185, de 24 de dezembro de 2026",
-   "orgao": "Ministério da Fazenda / Coordenação-Geral de Administração do Crédito Tributário",
-   "tipo": "Ato Declaratório",
-   "url": "https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-corat-n-185-de-24-de-dezembro-de-2026-752693811",
+   "titulo": "LEI COMPLEMENTAR Nº 240, DE 4 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei Complementar",
+   "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-240-de-4-de-dezembro-de-2026-753052844",
    "fonte": "DOU"
   },
   {
-   "id": "dou-752684963",
+   "id": "dou-753087445",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "previdência",
+    "tributos"
+   ],
+   "o_que_muda": "A Receita atualiza a norma geral de contribuições previdenciárias: inclui atleta da Bolsa-Atleta entre os segurados, ajusta a retribuição pela arrecadação das contribuições a terceiros e revoga o § 5º do art. 81.",
+   "quem_afeta": "Contadores, empresas e atletas bolsistas.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "INSTRUÇÃO NORMATIVA RFB Nº 2.357, DE 23 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Fazenda / Secretaria Especial da Receita Federal do Brasil",
+   "tipo": "Instrução Normativa",
+   "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.357-de-23-de-dezembro-de-2026-753087445",
+   "fonte": "DOU (extra)"
+  },
+  {
+   "id": "dou-753072753",
    "relevancia": "media",
    "area": "fazenda",
    "temas": [
     "tributos",
-    "importação"
+    "transporte marítimo"
    ],
-   "o_que_muda": "A Receita entende que a isenção de Imposto de Importação do Decreto-Lei 1.293/1973 está revogada, porque não foi confirmada por lei após a Constituição de 1988.",
-   "quem_afeta": "Importadores que usavam essa isenção.",
-   "vigencia": "Orientação da Receita, já vale.",
+   "o_que_muda": "Prorroga até 08/01/2027 a não cobrança do adicional ao frete (AFRMM) em navegações com origem ou destino nas regiões Norte e Nordeste, e revoga o art. 24 da Lei 14.301/2022.",
+   "quem_afeta": "Empresas de navegação e de transporte de cargas pelo Norte e Nordeste.",
+   "vigencia": "Na publicação. Lei promulgada após derrubada do veto.",
    "esfera": "federal",
-   "titulo": "SOLUÇÃO DE CONSULTA Nº 232, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Fazenda / Coordenação-Geral de Tributação",
-   "tipo": "Solução de Consulta",
-   "url": "https://www.in.gov.br/web/dou/-/solucao-de-consulta-n-232-de-23-de-dezembro-de-2026-752684963",
+   "titulo": "LEI Nº 15.599, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.599-de-28-de-dezembro-de-2026-753072753",
    "fonte": "DOU"
   },
   {
-   "id": "dou-752677264",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "agricultura",
-    "suínos"
-   ],
-   "o_que_muda": "Granjas de suínos com certificado antigo têm até 19/02/2029 para se adequar; a partir de 19/02/2028 só granjas com o novo certificado podem exportar reprodutores ou material genético suíno.",
-   "quem_afeta": "Criadores e granjas de reprodutores suínos.",
-   "vigencia": "Prazos em 2028 e 2029.",
-   "esfera": "federal",
-   "titulo": "PORTARIA SDA/MAPA Nº 1.732, DE 24 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Agricultura e Pecuária / Secretaria de Defesa Agropecuária",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-sda/mapa-n-1.732-de-24-de-dezembro-de-2026-752677264",
-   "fonte": "DOU"
-  },
-  {
-   "id": "dou-752822434",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "migração"
-   ],
-   "o_que_muda": "Prorroga até 28/02/2027 os prazos de regularização migratória vencidos de 01/10 a 30/11/2026, por causa da queda do sistema SISMIGRA, sem multa.",
-   "quem_afeta": "Imigrantes com autorização de residência ou visto a regularizar.",
-   "vigencia": "Na publicação.",
-   "esfera": "federal",
-   "titulo": "PORTARIA DPA/PF Nº 48, DE 21 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Justiça / Diretoria de Polícia Administrativa",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-dpa/pf-n-48-de-21-de-dezembro-de-2026-752822434",
-   "fonte": "DOU (extra)"
-  },
-  {
-   "id": "dou-752694053",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "educação"
-   ],
-   "o_que_muda": "O MEC cria o Fala Estudante, pesquisa nacional que ouve alunos da educação básica pública sobre condições da escola; resultados serão agregados e públicos.",
-   "quem_afeta": "Estudantes, escolas e redes de ensino.",
-   "vigencia": "Na publicação.",
-   "esfera": "federal",
-   "titulo": "PORTARIA MEC Nº 880, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério da Educação / Gabinete do Ministro",
-   "tipo": "Portaria",
-   "url": "https://www.in.gov.br/web/dou/-/portaria-mec-n-880-de-23-de-dezembro-de-2026-752694053",
-   "fonte": "DOU"
-  },
-  {
-   "id": "dou-752822515",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "energia",
-    "consumidor"
-   ],
-   "o_que_muda": "Abre consulta pública, por 60 dias, sobre índices máximos de consumo de energia de refrigeradores comerciais. Audiência virtual em 04/02/2027.",
-   "quem_afeta": "Fabricantes e comerciantes de refrigeradores comerciais.",
-   "vigencia": "Consulta aberta na publicação.",
-   "esfera": "federal",
-   "titulo": "RESOLUÇÃO CGIEE Nº 4, DE 23 DE DEZEMBRO DE 2026",
-   "orgao": "Ministério de Minas e Energia / Comitê Gestor de Indicadores e Níveis de Eficiência Energética",
-   "tipo": "Resolução",
-   "url": "https://www.in.gov.br/web/dou/-/resolucao-cgiee-n-4-de-23-de-dezembro-de-2026-752822515",
-   "fonte": "DOU (extra)"
-  },
-  {
-   "id": "rs-1520128",
+   "id": "dou-753070254",
    "relevancia": "media",
    "area": "fazenda",
-   "temas": [
-    "tributos"
-   ],
-   "o_que_muda": "O RS passa a exigir, em isenções de ICMS ligadas a PIS/Cofins e IPI (inclusive remédios para câncer e AIDS), que as condições federais sejam cumpridas. Em outros casos, passam a valer apenas se houver a desoneração federal correspondente.",
-   "quem_afeta": "Empresas e importadores que usam essas isenções.",
-   "vigencia": "Na publicação; a partir de 1º/01/2027.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.153, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520128",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520129",
-   "relevancia": "media",
-   "area": "saude",
-   "temas": [
-    "saúde",
-    "tributos"
-   ],
-   "o_que_muda": "Muda a lista de remédios sujeitos à substituição tributária do ICMS no RS (item de \"outros tipos de medicamentos\"), conforme Convênio ICMS 166/26.",
-   "quem_afeta": "Farmácias, distribuidoras e indústrias de remédios.",
-   "vigencia": "A partir de 1º/01/2027.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.154, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520129",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520132",
-   "relevancia": "media",
-   "area": "fazenda",
-   "temas": [
-    "tributos"
-   ],
-   "o_que_muda": "O RS considera cumpridas, de 2026 a 2028, condições de desoneração de tributos federais em benefícios de ICMS quando o descumprimento vier da Lei Complementar 224/2025.",
-   "quem_afeta": "Empresas com benefícios fiscais de ICMS.",
-   "vigencia": "Na publicação; vale para 2026–2028.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.157 DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520132",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520127",
-   "relevancia": "media",
-   "area": "fazenda",
-   "temas": [
-    "tributos"
-   ],
-   "o_que_muda": "A partir de 1º/07/2027, produtos de vidro da posição 7010.90 só terão o benefício do ICMS se não houver similar fabricado no RS, conforme declaração da FIERGS.",
-   "quem_afeta": "Importadores e comerciantes desses produtos de vidro.",
-   "vigencia": "Na publicação; regra nova a partir de 1º/07/2027.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.152, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520127",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520362",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "educação"
-   ],
-   "o_que_muda": "Define novos valores do repasse anual de apoio à manutenção e infraestrutura das escolas estaduais: de R$ 15 mil a R$ 60 mil por escola, mais R$ 140 a R$ 155 por matrícula em turno integral.",
-   "quem_afeta": "Escolas estaduais e comunidades escolares.",
-   "vigencia": "Na publicação.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.163, DE 26 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520362",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520137",
-   "relevancia": "media",
-   "area": "outros",
-   "temas": [
-    "educação"
-   ],
-   "o_que_muda": "Cria a Política Estadual de Educação Integral em Tempo Integral: jornada de pelo menos 7 horas por dia, quatro refeições diárias e expansão gradual priorizando alunos mais vulneráveis.",
-   "quem_afeta": "Alunos, famílias e escolas da rede estadual.",
-   "vigencia": "Na publicação; expansão por plano da Seduc.",
-   "esfera": "estadual",
-   "titulo": "DECRETO Nº 59.162, DE 24 DE DEZEMBRO DE 2026.",
-   "orgao": "Atos do Governador",
-   "tipo": "Decretos",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520137",
-   "fonte": "DOE-RS"
-  },
-  {
-   "id": "rs-1520346",
-   "relevancia": "media",
-   "area": "outros",
    "temas": [
     "educação",
-    "transporte escolar"
+    "finanças públicas"
    ],
-   "o_que_muda": "Define como os municípios pedem e prestam contas do repasse extra do estado para cobrir o déficit do transporte escolar.",
-   "quem_afeta": "Prefeituras e secretarias de educação que operam transporte escolar.",
+   "o_que_muda": "Amplia para 31/12/2028 o prazo para os Estados usarem os recursos federais de internet para escolas (Lei 14.172/2021); o que não for usado deve ser devolvido à União até 31/03/2029.",
+   "quem_afeta": "Secretarias estaduais de educação e escolas públicas.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.611, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.611-de-28-de-dezembro-de-2026-753070254",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753067796",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "educação"
+   ],
+   "o_que_muda": "A educação financeira passa a ser tema transversal obrigatório nos currículos do ensino fundamental e médio.",
+   "quem_afeta": "Escolas, alunos e professores.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.607, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.607-de-28-de-dezembro-de-2026-753067796",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753050770",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "justiça",
+    "processo penal"
+   ],
+   "o_que_muda": "No habeas corpus e no agravo contra decisão que o extingue ou nega seguimento, passa a caber sustentação oral (o impetrante precisa pedir na petição).",
+   "quem_afeta": "Advogados e réus em habeas corpus.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "LEI Nº 15.605, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Atos do Poder Legislativo",
+   "tipo": "Lei",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.605-de-28-de-dezembro-de-2026-753050770",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753082093",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "transporte",
+    "pessoa com deficiência"
+   ],
+   "o_que_muda": "Mantém, de forma excepcional, até 31/12/2028 a comprovação da deficiência por atestado médico lançado na plataforma Passe Livre por médico inscrito no CFM, via gov.br.",
+   "quem_afeta": "Pessoas com deficiência que usam o Passe Livre em viagens interestaduais; médicos.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "Portaria INTERMINISTERIAL Nº 5, DE 23 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério dos Transportes / Gabinete do Ministro",
+   "tipo": "Portaria Interministerial",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-interministerial-n-5-de-23-de-dezembro-de-2026-753082093",
+   "fonte": "DOU (extra)"
+  },
+  {
+   "id": "dou-753055097",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "empresas",
+    "marcas"
+   ],
+   "o_que_muda": "O INPI passa a poder indeferir um pedido de registro de marca ao identificar um único impedimento legal, sem analisar os demais.",
+   "quem_afeta": "Empresas e advogados que registram marcas.",
+   "vigencia": "Veja o texto (norma de 21/12/2026, em vigor conforme art. 2º).",
+   "esfera": "federal",
+   "titulo": "PORTARIA NORMATIVA INPI/PR Nº 110, DE 21 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços / Instituto Nacional da Propriedade Industrial",
+   "tipo": "Portaria",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-normativa-inpi/pr-n-110-de-21-de-dezembro-de-2026-753055097",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753079888",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "educação",
+    "finanças públicas"
+   ],
+   "o_que_muda": "Atualiza os valores mínimos por aluno do Fundeb em 2026: VAAF-MIN de R$ 6.032,67 e VAAT-MIN de R$ 10.207,32, e refaz os anexos.",
+   "quem_afeta": "Redes públicas de ensino de Estados e municípios.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "PORTARIA INTERMINISTERIAL MEC/MF Nº 12, DE 22 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Educação / Gabinete do Ministro",
+   "tipo": "Portaria Interministerial",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-interministerial-mec/mf-n-12-de-22-de-dezembro-de-2026-753079888",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753077863",
+   "relevancia": "media",
+   "area": "saude",
+   "temas": [
+    "saúde",
+    "Anvisa"
+   ],
+   "o_que_muda": "A Anvisa muda seu regimento interno e reorganiza coordenações, como a da Câmara de Regulação do Mercado de Medicamentos (CMED).",
+   "quem_afeta": "Servidores e quem trata com a Anvisa; efeito indireto para o setor de saúde.",
+   "vigencia": "Edição de 28/12/2026; veja o texto.",
+   "esfera": "federal",
+   "titulo": "RESOLUÇÃO DA DIRETORIA COLEGIADA ANVISA Nº 1.053, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Agência Nacional de Vigilância Sanitária",
+   "tipo": "Resolução",
+   "url": "https://www.in.gov.br/web/dou/-/resolucao-da-diretoria-colegiada-anvisa-n-1.053-de-28-de-dezembro-de-2026-753077863",
+   "fonte": "DOU"
+  },
+  {
+   "id": "dou-753066723",
+   "relevancia": "media",
+   "area": "saude",
+   "temas": [
+    "saúde",
+    "SUS"
+   ],
+   "o_que_muda": "Atualiza o limite financeiro por Estado do programa Agora Tem Especialistas (atendimento ambulatorial e cirúrgico) em 2026.",
+   "quem_afeta": "Gestores de saúde e pacientes que aguardam consultas e cirurgias.",
+   "vigencia": "Na publicação.",
+   "esfera": "federal",
+   "titulo": "Portaria GM/MS Nº 12.884, DE 23 DE dezembro DE 2026",
+   "orgao": "Ministério da Saúde / Gabinete do Ministro",
+   "tipo": "Portaria",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723",
+   "fonte": "DOU"
+  },
+  {
+   "id": "rs-1520580",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "ICMS",
+    "pessoa com deficiência"
+   ],
+   "o_que_muda": "Isenta de ICMS no RS as barras de apoio para pessoas com deficiência física e perdoa créditos de ICMS antigos sobre essas operações. O ICMS dessas barras diminui para zero.",
+   "quem_afeta": "Fabricantes e comerciantes de barras de apoio; pessoas com deficiência.",
+   "vigencia": "Na publicação, condicionada à ratificação nacional do Convênio ICMS 160/26 no DOU.",
+   "imposto": {
+    "tributo": "ICMS sobre barras de apoio para deficientes (NCM 8302.41.00)",
+    "antes": "não encontrado",
+    "depois": "isento",
+    "obs": "Isenção nova; valor anterior (alíquota ordinária) não pesquisado. Não confirmado."
+   },
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.174, DE 28 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520580",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520581",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "finanças públicas",
+    "orçamento"
+   ],
+   "o_que_muda": "Regulamenta a desvinculação de até 30% das receitas do Estado (impostos, taxas e multas) até 2032, exceto saúde, educação e repasses aos municípios.",
+   "quem_afeta": "Governo estadual e áreas que dependem de fundos vinculados.",
    "vigencia": "Na publicação.",
    "esfera": "estadual",
-   "titulo": "INSTRUÇÃO NORMATIVA SEDUC Nº 10/2026, DE 23 DEZEMBRO DE 2026.",
-   "orgao": "Gabinete da Secretária",
+   "titulo": "DECRETO Nº 59.175, DE 28 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520581",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520583",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "IPVA"
+   ],
+   "o_que_muda": "Altera o anexo do decreto de 15/12/2026 que mudou o regulamento do IPVA. O trecho disponível não mostra o conteúdo do anexo.",
+   "quem_afeta": "Donos de veículos no RS.",
+   "vigencia": "Veja o texto.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.176, DE 28 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520583",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520574",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "ICMS",
+    "segurança",
+    "saúde"
+   ],
+   "o_que_muda": "Mantém em 2027 e 2028 os créditos de ICMS de até 100% para quem apoia o PISEG (segurança pública) e o Pró-Hospitais (Santas Casas e hospitais do SUS).",
+   "quem_afeta": "Empresas contribuintes do ICMS no RS e hospitais filantrópicos.",
+   "vigencia": "1º/01/2027 a 31/12/2028 (decreto de 28/12/2026).",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.169, DE 28 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520574",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520561",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "tributos",
+    "ICMS"
+   ],
+   "o_que_muda": "Suspende, de 2026 a 2027, condições de um benefício do ICMS previsto no art. 53, VII do regulamento.",
+   "quem_afeta": "Contribuintes do ICMS no RS.",
+   "vigencia": "Na publicação; efeitos a partir de 1º/01/2027.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.164, DE 26 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520561",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520571",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "meio ambiente",
+    "água"
+   ],
+   "o_que_muda": "Regulamenta a indicação dos membros dos Comitês de Bacia Hidrográfica e as regras básicas dos seus regimentos internos.",
+   "quem_afeta": "Entidades e usuários de água nos comitês de bacia (incluindo bacias do Vale do Taquari).",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "DECRETO Nº 59.167, DE 26 DE DEZEMBRO DE 2026.",
+   "orgao": "Atos do Governador",
+   "tipo": "Decretos",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520571",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520494",
+   "relevancia": "media",
+   "area": "fazenda",
+   "temas": [
+    "finanças públicas",
+    "convênios"
+   ],
+   "o_que_muda": "A CAGE altera a norma sobre convênios e termos de cooperação entre os poderes e órgãos do Estado.",
+   "quem_afeta": "Órgãos estaduais e entidades conveniadas.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "INSTRUÇÃO NORMATIVA CAGE Nº 6, DE 28 DE DEZEMBRO DE 2026.",
+   "orgao": "Contadoria e Auditoria-Geral do Estado",
    "tipo": "Instruções Normativas",
-   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520346",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520494",
+   "fonte": "DOE-RS"
+  },
+  {
+   "id": "rs-1520453",
+   "relevancia": "media",
+   "area": "outros",
+   "temas": [
+    "saneamento",
+    "tarifas"
+   ],
+   "o_que_muda": "A AGERGS negou o pedido da Corsan de rever agora a tabela de receitas indiretas (serviços avulsos); o tema volta para análise técnica e será tratado na revisão tarifária.",
+   "quem_afeta": "Clientes da Corsan; nenhuma tarifa muda neste ato.",
+   "vigencia": "Na publicação.",
+   "esfera": "estadual",
+   "titulo": "RESOLUÇÃO DECISÓRIA",
+   "orgao": "Conselho-Superior",
+   "tipo": "Resoluções",
+   "url": "https://www.diariooficial.rs.gov.br/materia?id=1520453",
    "fonte": "DOE-RS"
   }
  ],
  "demais": {
-  "federal": "Cerca de 300 outros atos: dezenas de portarias do Ministério da Saúde que liberam repasses a municípios, renovam UPAs e Samu e habilitam hospitais, resoluções individuais da Anvisa, decisões da ANTT, alvarás da PF, créditos orçamentários e atos de pessoal.",
-  "estadual": "Decretos de estrutura do Gabinete do Governador, orçamento da Invest RS, homologação de emergência em quatro municípios e portarias internas.",
-  "municipal": "Sem dados: fonte de Lajeado indisponível (HTTP 403)."
+  "federal": "Cerca de 400 atos sem destaque: leis que criam datas comemorativas e títulos honoríficos, portarias do SUS que repassam verbas e renovam UPAs, atos da SPU e da Receita (selos, habilitações), decisões individuais da ANTT, ANP, ANEEL e Anvisa, créditos suplementares e resoluções de conselhos profissionais. A retificação da EC 142 só corrige uma palavra.",
+  "estadual": "Portarias de pessoal e órgãos, pareceres do Fundopem, súmulas, atos previdenciários individuais e portarias da Junta Comercial, sem mudança geral de regras.",
+  "municipal": "Sem dados de Lajeado (fonte indisponível)."
  },
  "fontes": {
   "federal": {
    "ok": true,
-   "atos": 334,
-   "lista": 1621
+   "atos": 428,
+   "lista": 2875
   },
   "estadual": {
    "ok": true,
-   "atos": 21,
-   "lista": 45,
-   "publicados": 78
+   "atos": 136,
+   "lista": 313,
+   "publicados": 474
   },
   "municipal": {
    "ok": false,
    "erro": "HTTP 403"
   }
  },
- "coletado_em": "2026-12-29T05:19:11.005Z",
+ "coletado_em": "2026-12-30T04:12:29.710Z",
  "totais": {
-  "federal": 1955,
-  "estadual": 66,
+  "federal": 3303,
+  "estadual": 449,
   "municipal": 0
  }
 }
